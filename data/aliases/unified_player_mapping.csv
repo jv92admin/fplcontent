@@ -1,0 +1,632 @@
+master_player_id,canonical_name,fx_name,fpl_first_name,fpl_second_name,fpl_web_name,fx_aliases,fpl_aliases,club_fx,club_fpl,fx_player_id,fpl_player_id,match_confidence
+player_711c4ca2,Danny Ballard,Danny Ballard,Daniel,Ballard,Ballard,,"Daniel Ballard,Dan Neil",Sunderland,Sunderland,05nns,531,1
+player_8b9b2609,Mohammed Kudus,Mohammed Kudus,Mohammed,Kudus,Kudus,,Mohammed Kudus,Tottenham Hotspur,Spurs,06fv8,582,1
+player_3dcd7614,Cody Gakpo,Cody Gakpo,Cody,Gakpo,Gakpo,,Cody Gakpo,Liverpool,Liverpool,067yv,384,1
+player_8dcf4c7c,Antoine Semenyo,Antoine Semenyo,Antoine,Semenyo,Semenyo,,Antoine Semenyo,Bournemouth,Bournemouth,068y0,82,1
+player_329b4f4f,Richarlison,Richarlison,Richarlison,de Andrade,Richarlison,,Richarlison de Andrade,Tottenham Hotspur,Spurs,04io4,597,1
+player_fd1be35e,Anton Stach,Anton Stach,Anton,Stach,Stach,,Anton Stach,Leeds United,Leeds,06zbx,660,1
+player_2d36029f,Hugo Ekitiké,Hugo Ekitiké,Hugo,Ekitiké,Ekitiké,,Hugo Ekitiké,Liverpool,Liverpool,06zbz,661,1
+player_78d3ca78,Chris Wood,Chris Wood,Callum,Hudson-Odoi,Hudson-Odoi,,"Callum Hudson-Odoi,Chris Wood",Nottingham Forest,Nott'm Forest,02m5b,516,1
+player_f61566e1,Erling Haaland,Erling Haaland,Erling,Haaland,Haaland,,Erling Haaland,Manchester City,Man City,061vq,430,1
+player_9eea0fb9,Gabriel Gudmundsson,Gabriel Gudmundsson,Gabriel,Gudmundsson,Gudmundsson,,Gabriel Gudmundsson,Leeds United,Leeds,06yb7,347,1
+player_a836ee9a,Matt O'Riley,Matt O'Riley,Matt,O'Riley,O'Riley,,"Matt O'Riley,Mats Wieffer",Brighton,Brighton,04qfq,164,1
+player_56ec3a60,Rico Lewis,Rico Lewis,Rico,Lewis,Lewis,,"Rico Lewis,Nico O'Reilly,Vitor de Oliveira Nunes dos Reis,Nico González Iglesias",Manchester City,Man City,062x7,410,1
+player_63258c2a,Mohamed Salah,Mohamed Salah,Mohamed,Salah,M.Salah,,Mohamed Salah,Liverpool,Liverpool,03aqp,381,1
+player_64fd04d6,Morgan Gibbs-White,Morgan Gibbs-White,Morgan,Gibbs-White,Gibbs-White,,Morgan Gibbs-White,Nottingham Forest,Nott'm Forest,04qr9,515,1
+player_64c74625,Rayan Ait-Nouri,Rayan Ait-Nouri,Rayan,Aït-Nouri,Aït-Nouri,,"Rayan Aït-Nouri,Rayan Cherki",Manchester City,Man City,05os4,402,1
+player_92802148,David Raya,David Raya,,,,,,Arsenal,,05tqx,,1
+player_0d1a0587,Fabian Schar,Fabian Schar,Fabian,Schär,Schär,,Fabian Schär,Newcastle United,Newcastle,04tig,474,1
+player_ff6ec786,Riccardo Calafiori,Riccardo Calafiori,Riccardo,Calafiori,Calafiori,,Riccardo Calafiori,Arsenal,Arsenal,06nu7,7,1
+player_4a054821,Josh Acheampong,Josh Acheampong,Josh,Acheampong,Acheampong,,Josh Acheampong,Chelsea,Chelsea,06kwp,233,1
+player_f45cd2f8,Tijjani Reijnders,Tijjani Reijnders,Tijjani,Reijnders,Reijnders,,Tijjani Reijnders,Manchester City,Man City,06v06,427,1
+player_4899910b,Maxence Lacroix,Maxence Lacroix,Maxence,Lacroix,Lacroix,,Maxence Lacroix,Crystal Palace,Crystal Palace,06pia,257,1
+player_ed52f5c6,Dean Henderson,Dean Henderson,Dean,Henderson,Henderson,,"Dean Henderson,Jean-Philippe Mateta",Crystal Palace,Crystal Palace,03yww,253,1
+player_d535ebe8,Reece James,Reece James,Reece,James,James,,"Reece James,Jamie Bynoe-Gittens",Chelsea,Chelsea,051k7,225,1
+player_38729f2b,Dan Burn,Dan Burn,Dan,Burn,Burn,,Dan Burn,Newcastle United,Newcastle,02lsa,476,1
+player_4a746d4a,Trai Hume,Trai Hume,Trai,Hume,Hume,,Trai Hume,Sunderland,Sunderland,06v0g,532,1
+player_bfaf0067,Marc Cucurella,Marc Cucurella,Marc,Cucurella Saseta,Cucurella,,Marc Cucurella Saseta,Chelsea,Chelsea,05w9i,224,1
+player_c5be87d8,Brennan Johnson,Brennan Johnson,Brennan,Johnson,Johnson,,Brennan Johnson,Tottenham Hotspur,Spurs,061ya,580,1
+player_6afe6fcd,Virgil van Dijk,Virgil van Dijk,Virgil,van Dijk,Virgil,,Virgil van Dijk,Liverpool,Liverpool,03vlj,373,1
+player_700e832b,Pedro Porro,Pedro Porro,Pedro,Porro Sauceda,Pedro Porro,,Pedro Porro Sauceda,Tottenham Hotspur,Spurs,05n07,568,1
+player_71ebd5b0,Robert Sanchez,Robert Sanchez,Robert,Lynch Sánchez,Sánchez,,Robert Lynch Sánchez,Chelsea,Chelsea,04yme,220,1
+player_f0c80ead,Guglielmo Vicario,Guglielmo Vicario,Guglielmo,Vicario,Vicario,,Guglielmo Vicario,Tottenham Hotspur,Spurs,06cmb,565,1
+player_904e0166,Robin Roefs,Robin Roefs,Robin,Roefs,Roefs,,Robin Roefs,Sunderland,Sunderland,06znb,670,1
+player_711ae914,William Saliba,William Saliba,William,Saliba,Saliba,,William Saliba,Arsenal,Arsenal,0558w,6,1
+player_8eb88444,Bernardo Silva,Bernardo Silva,Bernardo,Mota Veiga de Carvalho e Silva,Bernardo,,Bernardo Mota Veiga de Carvalho e Silva,Manchester City,Man City,04fk6,416,1
+player_c7023fa0,Ben White,Ben White,Benjamin,White,White,,Benjamin White,Arsenal,Arsenal,04e1e,11,1
+player_f7a4a309,Josh Cullen,Josh Cullen,Josh,Cullen,Cullen,,"Josh Cullen,Josh Laurent",Burnley,Burnley,03hff,205,1
+player_9a2a1d69,Gabriel Magalhaes,Gabriel Magalhaes,Gabriel,dos Santos Magalhães,Gabriel,,"Gabriel dos Santos Magalhães,Gabriel Martinelli Silva,Gabriel Fernando de Jesus",Arsenal,Arsenal,05nzu,5,1
+player_f13c6559,Chris Richards,Chris Richards,Chris,Richards,Richards,,Chris Richards,Crystal Palace,Crystal Palace,0635j,261,1
+player_25d1a2fd,Matty Cash,Matty Cash,Matty,Cash,Cash,,Matty Cash,Aston Villa,Aston Villa,05o4b,36,1
+player_86facd05,Omar Alderete,Omar Alderete,Marc,Guiu Paz,Marc Guiu,,"Marc Guiu Paz,Omar Alderete",Sunderland,Sunderland,0700t,252,1
+player_52b18824,Igor Thiago,Igor Thiago,Igor Thiago,Nascimento Rodrigues,Thiago,,Igor Thiago Nascimento Rodrigues,Brentford,Brentford,06mn0,136,1
+player_c802d400,Pape Sarr,Pape Sarr,Pape Matar,Sarr,P.M.Sarr,,Pape Matar Sarr,Tottenham Hotspur,Spurs,05w7t,593,1
+player_b7e16715,David Brooks,David Brooks,David,Brooks,Brooks,,David Brooks,Bournemouth,Bournemouth,04rh9,86,1
+player_04f8fc0d,Valentino Livramento,Valentino Livramento,Tino,Livramento,Livramento,,Tino Livramento,Newcastle United,Newcastle,05s08,477,1
+player_c6837383,Kieran Trippier,Kieran Trippier,Kieran,Trippier,Trippier,,Kieran Trippier,Newcastle United,Newcastle,03dx3,478,1
+player_28362b82,Alexis Mac Allister,Alexis Mac Allister,Alexis,Mac Allister,Mac Allister,,Alexis Mac Allister,Liverpool,Liverpool,0522h,386,1
+player_dcea6f2c,Nick Pope,Nick Pope,Nick,Pope,Pope,,Nick Pope,Newcastle United,Newcastle,044ei,469,1
+player_707ff5b2,Elliot Anderson,Elliot Anderson,Elliot,Anderson,Anderson,,Elliot Anderson,Nottingham Forest,Nott'm Forest,05opj,517,1
+player_375593ac,James Trafford,James Trafford,James,Trafford,Trafford,,James Trafford,Manchester City,Man City,05oz3,182,1
+player_90bb90dd,Oscar Bobb,Oscar Bobb,Oscar,Bobb,Bobb,,Oscar Bobb,Manchester City,Man City,05ye7,424,1
+player_2768ba05,Matthijs de Ligt,Matthijs de Ligt,Matthijs,de Ligt,De Ligt,,Matthijs de Ligt,Manchester United,Man Utd,06p4k,436,1
+player_a0416b30,Marco Bizot,Marco Bizot,Marco,Bizot,M.Bizot,,Marco Bizot,Aston Villa,Aston Villa,06ymt,33,1
+player_492ce79b,Tyrick Mitchell,Tyrick Mitchell,Tyrick,Mitchell,Mitchell,,Tyrick Mitchell,Crystal Palace,Crystal Palace,05akv,258,1
+player_58930c97,Bruno Fernandes,Bruno Fernandes,Bruno,Borges Fernandes,B.Fernandes,,Bruno Borges Fernandes,Manchester United,Man Utd,05gcr,449,1
+player_735e29fc,Eliezer Mayenda,Eliezer Mayenda,Reinildo,Mandava,Reinildo,,"Reinildo Mandava,Eliezer Mayenda Dossou",Sunderland,Sunderland,06v0s,541,1
+player_bd6c129c,Cristian Romero,Cristian Romero,Cristian,Romero,Romero,,Cristian Romero,Tottenham Hotspur,Spurs,05uoc,569,1
+player_d6e23a8d,Matheus Cunha,Matheus Cunha,Matheus,Santos Carneiro da Cunha,Cunha,,Matheus Santos Carneiro da Cunha,Manchester United,Man Utd,067yz,450,1
+player_1430c631,Harvey Barnes,Harvey Barnes,Harvey,Barnes,Barnes,,Harvey Barnes,Newcastle United,Newcastle,04abn,487,1
+player_4fe7c203,Joe Rodon,Joe Rodon,Joe,Rodon,Rodon,,"Joe Rodon,Joe Gelhardt,Joël Piroe",Leeds United,Leeds,03yqz,348,1
+player_038c3366,Trevoh Chalobah,Trevoh Chalobah,Trevoh,Chalobah,Chalobah,,Trevoh Chalobah,Chelsea,Chelsea,04mup,226,1
+player_ce9c70f4,Micky van de Ven,Micky van de Ven,Micky,van de Ven,Van de Ven,,"Micky van de Ven,Mikey Moore",Tottenham Hotspur,Spurs,06ezb,575,1
+player_807e0779,Federico Chiesa,Federico Chiesa,Federico,Chiesa,Chiesa,,Federico Chiesa,Liverpool,Liverpool,06phw,385,1
+player_ae74514e,Marc Guehi,Marc Guehi,Marc,Guéhi,Guéhi,,Marc Guéhi,Crystal Palace,Crystal Palace,050jq,260,1
+player_6155416d,Pascal Struijk,Pascal Struijk,Pascal,Struijk,Struijk,,Pascal Struijk,Leeds United,Leeds,05mzz,343,1
+player_5de61f15,Lucas Digne,Lucas Digne,Lucas,Digne,Digne,,"Lucas Digne,Lewis Dobbin",Aston Villa,Aston Villa,04tm0,37,1
+player_6710d31f,Pedro Neto,Pedro Neto,Pedro,Lomba Neto,Neto,,Pedro Lomba Neto,Chelsea,Chelsea,056iy,236,1
+player_c366269a,John Stones,John Stones,John,Stones,Stones,,John Stones,Manchester City,Man City,02yl5,409,1
+player_54e3a296,Dominik Szoboszlai,Dominik Szoboszlai,Dominik,Szoboszlai,Szoboszlai,,Dominik Szoboszlai,Liverpool,Liverpool,06cmm,387,1
+player_c0a4e79e,Lukas Nmecha,Lukas Nmecha,Lukas,Nmecha,Nmecha,,"Lukas Nmecha,Lucas Estella Perri",Leeds United,Leeds,04lnu,365,1
+player_7d3e7930,Wilson Isidor,Wilson Isidor,Wilson,Isidor,Isidor,,Wilson Isidor,Sunderland,Sunderland,06v0t,560,1
+player_d09f6050,Djed Spence,Djed Spence,Djed,Spence,Spence,,Djed Spence,Tottenham Hotspur,Spurs,062ts,573,1
+player_8b125329,Marcus Tavernier,Marcus Tavernier,Marcos,Senesi Barón,Senesi,,"Marcos Senesi Barón,Marcus Tavernier",Bournemouth,Bournemouth,0639x,72,1
+player_c443e8e1,Granit Xhaka,Granit Xhaka,Granit,Xhaka,Xhaka,,Granit Xhaka,Sunderland,Sunderland,0435m,668,1
+player_4a48c742,Dan Ndoye,Dan Ndoye,Dan,Ndoye,Ndoye,,Dan Ndoye,Nottingham Forest,Nott'm Forest,06zna,669,1
+player_418aea5e,Ola Aina,Ola Aina,Ola,Aina,Aina,,Ola Aina,Nottingham Forest,Nott'm Forest,03frx,507,1
+player_b15dd9fc,Tyrone Mings,Tyrone Mings,Tyrone,Mings,Mings,,Tyrone Mings,Aston Villa,Aston Villa,03rec,40,1
+player_ceb6de8b,Daniel Munoz,Daniel Munoz,Daniel,Muñoz Mejía,Muñoz,,Daniel Muñoz Mejía,Crystal Palace,Crystal Palace,06jgi,256,1
+player_019842f5,Jayden Bogle,Jayden Bogle,Jayden,Bogle,Bogle,,Jayden Bogle,Leeds United,Leeds,05o8o,342,1
+player_130a062e,Ruben Dias,Ruben Dias,Rúben,dos Santos Gato Alves Dias,Rúben,,Rúben dos Santos Gato Alves Dias,Manchester City,Man City,05omu,408,1
+player_8bf3c382,Martin Odegaard,Martin Odegaard,,,,,,Arsenal,,05r9b,,1
+player_5b461d26,Anthony Elanga,Anthony Elanga,Anthony,Gordon,Gordon,,"Anthony Gordon,Anthony Elanga",Newcastle United,Newcastle,05ogb,485,1
+player_e0a2f4dc,Georginio Rutter,Georginio Rutter,Georginio,Rutter,Georginio,,Georginio Rutter,Brighton,Brighton,0689w,158,1
+player_58d42acf,El Hadji Malick Diouf,El Hadji Malick Diouf,El Hadji Malick,Diouf,Diouf,,El Hadji Malick Diouf,West Ham United,West Ham,06ymu,603,1
+player_60cec4bc,Joao Gomes,Joao Gomes,Rodrigo,Martins Gomes,R.Gomes,,Rodrigo Martins Gomes,Wolverhampton,Wolves,068yd,635,1
+player_b0d51475,Ethan Ampadu,Ethan Ampadu,Ethan,Ampadu,Ampadu,,Ethan Ampadu,Leeds United,Leeds,04lav,354,1
+player_d3308428,Wataru Endo,Wataru Endo,Endo,Wataru,Endo,,Endo Wataru,Liverpool,Liverpool,06fso,392,1
+player_b0828a9c,Ollie Watkins,Ollie Watkins,Ollie,Watkins,Watkins,,Ollie Watkins,Aston Villa,Aston Villa,05ocl,64,1
+player_e6080996,Florian Wirtz,Florian Wirtz,Florian,Wirtz,Wirtz,,Florian Wirtz,Liverpool,Liverpool,06v21,382,1
+player_f7a2bf50,Alex Iwobi,Alex Iwobi,Alex,Iwobi,Iwobi,,Alex Iwobi,Fulham,Fulham,038ze,324,1
+player_fd9e44b9,Sandro Tonali,Sandro Tonali,Sandro,Tonali,Tonali,,Sandro Tonali,Newcastle United,Newcastle,06cms,491,1
+player_49121ba3,Harry Wilson,Harry Wilson,Harry,Wilson,Wilson,,"Harry Wilson,Luke Harris,Harrison Reed",Fulham,Fulham,03rxs,329,1
+player_93161eb7,Lyle Foster,Lyle Foster,Kyle,Walker,Walker,,"Kyle Walker,Lyle Foster",Burnley,Burnley,06c4o,187,1
+player_3dbe632c,Chemsdine Talbi,Chemsdine Talbi,Chemsdine,Talbi,Talbi,,Chemsdine Talbi,Sunderland,Sunderland,06ybq,553,1
+player_60386f98,James Tarkowski,James Tarkowski,James,Tarkowski,Tarkowski,,"James Tarkowski,James Garner",Everton,Everton,0427d,291,1
+player_dbf52ca3,Bryan Mbeumo,Bryan Mbeumo,Bryan,Mbeumo,Mbeumo,,Bryan Mbeumo,Manchester United,Man Utd,05trb,119,1
+player_019fe340,Moises Caicedo,Moises Caicedo,Moisés,Caicedo Corozo,Caicedo,,Moisés Caicedo Corozo,Chelsea,Chelsea,05rb8,241,1
+player_4dfe5120,Simon Adingra,Simon Adingra,Simon,Moore,Moore,,"Simon Moore,Simon Adingra",Sunderland,Sunderland,0626q,529,1
+player_7df84df8,Kiernan Dewsbury-Hall,Kiernan Dewsbury-Hall,Kiernan,Dewsbury-Hall,Dewsbury-Hall,,Kiernan Dewsbury-Hall,Everton,Everton,05gcc,242,1
+player_31540110,Bukayo Saka,Bukayo Saka,Bukayo,Saka,Saka,,Bukayo Saka,Arsenal,Arsenal,04y92,16,1
+player_becf9367,Declan Rice,Declan Rice,Declan,Rice,Rice,,Declan Rice,Arsenal,Arsenal,04agz,21,1
+player_e459de95,Amad Diallo,Amad Diallo,Amad,Diallo,Amad,,Amad Diallo,Manchester United,Man Utd,05r34,452,1
+player_08cb912c,Adam Wharton,Adam Wharton,Adam,Wharton,Wharton,,Adam Wharton,Crystal Palace,Crystal Palace,06jgs,273,1
+player_c5174fba,Rodrigo Muniz,Rodrigo Muniz,Rodrigo,Muniz Carvalho,Muniz,,Rodrigo Muniz Carvalho,Fulham,Fulham,061vn,338,1
+player_7505d72d,Amadou Onana,Amadou Onana,Amadou,Onana,Onana,,Amadou Onana,Aston Villa,Aston Villa,063hu,59,1
+player_832ddf4f,Hamed Traore,Hamed Traore,Hamed,Traorè,H.Traorè,,Hamed Traorè,Bournemouth,Bournemouth,068yr,93,1
+player_1a50d772,Lewis Dunk,Lewis Dunk,Lewis,Dunk,Dunk,,Lewis Dunk,Brighton,Brighton,04e1c,146,1
+player_1facbd1d,Eberechi Eze,Eberechi Eze,Eberechi,Eze,Eze,,Eberechi Eze,Crystal Palace,Crystal Palace,05nt6,266,1
+player_6215bf62,Jaidon Anthony,Jaidon Anthony,Jaidon,Anthony,Anthony,,"Jaidon Anthony,Jaydon Banel",Burnley,Burnley,061vk,200,1
+player_98c2f37d,Leny Yoro,Leny Yoro,Leny,Yoro,Yoro,,Leny Yoro,Manchester United,Man Utd,06mx0,444,1
+player_c6eb53c4,Jorgen Strand Larsen,Jorgen Strand Larsen,Jørgen,Strand Larsen,Strand Larsen,,"Jørgen Strand Larsen,Jhon Arias",Wolverhampton,Wolves,06mow,654,1
+player_fa7dc8b3,Lucas Bergvall,Lucas Bergvall,Lucas,Bergvall,Bergvall,,Lucas Bergvall,Tottenham Hotspur,Spurs,06mn7,586,1
+player_0f103cbf,Jarrod Bowen,Jarrod Bowen,James,Ward-Prowse,Ward-Prowse,,"James Ward-Prowse,Jarrod Bowen",West Ham United,West Ham,046c5,614,1
+player_09029e07,Iliman Ndiaye,Iliman Ndiaye,Iliman,Ndiaye,Ndiaye,,Iliman Ndiaye,Everton,Everton,05r94,299,1
+player_6cad6d19,Ao Tanaka,Ao Tanaka,,,,,,Leeds United,,06uzy,,1
+player_51241fbd,Mathias Jensen,Mathias Jensen,Mathias,Jensen,Jensen,,Mathias Jensen,Brentford,Brentford,05tr9,126,1
+player_92190871,Sepp van den Berg,Sepp van den Berg,Sepp,van den Berg,Van den Berg,,Sepp van den Berg,Brentford,Brentford,05220,113,1
+player_76d58be0,Carlos Baleba,Carlos Baleba,Carl,Rushworth,Rushworth,,"Carl Rushworth,Charlie Tasker,Carlos Baleba,Charalampos Kostoulas",Brighton,Brighton,06fwi,141,1
+player_1df74716,Joachim Andersen,Joachim Andersen,Joachim,Andersen,Andersen,,"Joachim Andersen,Sander Berge",Fulham,Fulham,05os8,317,1
+player_e2aedcb2,Brenden Aaronson,Brenden Aaronson,Brenden,Aaronson,Aaronson,,Brenden Aaronson,Leeds United,Leeds,061vp,350,1
+player_de54a0d9,Boubacar Kamara,Boubacar Kamara,Boubacar,Kamara,Kamara,,Boubacar Kamara,Aston Villa,Aston Villa,061va,58,1
+player_1290f56a,Frank Onyeka,Frank Onyeka,Frank,Onyeka,Onyeka,,Frank Onyeka,Brentford,Brentford,05ue7,128,1
+player_1017032a,Morgan Rogers,Morgan Rogers,Morgan,Rogers,Rogers,,Morgan Rogers,Aston Villa,Aston Villa,05uht,47,1
+player_2afdf91a,John McGinn,John McGinn,John,McGinn,McGinn,,John McGinn,Aston Villa,Aston Villa,051k0,54,1
+player_fae9cdd0,Casemiro,Casemiro,Carlos Henrique,Casimiro,Casemiro,,Carlos Henrique Casimiro,Manchester United,Man Utd,0642l,457,1
+player_13de586a,Tyler Adams,Tyler Adams,Adam,Smith,Smith,,"Adam Smith,Tyler Adams",Bournemouth,Bournemouth,062h7,73,1
+player_59dd6819,Cole Palmer,Cole Palmer,Cole,Palmer,Palmer,,Cole Palmer,Chelsea,Chelsea,05l8q,235,1
+player_6e701eb1,Bruno Guimaraes,Bruno Guimaraes,Bruno,Guimarães Rodriguez Moura,Bruno G.,,Bruno Guimarães Rodriguez Moura,Newcastle United,Newcastle,05ylj,488,1
+player_4746f587,Beto,Beto,,,,,,Everton,,06fvn,,1
+player_9f64db61,Mason Mount,Mason Mount,Mason,Mount,Mount,,Mason Mount,Manchester United,Man Utd,052cd,455,1
+player_5d962711,Marshall Munetsi,Marshall Munetsi,Marshall,Munetsi,Munetsi,,Marshall Munetsi,Wolverhampton,Wolves,06rma,648,1
+player_3c2a809f,Yasin Ayari,Yasin Ayari,Eiran,Cashin,Cashin,,"Eiran Cashin,Yasin Ayari",Brighton,Brighton,068yc,154,1
+player_528184c3,Murillo,Murillo,Murillo,Costa dos Santos,Murillo,,Murillo Costa dos Santos,Nottingham Forest,Nott'm Forest,06fwz,506,1
+player_a2987531,Lucas Paqueta,Lucas Paqueta,Lucas,Tolentino Coelho de Lima,L.Paquetá,,Lucas Tolentino Coelho de Lima,West Ham United,West Ham,0647t,612,1
+player_5b1c4eb9,Benjamin Sesko,Benjamin Sesko,Sékou,Koné,Kone,,"Sékou Koné,Benjamin Sesko",Manchester United,Man Utd,06zxy,463,1
+player_9a9b9bcb,Daniel James,Daniel James,Daniel,James,James,,Daniel James,Leeds United,Leeds,03yr0,353,1
+player_cdd98151,Wilfried Gnonto,Wilfried Gnonto,Wilfried,Gnonto,Gnonto,,Wilfried Gnonto,Leeds United,Leeds,064a0,351,1
+player_067fa43f,Bernd Leno,Bernd Leno,Bernd,Leno,Leno,,"Bernd Leno,Steven Benda,Benjamin Lecomte",Fulham,Fulham,04qor,314,1
+player_9ec60b84,Joshua King,Joshua King,Josh,King,King,,Josh King,Fulham,Fulham,06jh3,335,1
+player_fbcd899a,Alex Scott,Alex Scott,Alex,Paulsen,Paulsen,,"Alex Paulsen,Alex Scott",Bournemouth,Bournemouth,06f8y,70,1
+player_e139754d,Kenny Tete,Kenny Tete,Kenny,Tete,Tete,,Kenny Tete,Fulham,Fulham,05oeh,322,1
+player_5f9dfeef,Luke Shaw,Luke Shaw,Luke,Shaw,Shaw,,Luke Shaw,Manchester United,Man Utd,02oq6,443,1
+player_7e358374,Jeremie Frimpong,Jeremie Frimpong,Jeremie,Frimpong,Frimpong,,Jeremie Frimpong,Liverpool,Liverpool,06v05,370,1
+player_8e5aa638,Nikola Milenkovic,Nikola Milenkovic,Nikola,Milenković,Milenković,,"Nikola Milenković,Nicolás Domínguez",Nottingham Forest,Nott'm Forest,06mw0,505,1
+player_dfd170dc,Patrick Dorgu,Patrick Dorgu,Patrick,Dorgu,Dorgu,,Patrick Dorgu,Manchester United,Man Utd,06rlj,441,1
+player_6a016da6,Djordje Petrovic,Djordje Petrovic,Đorđe,Petrović,Petrović,,Đorđe Petrović,Bournemouth,Bournemouth,06fuw,67,1
+player_92a510f5,Jan-Paul van Hecke,Jan-Paul van Hecke,Jason,Steele,Steele,,"Jason Steele,Jan Paul van Hecke,Tom Watson",Brighton,Brighton,05oh0,138,1
+player_47cfa856,Diego Gómez,Diego Gómez,Diego,Coppola,Coppola,,"Diego Coppola,Diego Gómez Amarilla",Brighton,Brighton,06r5b,144,1
+player_d5a13222,Ehor Yarmolyuk,Ehor Yarmolyuk,Yehor,Yarmoliuk,Yarmoliuk,,Yehor Yarmoliuk,Brentford,Brentford,066r9,129,1
+player_2015f278,Noah Sadiki,Noah Sadiki,Noah,Sadiki,Sadiki,,Noah Sadiki,Sunderland,Sunderland,06y59,552,1
+player_ae709598,Andy Irving,Andy Irving,Andy,Irving,Irving,,Andy Irving,West Ham United,West Ham,06kyx,621,1
+player_b12c8b66,Aaron Wan-Bissaka,Aaron Wan-Bissaka,Aaron,Wan-Bissaka,Wan-Bissaka,,Aaron Wan-Bissaka,West Ham United,West Ham,04adp,610,1
+player_446f4539,Neco Williams,Neco Williams,Neco,Williams,N.Williams,,Neco Williams,Nottingham Forest,Nott'm Forest,05a6e,508,1
+player_2ea3b99e,Maxim De Cuyper,Maxim De Cuyper,Maxim,De Cuyper,De Cuyper,,Maxim De Cuyper,Brighton,Brighton,06y9m,145,1
+player_85094638,Enzo Fernandez,Enzo Fernandez,Enzo,Fernández,Enzo,,Enzo Fernández,Chelsea,Chelsea,068ym,237,1
+player_4710960b,Ismaila Sarr,Ismaila Sarr,Ismaïla,Sarr,Sarr,,Ismaïla Sarr,Crystal Palace,Crystal Palace,05748,267,1
+player_62ee27f1,Youri Tielemans,Youri Tielemans,Youri,Tielemans,Tielemans,,Youri Tielemans,Aston Villa,Aston Villa,04yo7,48,1
+player_34d59992,Carlos Alcaraz,Carlos Alcaraz,Carlos,Alcaraz Durán,Alcaraz,,Carlos Alcaraz Durán,Everton,Everton,0687c,301,1
+player_4d5d9002,Jean-Ricner Bellegarde,Jean-Ricner Bellegarde,Jean-Ricner,Bellegarde,Bellegarde,,Jean-Ricner Bellegarde,Wolverhampton,Wolves,06fxv,644,1
+player_2d3dd824,Tomas Soucek,Tomas Soucek,Tomáš,Souček,Souček,,Tomáš Souček,West Ham United,West Ham,05gcp,613,1
+player_d7d1d6a1,Fabio Carvalho,Fabio Carvalho,Fábio,Freitas Gouveia Carvalho,Carvalho,,Fábio Freitas Gouveia Carvalho,Brentford,Brentford,05ojf,123,1
+player_0bb8f654,Idrissa Gueye,Idrissa Gueye,Idrissa Gana,Gueye,Gana,,Idrissa Gana Gueye,Everton,Everton,03rxa,302,1
+player_e6da88db,Sasa Lukic,Sasa Lukic,Saša,Lukić,Lukić,,Saša Lukić,Fulham,Fulham,068yt,332,1
+player_1f3ff5b8,Ryan Yates,Ryan Yates,Ryan,Yates,Yates,,Ryan Yates,Nottingham Forest,Nott'm Forest,061y6,522,1
+player_2c1e570c,Rico Henry,Rico Henry,Rico,Henry,Henry,,Rico Henry,Brentford,Brentford,05tqz,109,1
+player_68740e08,Yankuba Minteh,Yankuba Minteh,Yankuba,Minteh,Minteh,,Yankuba Minteh,Brighton,Brighton,06c6g,160,1
+player_008be6c1,Niclas Füllkrug,Niclas Füllkrug,Niclas,Füllkrug,Füllkrug,,Niclas Füllkrug,West Ham United,West Ham,06o2t,625,1
+player_d6ece866,Jake O'Brien,Jake O'Brien,Jake,O'Brien,O'Brien,,"Jake O'Brien,Jack Grealish",Everton,Everton,062oh,293,1
+player_cfb75c49,Maxime Esteve,Maxime Esteve,Maxime,Estève,Estève,,Maxime Estève,Burnley,Burnley,06jgr,191,1
+player_6aa4866d,Curtis Jones,Curtis Jones,Joe,Gomez,Gomez,,"Joe Gomez,Curtis Jones",Liverpool,Liverpool,04o82,376,1
+player_60f0f614,Michael Keane,Michael Keane,Michael,Keane,Keane,,Michael Keane,Everton,Everton,0327r,295,1
+player_e259fbec,Altay Bayindir,Altay Bayindir,Altay,Bayındır,Bayindir,,Altay Bayındır,Manchester United,Man Utd,06fx0,431,1
+player_97dc2f6f,Andre,Andre,André,Trindade da Costa Neto,André,,André Trindade da Costa Neto,Wolverhampton,Wolves,06pic,643,1
+player_83f9edb9,Archie Gray,Archie Gray,Archie,Gray,Gray,,Archie Gray,Tottenham Hotspur,Spurs,05y7c,591,1
+player_e746e2da,Hannibal Mejbri,Hannibal Mejbri,Hannibal,Mejbri,Hannibal,,Hannibal Mejbri,Burnley,Burnley,05t6y,207,1
+player_1f160451,Jenson Seelt,Jenson Seelt,Zak,Johnson,Johnson,,"Zak Johnson,Jenson Seelt",Sunderland,Sunderland,06v0f,538,1
+player_eb4908a1,Kai Havertz,Kai Havertz,Ismeal,Kabia,Kabia,,"Ismeal Kabia,Kai Havertz",Arsenal,Arsenal,05o6h,28,1
+player_f7cdea92,Habib Diarra,Habib Diarra,Habib,Diarra,Diarra,,Habib Diarra,Sunderland,Sunderland,06y29,544,1
+player_c91f8a1a,Abdukodir Khusanov,Abdukodir Khusanov,Abdukodir,Khusanov,Khusanov,,Abdukodir Khusanov,Manchester City,Man City,06r9w,406,1
+player_50a0006b,Jordan Pickford,Jordan Pickford,Jordan,Pickford,Pickford,,Jordan Pickford,Everton,Everton,032f9,287,1
+player_626157c5,Jeremy Doku,Jeremy Doku,Jérémy,Doku,Doku,,Jérémy Doku,Manchester City,Man City,06fup,418,1
+player_ced0a630,Viktor Gyökeres,Viktor Gyökeres,Viktor,Gyökeres,Gyökeres,,Viktor Gyökeres,Arsenal,Arsenal,04tsb,666,1
+player_7810afba,Matz Sels,Matz Sels,Matz,Sels,Sels,,"Matz Sels,Matt Turner",Nottingham Forest,Nott'm Forest,04f6h,502,1
+player_66498586,Noni Madueke,Noni Madueke,Noni,Madueke,Madueke,,Noni Madueke,Arsenal,Arsenal,068n8,18,1
+player_e55af491,Donyell Malen,Donyell Malen,Donyell,Malen,Malen,,"Donyell Malen,Jamaldeen Jimoh-Aloba",Aston Villa,Aston Villa,04ge7,53,1
+player_4ff4be7c,Fer Lopez,Fer Lopez,,,,,,Wolverhampton,,06v12,,1
+player_7f885ac4,Antoni Milambo,Antoni Milambo,Antoni,Milambo,Milambo,,Antoni Milambo,Brentford,Brentford,06y4g,122,1
+player_97be3cc4,Wilson Odobert,Wilson Odobert,Wilson,Odobert,Odobert,,Wilson Odobert,Tottenham Hotspur,Spurs,06fhy,588,1
+player_bf7e7b1e,Hwang Hee-Chan,Hwang Hee-Chan,Hwang,Hee-chan,Hee Chan,,Hwang Hee-chan,Wolverhampton,Wolves,05w91,642,1
+player_ad01b3dd,Andrey Santos,Andrey Santos,Andrey,Nascimento dos Santos,Andrey Santos,,"Andrey Nascimento dos Santos,Kendry Páez Andrade",Chelsea,Chelsea,068a0,246,1
+player_16a0c868,Lewis Miley,Lewis Miley,Lewis,Hall,Hall,,"Lewis Hall,Lewis Miley",Newcastle United,Newcastle,06ab3,473,1
+player_f4426292,Milos Kerkez,Milos Kerkez,Milos,Kerkez,Kerkez,,Milos Kerkez,Liverpool,Liverpool,06do9,371,1
+player_59438cad,Matheus Nunes,Matheus Nunes,Matheus,Nunes,Matheus N.,,Matheus Nunes,Manchester City,Man City,063zi,407,1
+player_33c2feeb,Quilindschy Hartman,Quilindschy Hartman,Quilindschy,Hartman,Hartman,,"Quilindschy Hartman,Armando Broja",Burnley,Burnley,06v6n,192,1
+player_0909ae57,Dominic Solanke,Dominic Solanke,Dominic,Solanke-Mitchell,Solanke,,Dominic Solanke-Mitchell,Tottenham Hotspur,Spurs,03fgo,596,1
+player_6fa245de,Kevin Schade,Kevin Schade,Kevin,Schade,Schade,,Kevin Schade,Brentford,Brentford,067zv,120,1
+player_d19eb2cc,Liam Delap,Liam Delap,Liam,Delap,Delap,,Liam Delap,Chelsea,Chelsea,05oig,250,1
+player_ce8c1b3b,Joelinton,Joelinton,Joelinton Cássio,Apolinário de Lira,Joelinton,,Joelinton Cássio Apolinário de Lira,Newcastle United,Newcastle,0554i,490,1
+player_e3dfbf7e,Michael Kayode,Michael Kayode,Michael,Kayode,Kayode,,Michael Kayode,Brentford,Brentford,06rgg,110,1
+player_d55688bd,Keane Lewis-Potter,Keane Lewis-Potter,Keane,Lewis-Potter,Lewis-Potter,,Keane Lewis-Potter,Brentford,Brentford,062p3,107,1
+player_4d3ae9d1,Manuel Ugarte,Manuel Ugarte,Manuel,Ugarte Ribeiro,Ugarte,,Manuel Ugarte Ribeiro,Manchester United,Man Utd,06pib,459,1
+player_5a066227,Jota Silva,Jota Silva,Felipe,Rodrigues da Silva,Morato,,"Felipe Rodrigues da Silva,João Pedro Ferreira da Silva",Nottingham Forest,Nott'm Forest,06nvg,511,1
+player_bde42420,Will Hughes,Will Hughes,Will,Hughes,Hughes,,Will Hughes,Crystal Palace,Crystal Palace,04f6o,270,1
+player_0ef7759d,Hugo Bueno,Hugo Bueno,Santiago,Ignacio Bueno,S.Bueno,,Santiago Ignacio Bueno,Wolverhampton,Wolves,05raa,636,1
+player_bb00d579,Enzo Le Fée,Enzo Le Fée,Enzo,Le Fée,E.Le Fée,,Enzo Le Fée,Sunderland,Sunderland,06v0p,547,1
+player_a64a82a4,Rodrigo Bentancur,Rodrigo Bentancur,Rodrigo,Bentancur,Bentancur,,Rodrigo Bentancur,Tottenham Hotspur,Spurs,05ylw,585,1
+player_00ee74f7,Loum Tchaouna,Loum Tchaouna,Loum,Tchaouna,Tchaouna,,Loum Tchaouna,Burnley,Burnley,06y27,210,1
+player_0a8b8fab,Ki-Jana Hoever,Ki-Jana Hoever,Ki-Jana,Hoever,Hoever,,Ki-Jana Hoever,Wolverhampton,Wolves,04yjx,638,1
+player_d53094ec,Jefferson Lerma,Jefferson Lerma,Jefferson,Lerma Solís,Lerma,,Jefferson Lerma Solís,Crystal Palace,Crystal Palace,04tzt,272,1
+player_985b9c50,Justin Devenny,Justin Devenny,Justin,Devenny,Devenny,,Justin Devenny,Crystal Palace,Crystal Palace,06kx1,276,1
+player_c711bcc0,Adrien Truffert,Adrien Truffert,Adrien,Truffert,Truffert,,Adrien Truffert,Bournemouth,Bournemouth,06uyc,74,1
+player_eda89a46,Omar Marmoush,Omar Marmoush,Marcus,Bettinelli,Bettinelli,,"Marcus Bettinelli,Omar Marmoush",Manchester City,Man City,06rf9,401,1
+player_8989a72c,Jacob Murphy,Jacob Murphy,Jacob,Ramsey,J.Ramsey,,"Jacob Ramsey,Alex Murphy,Jacob Murphy,Aaron Ramsdale",Newcastle United,Newcastle,03am7,52,1
+player_88c3e530,Mikel Merino,Mikel Merino,Mikel,Merino Zazón,Merino,,Mikel Merino Zazón,Arsenal,Arsenal,04hk9,22,1
+player_9b82050e,Callum Wilson,Callum Wilson,Callum,Marshall,Marshall,,"Callum Marshall,Callum Wilson",West Ham United,West Ham,03r8x,626,1
+player_c9c5a140,Igor Jesus Maciel da Cruz,Igor Jesus Maciel da Cruz,Igor Jesus,Maciel da Cruz,Igor Jesus,,Igor Jesus Maciel da Cruz,Nottingham Forest,Nott'm Forest,06y9o,526,1
+player_0c2c207c,Jack Harrison,Jack Harrison,Jack,Harrison,Harrison,,Jack Harrison,Leeds United,Leeds,04spq,352,1
+player_9eb30f29,Zian Flemming,Zian Flemming,Zian,Flemming,Flemming,,Zian Flemming,Burnley,Burnley,06uzo,215,1
+player_88bf1c01,Jacob Bruun Larsen,Jacob Bruun Larsen,Jacob,Bruun Larsen,Bruun Larsen,,Jacob Bruun Larsen,Burnley,Burnley,06dwm,202,1
+player_dda1d062,Jorge Cuenca,Jorge Cuenca,Jorge,Cuenca Barreno,J.Cuenca,,Jorge Cuenca Barreno,Fulham,Fulham,06nyw,321,1
+player_6cd7cd5e,Guido Rodríguez,Guido Rodríguez,Guido,Rodríguez,G.Rodriguez,,Guido Rodríguez,West Ham United,West Ham,06oav,618,1
+player_7b276bb7,Harry Maguire,Harry Maguire,Harry,Maguire,Maguire,,"Harry Maguire,Harry Amass",Manchester United,Man Utd,03gu4,442,1
+player_e89248c9,Jean-Clair Todibo,Jean-Clair Todibo,Jean-Clair,Todibo,Todibo,,Jean-Clair Todibo,West Ham United,West Ham,06onx,609,1
+player_bd2abe7f,Alexander Isak,Alexander Isak,Alexander,Isak,Isak,,Alexander Isak,Newcastle United,Newcastle,0646f,499,1
+player_b1066662,Phil Foden,Phil Foden,Phil,Foden,Foden,,Phil Foden,Manchester City,Man City,04abb,414,1
+player_83faf1e8,Josko Gvardiol,Josko Gvardiol,Joško,Gvardiol,Gvardiol,,Joško Gvardiol,Manchester City,Man City,06ex4,403,1
+player_5b624b69,Yoane Wissa,Yoane Wissa,Yoane,Wissa,Wissa,,Yoane Wissa,Brentford,Brentford,05uor,135,1
+player_a1aab348,Antonee Robinson,Antonee Robinson,Antonee,Robinson,Robinson,,Antonee Robinson,Fulham,Fulham,03rzp,316,1
+player_80daafe8,Justin Kluivert,Justin Kluivert,Justin,Kluivert,Kluivert,,Justin Kluivert,Bournemouth,Bournemouth,06clt,81,1
+player_242e97fb,Mikkel Damsgaard,Mikkel Damsgaard,Mikkel,Damsgaard,Damsgaard,,Mikkel Damsgaard,Brentford,Brentford,063q8,121,1
+player_4f923649,Savio,Savio,Sávio,Moreira de Oliveira,Savinho,,Sávio Moreira de Oliveira,Manchester City,Man City,06mvz,415,1
+player_dd0d7317,Dwight McNeil,Dwight McNeil,Dwight,McNeil,McNeil,,Dwight McNeil,Everton,Everton,04p0d,300,1
+player_96eab0f3,Rodri,Rodri,Rodrigo 'Rodri',Hernandez Cascante,Rodrigo,,Rodrigo 'Rodri' Hernandez Cascante,Manchester City,Man City,0524k,421,1
+player_6946ccbb,Dango Ouattara,Dango Ouattara,Dango,Ouattara,O.Dango,,Dango Ouattara,Brentford,Brentford,068lx,83,1
+player_7133a4f8,Vitalii Mykolenko,Vitalii Mykolenko,Vitalii,Mykolenko,Mykolenko,,Vitalii Mykolenko,Everton,Everton,05ybq,292,1
+player_a08ac008,Ian Maatsen,Ian Maatsen,Ian,Maatsen,Maatsen,,Ian Maatsen,Aston Villa,Aston Villa,052cb,39,1
+player_f1ad59f0,Ryan Gravenberch,Ryan Gravenberch,Ryan,Gravenberch,Gravenberch,,Ryan Gravenberch,Liverpool,Liverpool,06fxe,390,1
+player_36317d82,Danny Welbeck,Danny Welbeck,Danny,Welbeck,Welbeck,,Danny Welbeck,Brighton,Brighton,02lnx,178,1
+player_a1dedf0a,Mathys Tel,Mathys Tel,Mathys,Tel,Tel,,Mathys Tel,Tottenham Hotspur,Spurs,06rm8,584,1
+player_95fd98f7,Nicolas Jackson,Nicolas Jackson,Nicolas,Jackson,N.Jackson,,Nicolas Jackson,Chelsea,Chelsea,06cm1,251,1
+player_cc7b380e,Dejan Kulusevski,Dejan Kulusevski,Dejan,Kulusevski,Kulusevski,,"Dejan Kulusevski,Callum Olusesi",Tottenham Hotspur,Spurs,05ylx,583,1
+player_c056a528,Estevao Willian Almeida de Oliveira Gonçalves,Estevao Willian Almeida de Oliveira Gonçalves,Estêvão,Almeida de Oliveira Gonçalves,Estêvão,,Estêvão Almeida de Oliveira Gonçalves,Chelsea,Chelsea,06yxe,238,1
+player_f3822feb,Conor Bradley,Conor Bradley,Conor,Bradley,Bradley,,Conor Bradley,Liverpool,Liverpool,05uhj,375,1
+player_612cfe32,Noussair Mazraoui,Noussair Mazraoui,Noussair,Mazraoui,Mazraoui,,Noussair Mazraoui,Manchester United,Man Utd,06p4j,438,1
+player_f40f3a73,Thierno Barry,Thierno Barry,Harry,Tyrer,Tyrer,,"Harry Tyrer,Thierno Barry",Everton,Everton,06ybp,289,1
+player_7e30a6fc,Emile Smith Rowe,Emile Smith Rowe,Emile,Smith Rowe,Smith Rowe,,Emile Smith Rowe,Fulham,Fulham,04sat,325,1
+player_0bfd43ff,Jarrad Branthwaite,Jarrad Branthwaite,Jarrad,Branthwaite,Branthwaite,,Jarrad Branthwaite,Everton,Everton,05l27,290,1
+player_8cce58a0,Leandro Trossard,Leandro Trossard,Oleksandr,Zinchenko,Zinchenko,,"Oleksandr Zinchenko,Leandro Trossard",Arsenal,Arsenal,0520r,12,1
+player_26f06df2,João Palhinha,João Palhinha,João Maria,Lobo Alves Palhares Costa Palhinha Gonçalves,J.Palhinha,,João Maria Lobo Alves Palhares Costa Palhinha Gonçalves,Tottenham Hotspur,Spurs,062dt,673,1
+player_b00e4b1c,James Maddison,James Maddison,James,Maddison,Maddison,,James Maddison,Tottenham Hotspur,Spurs,0414o,581,1
+player_c76b19e1,Emiliano Martinez,Emiliano Martinez,Emiliano,Martínez Romero,Martinez,,"Emiliano Martínez Romero,Emiliano Buendía Stati",Aston Villa,Aston Villa,02lz0,32,1
+player_a972acef,Destiny Udogie,Destiny Udogie,Destiny,Udogie,Udogie,,Destiny Udogie,Tottenham Hotspur,Spurs,063y7,574,1
+player_50b3bb43,Ethan Nwaneri,Ethan Nwaneri,Ethan,Nwaneri,Nwaneri,,Ethan Nwaneri,Arsenal,Arsenal,065ao,25,1
+player_2bec8f1f,Alejandro Garnacho,Alejandro Garnacho,Lisandro,Martínez,Martinez,,"Lisandro Martínez,Alejandro Garnacho Ferreyra,Jadon Sancho",Manchester United,Man Utd,060wh,437,1
+player_c0fc1452,Ederson,Ederson,Ederson,Santana de Moraes,Ederson M.,,Ederson Santana de Moraes,Manchester City,Man City,04fk5,399,1
+player_0d21a90f,James Mcatee,James Mcatee,James,McAtee,McAtee,,James McAtee,Nottingham Forest,Nott'm Forest,05uhs,426,1
+player_f8c8bf9f,Malo Gusto,Malo Gusto,Malo,Gusto,Gusto,,Malo Gusto,Chelsea,Chelsea,06clz,228,1
+player_6737a625,Evann Guessand,Evann Guessand,Evann,Guessand,Guessand,,Evann Guessand,Aston Villa,Aston Villa,06zwj,677,1
+player_e46e9815,Ryan Sessegnon,Ryan Sessegnon,Ryan,Sessegnon,Sessegnon,,Ryan Sessegnon,Fulham,Fulham,04qfm,328,1
+player_5f43b945,Adama Traore,Adama Traore,Adama,Traoré Diarra,Adama,,Adama Traoré Diarra,Fulham,Fulham,03u2b,326,1
+player_2694c1a5,Tosin Adarabioyo,Tosin Adarabioyo,Tosin,Adarabioyo,Tosin,,Tosin Adarabioyo,Chelsea,Chelsea,03yeg,232,1
+player_f05af530,Brajan Gruda,Brajan Gruda,Brajan,Gruda,Gruda,,Brajan Gruda,Brighton,Brighton,06p5s,162,1
+player_25901e2d,Ryan Christie,Ryan Christie,Chris,Mepham,Mepham,,"Chris Mepham,Ryan Christie",Bournemouth,Bournemouth,061ve,79,1
+player_114d3fb7,Levi Colwill,Levi Colwill,Levi,Samuels Colwill,Colwill,,Levi Samuels Colwill,Chelsea,Chelsea,062p5,227,1
+player_63021b7f,Andreas Pereira,Andreas Pereira,Andreas,Hoelgebaum Pereira,Andreas,,Andreas Hoelgebaum Pereira,Fulham,Fulham,03jly,327,1
+player_4c95a9a3,Alphonse Areola,Alphonse Areola,Alphonse,Areola,Areola,,Alphonse Areola,West Ham United,West Ham,05oef,600,1
+player_23658e73,Harvey Elliott,Harvey Elliott,Harvey,Elliott,Elliott,,Harvey Elliott,Liverpool,Liverpool,04xjr,389,1
+player_0c5d23ca,Bart Verbruggen,Bart Verbruggen,Bart,Verbruggen,Verbruggen,,Bart Verbruggen,Brighton,Brighton,06cmu,139,1
+player_39bcacc5,Jorrel Hato,Jorrel Hato,Jorrel,Hato,Hato,,Jorrel Hato,Chelsea,Chelsea,06zqq,672,1
+player_937f2b62,Andre Onana,Andre Onana,André,Onana,Onana,,André Onana,Manchester United,Man Utd,06dps,432,1
+player_4534f05c,Marcus Edwards,Marcus Edwards,Marcus,Edwards,Edwards,,Marcus Edwards,Burnley,Burnley,044w8,206,1
+player_3ced1641,Lucas Perri,Lucas Perri,,,,,,Leeds United,,04ym7,,1
+player_118ad8fa,Kobbie Mainoo,Kobbie Mainoo,Kobbie,Mainoo,Mainoo,,Kobbie Mainoo,Manchester United,Man Utd,0666p,458,1
+player_08b087ed,Lewis Cook,Lewis Cook,Lewis,Cook,Cook,,Lewis Cook,Bournemouth,Bournemouth,043qy,88,1
+player_c52a15ff,Jack Hinshelwood,Jack Hinshelwood,Jack,Hinshelwood,Hinshelwood,,Jack Hinshelwood,Brighton,Brighton,067ys,163,1
+player_83cff118,Crysencio Summerville,Crysencio Summerville,Crysencio,Summerville,Summerville,,Crysencio Summerville,West Ham United,West Ham,05rl4,615,1
+player_5300725b,Manuel Akanji,Manuel Akanji,Manuel,Akanji,Akanji,,Manuel Akanji,Manchester City,Man City,0649j,404,1
+player_8dec7fe1,Martin Dubravka,Martin Dubravka,Martin,Dúbravka,Dúbravka,,Martin Dúbravka,Burnley,Burnley,04mr4,470,1
+player_4be29be5,Sven Botman,Sven Botman,Sven,Botman,Botman,,"Sven Botman,Sean Neave",Newcastle United,Newcastle,062a9,475,1
+player_89bcb7e7,Reiss Nelson,Reiss Nelson,Reiss,Nelson,Nelson,,Reiss Nelson,Arsenal,Arsenal,04ge8,27,1
+player_4f5e437b,Rasmus Hojlund,Rasmus Hojlund,Rasmus,Højlund,Højlund,,Rasmus Højlund,Manchester United,Man Utd,06exb,465,1
+player_febf171a,Rio Ngumoha,Rio Ngumoha,Rio,Ngumoha,Ngumoha,,Rio Ngumoha,Liverpool,Liverpool,06r2g,686,1
+player_84a75796,Ilkay Gundogan,Ilkay Gundogan,İlkay,Gündoğan,Gündoğan,,İlkay Gündoğan,Manchester City,Man City,0435t,420,1
+player_58bdacac,Joshua Zirkzee,Joshua Zirkzee,Joshua,Zirkzee,Zirkzee,,Joshua Zirkzee,Manchester United,Man Utd,06mve,466,1
+player_eaed8dce,Pau Torres,Pau Torres,Pau,Torres,Pau,,Pau Torres,Aston Villa,Aston Villa,06crm,41,1
+player_f5181ab4,Kyle Walker-Peters,Kyle Walker-Peters,Kyle,Walker-Peters,Walker-Peters,,Kyle Walker-Peters,West Ham United,West Ham,03zsq,659,1
+player_7b199d05,Wesley Fofana,Wesley Fofana,Wesley,Fofana,Fofana,,Wesley Fofana,Chelsea,Chelsea,05opl,230,1
+player_af8699d6,Malick Thiaw,Malick Thiaw,Malick,Thiaw,Thiaw,,Malick Thiaw,Newcastle United,Newcastle,0700p,684,1
+player_64a497b5,Romain Esse,Romain Esse,Romain,Esse,Esse,,Romain Esse,Crystal Palace,Crystal Palace,06r9h,269,1
+player_d6d5095d,Ben Doak,Ben Doak,Owen,Bevan,Bevan,,"Owen Bevan,Ben Winterburn,Ben Doak,Bafodé Diakité",Bournemouth,Bournemouth,066nn,76,1
+player_db04601a,Illan Meslier,Illan Meslier,Illan,Meslier,Meslier,,Illan Meslier,Leeds United,Leeds,05mzt,339,1
+player_3ca5dab7,Giorgi Mamardashvili,Giorgi Mamardashvili,Giorgi,Mamardashvili,Mamardashvili,,Giorgi Mamardashvili,Liverpool,Liverpool,06xzg,367,1
+player_f3d28b3b,Ethan Pinnock,Ethan Pinnock,Nathan,Collins,Collins,,"Nathan Collins,Ethan Pinnock",Brentford,Brentford,05tr1,106,1
+player_d4f35f7b,Eddie Nketiah,Eddie Nketiah,Eddie,Nketiah,Nketiah,,Eddie Nketiah,Crystal Palace,Crystal Palace,04ge9,284,1
+player_4916fb47,Kepa,Kepa,Kepa,Arrizabalaga Revuelta,Arrizabalaga,,Kepa Arrizabalaga Revuelta,Arsenal,Arsenal,04u40,2,1
+player_b0da3919,Leon Bailey,Leon Bailey,Leon,Bailey,Bailey,,"Leon Bailey,Ross Barkley",Aston Villa,Aston Villa,05uns,49,1
+player_535dbe29,Konstantinos Tsimikas,Konstantinos Tsimikas,Konstantinos,Tsimikas,Tsimikas,,Konstantinos Tsimikas,Liverpool,Liverpool,05n3v,377,1
+player_4a3bab0d,Taiwo Awoniyi,Taiwo Awoniyi,Taiwo,Awoniyi,Awoniyi,,Taiwo Awoniyi,Nottingham Forest,Nott'm Forest,04rzl,527,1
+player_88dedb04,Jordan Henderson,Jordan Henderson,Jordan,Henderson,Henderson,,Jordan Henderson,Brentford,Brentford,02lk5,124,1
+player_eb058d60,Sean Longstaff,Sean Longstaff,Sean,Longstaff,Longstaff,,Sean Longstaff,Leeds United,Leeds,04ug0,493,1
+player_991d31ed,Nathan Ake,Nathan Ake,Nathan,Aké,Aké,,Nathan Aké,Manchester City,Man City,02y6o,405,1
+player_befe5c2e,Facundo Buonanotte,Facundo Buonanotte,Facundo,Buonanotte,Buonanotte,,Facundo Buonanotte,Brighton,Brighton,067yu,168,1
+player_66102f44,Manor Solomon,Manor Solomon,Manor,Solomon,Solomon,,Manor Solomon,Tottenham Hotspur,Spurs,06329,589,1
+player_c473b27f,Christopher Nkunku,Christopher Nkunku,Christopher,Nkunku,Nkunku,,Christopher Nkunku,Chelsea,Chelsea,06cm0,240,1
+player_cee6ce13,Yerson Mosquera,Yerson Mosquera,Yerson,Mosquera Valdelamar,Mosquera,,Yerson Mosquera Valdelamar,Wolverhampton,Wolves,05ts6,634,1
+player_2e1f49ad,Kevin Danso,Kevin Danso,Kevin,Danso,Danso,,Kevin Danso,Tottenham Hotspur,Spurs,057cr,570,1
+player_7f0c71ac,Eli Kroupi,Eli Kroupi,Eli Junior,Kroupi,Kroupi.Jr,,Eli Junior Kroupi,Bournemouth,Bournemouth,06xza,100,1
+player_ea7414b6,Luis Sinisterra,Luis Sinisterra,Luis,Sinisterra Lucumí,Sinisterra,,Luis Sinisterra Lucumí,Bournemouth,Bournemouth,062h9,91,1
+player_05c10d37,Adam Aznou,Adam Aznou,Adam,Aznou,Aznou,,Adam Aznou,Everton,Everton,06zef,667,1
+player_0749076b,Borna Sosa,Borna Sosa,Borna,Sosa,Sosa,,Borna Sosa,Crystal Palace,Crystal Palace,06yey,259,1
+player_3a4cf9c1,Solly March,Solly March,Solly,March,March,,Solly March,Brighton,Brighton,04e1k,159,1
+player_30eef823,William Osula,William Osula,William,Osula,Osula,,William Osula,Newcastle United,Newcastle,05t6x,500,1
+player_d74450f1,Mateo Kovacic,Mateo Kovacic,Mateo,Kovačić,Kovačić,,Mateo Kovačić,Manchester City,Man City,04u41,422,1
+player_bed48713,Cristhian Mosquera,Cristhian Mosquera,Christian,Nørgaard,Nørgaard,,"Christian Nørgaard,Cristhian Mosquera",Arsenal,Arsenal,06zbm,24,1
+player_3f444eaf,Dominic Calvert-Lewin,Dominic Calvert-Lewin,Dominic,Calvert-Lewin,Calvert-Lewin,,Dominic Calvert-Lewin,Leeds United,Leeds,049tq,691,1
+player_fb55b423,Julio Enciso,Julio Enciso,Julio,Enciso Espínola,Enciso,,Julio Enciso Espínola,Brighton,Brighton,061xs,161,1
+player_59ebd711,Romeo Lavia,Romeo Lavia,Roméo,Lavia,Lavia,,Roméo Lavia,Chelsea,Chelsea,05unu,244,1
+player_92fa33d5,Lesley Ugochukwu,Lesley Ugochukwu,Lesley,Ugochukwu,Ugochukwu,,Lesley Ugochukwu,Burnley,Burnley,06eo0,676,1
+player_9760366d,Ibrahim Sangare,Ibrahim Sangare,Ibrahim,Sangaré,Sangaré,,Ibrahim Sangaré,Nottingham Forest,Nott'm Forest,06fxu,521,1
+player_3c9ed5ae,Timothy Castagne,Timothy Castagne,Timothy,Castagne,Castagne,,Timothy Castagne,Fulham,Fulham,05o4c,319,1
+player_3ffd6ea3,Luke O'Nien,Luke O'Nien,Luke,O'Nien,O'Nien,,Luke O'Nien,Sunderland,Sunderland,06v0m,539,1
+player_583cf653,Edson Alvarez,Edson Alvarez,Edson,Álvarez Velázquez,Álvarez,,Edson Álvarez Velázquez,West Ham United,West Ham,06f81,616,1
+player_63110827,Patrick Bamford,Patrick Bamford,Patrick,Bamford,Bamford,,Patrick Bamford,Leeds United,Leeds,03ek4,363,1
+player_5428eaf7,Daichi Kamada,Daichi Kamada,Daichi,Kamada,Kamada,,"Daichi Kamada,Naouirou Ahamada",Crystal Palace,Crystal Palace,06mnc,271,1
+player_3a292165,Anthony Patterson,Anthony Patterson,Anthony,Patterson,Patterson,,Anthony Patterson,Sunderland,Sunderland,06v0d,528,1
+player_8574033f,Chris Rigg,Chris Rigg,Chris,Rigg,Rigg,,Chris Rigg,Sunderland,Sunderland,06v0l,551,1
+player_f7d0401a,Stefanos Tzimas,Stefanos Tzimas,Stefanos,Tzimas,Tzimas,,Stefanos Tzimas,Brighton,Brighton,06xzc,180,1
+player_ff2171a4,Ayden Heaven,Ayden Heaven,Ayden,Heaven,Heaven,,Ayden Heaven,Manchester United,Man Utd,06kqy,447,1
+player_5a533f1b,Jaka Bijol,Jaka Bijol,Jaka,Bijol,Bijol,,Jaka Bijol,Leeds United,Leeds,06v51,344,1
+player_aba08768,Tariq Lamptey,Tariq Lamptey,Tariq,Lamptey,Lamptey,,Tariq Lamptey,Brighton,Brighton,05a6d,150,1
+player_bf4cb7df,Patrick Roberts,Patrick Roberts,Patrick,Roberts,Roberts,,Patrick Roberts,Sunderland,Sunderland,03brm,545,1
+player_4ce77dab,Olivier Boscagli,Olivier Boscagli,Olivier,Boscagli,Boscagli,,Olivier Boscagli,Brighton,Brighton,06y26,143,1
+player_b9a00dbd,Claudio Echeverri,Claudio Echeverri,Claudio,Echeverri,Echeverri,,Claudio Echeverri,Manchester City,Man City,06kyw,425,1
+player_4cc2c2a9,Jakub Kiwior,Jakub Kiwior,Jakub,Kiwior,Kiwior,,Jakub Kiwior,Arsenal,Arsenal,068sd,9,1
+player_82630461,Filip Jørgensen,Filip Jørgensen,Filip,Jörgensen,Jörgensen,,Filip Jörgensen,Chelsea,Chelsea,06nv3,221,1
+player_25f1e67c,Karl Hein,Karl Hein,Karl,Hein,Hein,,Karl Hein,Arsenal,Arsenal,05oz4,3,1
+player_0cbb118a,Lucas Pires,Lucas Pires,Lucas,Pires Silva,Lucas Pires,,"Lucas Pires Silva,Luca Koleosho",Burnley,Burnley,06uzn,195,1
+player_c09ff941,Gabriel Slonina,Gabriel Slonina,Gabriel,Słonina,Slonina,,Gabriel Słonina,Chelsea,Chelsea,063c2,223,1
+player_41cbd9fc,Julian Araujo,Julian Araujo,Julián,Araujo Zúñiga,J.Araujo,,"Julián Araujo Zúñiga,Julio Soler Barreto",Bournemouth,Bournemouth,06p4l,78,1
+player_39d586dc,Treymaurice Nyoni,Treymaurice Nyoni,Trey,Nyoni,Nyoni,,Trey Nyoni,Liverpool,Liverpool,06hze,396,1
+player_e4a61c80,Matheus Franca,Matheus Franca,Remi,Matthews,Matthews,,"Remi Matthews,Matheus França de Oliveira,Franco Umeh-Chibueze",Crystal Palace,Crystal Palace,06exa,255,1
+player_ddd6ff91,Antonin Kinsky,Antonin Kinsky,Antonín,Kinský,Kinsky,,Antonín Kinský,Tottenham Hotspur,Spurs,06r6s,567,1
+player_c3b32582,Nathan Patterson,Nathan Patterson,Nathan,Patterson,Patterson,,Nathan Patterson,Everton,Everton,05yct,296,1
+player_2efa8f15,Jair Paula da Cunha Filho,Jair Paula da Cunha Filho,Jair,Paula da Cunha Filho,Jair Cunha,,Jair Paula da Cunha Filho,Nottingham Forest,Nott'm Forest,06ygm,510,1
+player_51848c73,Yves Bissouma,Yves Bissouma,Yves,Bissouma,Bissouma,,Yves Bissouma,Tottenham Hotspur,Spurs,04sft,587,1
+player_0dc430d0,Pedro Lima,Pedro Lima,Pedro,Cardoso de Lima,Pedro Lima,,Pedro Cardoso de Lima,Wolverhampton,Wolves,06mrz,640,1
+player_91e591a4,Freddie Potts,Freddie Potts,Freddie,Potts,Potts,,Freddie Potts,West Ham United,West Ham,05y5b,623,1
+player_7008ec47,Joel Veltman,Joel Veltman,Joël,Veltman,Veltman,,"Joël Veltman,Joe Knight",Brighton,Brighton,05mxa,152,1
+player_9b5e71b3,Emerson,Emerson,Emerson,Palmieri dos Santos,Emerson,,Emerson Palmieri dos Santos,West Ham United,West Ham,04mqv,604,1
+player_5e05b27c,Tyrique George,Tyrique George,Tyrique,George,George,,Tyrique George,Chelsea,Chelsea,06l4i,243,1
+player_99898361,Tim Iroegbunam,Tim Iroegbunam,Tim,Iroegbunam,Iroegbunam,,Tim Iroegbunam,Everton,Everton,05t6z,304,1
+player_c1d5fef3,Enes Unal,Enes Unal,Enes,Ünal,Enes Ünal,,Enes Ünal,Bournemouth,Bournemouth,03sbh,98,1
+player_fe3916ae,Luka Vuskovic,Luka Vuskovic,Luka,Vušković,Vuskovic,,Luka Vušković,Tottenham Hotspur,Spurs,06v0y,578,1
+player_789e674b,Max Weiß,Max Weiß,Max,Weiß,Weiss,,Max Weiß,Burnley,Burnley,06v6m,183,1
+player_e16064e6,Antony,Antony,Antony,dos Santos,Antony,,Antony dos Santos,Manchester United,Man Utd,0649i,454,1
+player_3e42078b,Oliver Scarles,Oliver Scarles,Ollie,Scarles,Scarles,,Ollie Scarles,West Ham United,West Ham,06635,608,1
+player_5f6d2f33,Dennis Cirkin,Dennis Cirkin,Dennis,Cirkin,Cirkin,,Dennis Cirkin,Sunderland,Sunderland,05g4d,535,1
+player_0fa5ebae,Vitaly Janelt,Vitaly Janelt,Vitaly,Janelt,Janelt,,Vitaly Janelt,Brentford,Brentford,05tre,125,1
+player_dfb37f35,Mykhailo Mudryk,Mykhailo Mudryk,Mykhailo,Mudryk,Mudryk,,Mykhailo Mudryk,Chelsea,Chelsea,068a1,245,1
+player_734d8156,Sverre Nypan,Sverre Nypan,Sverre,Nypan,Nypan,,Sverre Nypan,Manchester City,Man City,06ys4,428,1
+player_5c2bc00c,Mark Travers,Mark Travers,Mark,Travers,Travers,,Mark Travers,Everton,Everton,04vy4,288,1
+player_8e40a1e6,Axel Tuanzebe,Axel Tuanzebe,Axel,Tuanzebe,Tuanzebe,,Axel Tuanzebe,Burnley,Burnley,03xrs,198,1
+player_ee427c63,Stefan Ortega,Stefan Ortega,Stefan,Ortega Moreno,Ortega Moreno,,Stefan Ortega Moreno,Manchester City,Man City,062cw,400,1
+player_e99acb85,Cheick Doucoure,Cheick Doucoure,Cheick,Doucouré,Doucouré,,Cheick Doucouré,Crystal Palace,Crystal Palace,062ot,268,1
+player_386094fb,Luis Guilherme,Luis Guilherme,,,,,,West Ham United,,06mgp,,1
+player_6c9c40df,Joe Willock,Joe Willock,Joe,Willock,Willock,,"Joe Willock,Joe White",Newcastle United,Newcastle,04ge6,494,1
+player_d5e3d1e8,Benoit Badiashile,Benoit Badiashile,Benoît,Badiashile Mukinayi,B.Badiashile,,Benoît Badiashile Mukinayi,Chelsea,Chelsea,06804,229,1
+player_da6dea98,Alex Moreno,Alex Moreno,Álex,Moreno Lopera,Alex Moreno,,Álex Moreno Lopera,Aston Villa,Aston Villa,0687b,43,1
+player_befff98c,Kristoffer Ajer,Kristoffer Ajer,Kristoffer,Ajer,Ajer,,Kristoffer Ajer,Brentford,Brentford,05uel,108,1
+player_641944fc,Harrison Armstrong,Harrison Armstrong,Harrison,Armstrong,Armstrong,,Harrison Armstrong,Everton,Everton,06onv,305,1
+player_6a8aad0d,Stefan Bajcetic,Stefan Bajcetic,Stefan,Bajčetić Maquieira,Bajcetic,,Stefan Bajčetić Maquieira,Liverpool,Liverpool,062p0,393,1
+player_01465fff,Odsonne Edouard,Odsonne Edouard,Odsonne,Édouard,Édouard,,Odsonne Édouard,Crystal Palace,Crystal Palace,05w9q,285,1
+player_2fa2fda1,Tom Heaton,Tom Heaton,Tom,Heaton,Heaton,,Tom Heaton,Manchester United,Man Utd,03dwz,434,1
+player_c7b08b50,Konstantinos Mavropanos,Konstantinos Mavropanos,Konstantinos,Mavropanos,Mavropanos,,Konstantinos Mavropanos,West Ham United,West Ham,04ml6,606,1
+player_3bbbea11,Darko Gyabi,Darko Gyabi,Karl,Darlow,Darlow,,"Karl Darlow,Darko Gyabi",Leeds United,Leeds,062du,341,1
+player_1750e47e,Largie Ramazani,Largie Ramazani,Largie,Ramazani,Ramazani,,Largie Ramazani,Leeds United,Leeds,05afj,357,1
+player_0bcb6f43,George Earthy,George Earthy,George,Earthy,Earthy,,George Earthy,West Ham United,West Ham,06dmn,620,1
+player_cd7d302a,Wes Foderingham,Wes Foderingham,Wes,Foderingham,Foderingham,,Wes Foderingham,West Ham United,West Ham,05n0a,601,1
+player_74a0e1fe,Andres García,Andres García,Joe,Gauci,Gauci,,"Joe Gauci,Andrés García",Aston Villa,Aston Villa,06r9v,34,1
+player_44f273ee,Omari Hutchinson,Omari Hutchinson,Omar,Richards,O.Richards,,"Omar Richards,Omari Hutchinson",Nottingham Forest,Nott'm Forest,05ubv,512,1
+player_ca09a440,Sam Johnstone,Sam Johnstone,Sam,Johnstone,Johnstone,,"Sam Johnstone,José Malheiro de Sá",Wolverhampton,Wolves,02xtd,627,1
+player_94c6804f,Arthur Masuaku,Arthur Masuaku,Arthur,Masuaku,Masuaku,,Arthur Masuaku,Sunderland,Sunderland,045yy,678,1
+player_7134b2d5,Hakon Valdimarsson,Hakon Valdimarsson,Hákon Rafn,Valdimarsson,Valdimarsson,,Hákon Rafn Valdimarsson,Brentford,Brentford,06jfe,105,1
+player_8fdd1edf,Radu Dragusin,Radu Dragusin,Brandon,Austin,Austin,,"Brandon Austin,Radu Drăgușin",Tottenham Hotspur,Spurs,06ime,566,1
+player_5ab97e43,James Milner,James Milner,James,Milner,Milner,,James Milner,Brighton,Brighton,02lv9,170,1
+player_13942435,Adam Webster,Adam Webster,Adam,Webster,Webster,,Adam Webster,Brighton,Brighton,056ir,153,1
+player_4eba476b,Carlos Miguel,Carlos Miguel,Carlos Miguel,dos Santos Pereira,C.Miguel,,"Carlos Miguel dos Santos Pereira,David Mota Veiga Teixeira do Carmo",Nottingham Forest,Nott'm Forest,06mx2,503,1
+player_0a711d86,Philip Billing,Philip Billing,Philip,Billing,Philip,,Philip Billing,Bournemouth,Bournemouth,04f67,89,1
+player_142578e1,Dario Essugo,Dario Essugo,Dário,Luís Essugo,D.Essugo,,Dário Luís Essugo,Chelsea,Chelsea,06uzv,247,1
+player_dd951016,Seamus Coleman,Seamus Coleman,Séamus,Coleman,Coleman,,Séamus Coleman,Everton,Everton,02lpl,294,1
+player_3ffe5f87,Ben Davies,Ben Davies,Ben,Davies,Davies,,Ben Davies,Tottenham Hotspur,Spurs,02oo1,571,1
+player_861ca722,Divine Mukasa,Divine Mukasa,,,,,,Manchester City,,06zxx,,1
+player_403be9e4,Armin Pécsi,Armin Pécsi,Ármin,Pécsi,Pécsi,,"Ármin Pécsi,Darwin Núñez Ribeiro",Liverpool,Liverpool,06v04,368,1
+player_1b1eedb7,Aaron Ramsey,Aaron Ramsey,Aaron,Ramsey,A.Ramsey,,Aaron Ramsey,Burnley,Burnley,05vyc,211,1
+player_67fea74f,Connor Roberts,Connor Roberts,Connor,Roberts,Roberts,,Connor Roberts,Burnley,Burnley,04azm,186,1
+player_0f1cd2ca,Morato,Morato,,,,,,Nottingham Forest,,06pig,,1
+player_ad2c6552,Asher Agbinone,Asher Agbinone,Asher,Agbinone,Agbinone,,Asher Agbinone,Crystal Palace,Crystal Palace,06nvc,274,1
+player_cb78c8f8,Walter Benítez,Walter Benítez,Walter,Benítez,Benitez,,Walter Benítez,Crystal Palace,Crystal Palace,06xze,254,1
+player_ce502deb,Issa Diop,Issa Diop,Issa,Diop,Diop,,"Issa Diop,Samuel Amissah",Fulham,Fulham,04qos,320,1
+player_788cae66,Sam Greenwood,Sam Greenwood,Sam,Byram,Byram,,"Sam Byram,Sam Greenwood",Leeds United,Leeds,05r4r,346,1
+player_e7e27cc5,Ilia Gruev,Ilia Gruev,Ilia,Gruev,Gruev,,Ilia Gruev,Leeds United,Leeds,06v01,356,1
+player_1f710018,Angus Gunn,Angus Gunn,Angus,Gunn,Gunn,,Angus Gunn,Nottingham Forest,Nott'm Forest,044i7,675,1
+player_7484e17a,Kalvin Phillips,Kalvin Phillips,Kalvin,Phillips,Phillips,,Kalvin Phillips,Manchester City,Man City,05n03,429,1
+player_f48106f7,Freddie Woodman,Freddie Woodman,Freddie,Woodman,Woodman,,Freddie Woodman,Liverpool,Liverpool,03m5i,369,1
+player_3b3126a0,Matthew Cox,Matthew Cox,Matthew,Cox,Cox,,Matthew Cox,Brentford,Brentford,05xtq,103,1
+player_be5b5381,Emil Krafth,Emil Krafth,Emil,Krafth,Krafth,,Emil Krafth,Newcastle United,Newcastle,05746,479,1
+player_7d28b93a,Blondy Nna Noukeu,Blondy Nna Noukeu,Blondy,Nna Noukeu,Nna Noukeu,,Blondy Nna Noukeu,Sunderland,Sunderland,06v0e,530,1
+player_418295ee,Youssef Chermiti,Youssef Chermiti,Youssef,Ramalho Chermiti,Y.Chermiti,,Youssef Ramalho Chermiti,Everton,Everton,06few,312,1
+player_bcbc3c1b,Fabio Silva,Fabio Silva,,,,,,Wolverhampton,,05o8k,,1
+player_65338222,Will Wright,Will Wright,,,,,,Liverpool,,06zrt,,1
+player_0c335707,Zach Abbott,Zach Abbott,Zach,Abbott,Abbott,,Zach Abbott,Nottingham Forest,Nott'm Forest,06442,513,1
+player_9a3d5520,Zeki Amdouni,Zeki Amdouni,Zeki,Amdouni,Amdouni,,Zeki Amdouni,Burnley,Burnley,06dn2,216,1
+player_7bb850cf,Daniel Bentley,Daniel Bentley,Daniel,Bentley,Bentley,,Daniel Bentley,Wolverhampton,Wolves,02lo6,629,1
+player_47df09b8,Lamare Bogarde,Lamare Bogarde,Lamare,Bogarde,Bogarde,,Lamare Bogarde,Aston Villa,Aston Villa,05r4h,44,1
+player_c1c0290b,Nathaniel Clyne,Nathaniel Clyne,Nathaniel,Clyne,Clyne,,Nathaniel Clyne,Crystal Palace,Crystal Palace,02t1k,263,1
+player_41c428ca,Jamaal Lascelles,Jamaal Lascelles,Jamaal,Lascelles,Lascelles,,Jamaal Lascelles,Newcastle United,Newcastle,03pig,480,1
+player_b52d34ca,Zach Marsh,Zach Marsh,Zach,Marsh,Marsh,,Zach Marsh,Crystal Palace,Crystal Palace,06do1,286,1
+player_26665812,Jeremy Sarmiento,Jeremy Sarmiento,,,,,,Brighton,,05x9k,,1
+player_bf867592,Isaac Schmidt,Isaac Schmidt,Isaac,Schmidt,Schmidt,,Isaac Schmidt,Leeds United,Leeds,06uzx,349,1
+player_c715b47c,Matt Targett,Matt Targett,Matt,Targett,Targett,,Matt Targett,Newcastle United,Newcastle,0372y,484,1
+player_d1af7580,Ashley Barnes,Ashley Barnes,Ashley,Barnes,Barnes,,Ashley Barnes,Burnley,Burnley,03dxr,218,1
+player_72ce2441,Sebastiaan Bornauw,Sebastiaan Bornauw,Sebastiaan,Bornauw,Bornauw,,Sebastiaan Bornauw,Leeds United,Leeds,06y28,345,1
+player_797f6d83,Romelle Donovan,Romelle Donovan,Romelle,Donovan,Donovan,,Romelle Donovan,Brentford,Brentford,06xzb,130,1
+player_df382e82,Tyler Fredricson,Tyler Fredricson,Tyler,Fredricson,Fredricson,,Tyler Fredricson,Manchester United,Man Utd,064op,446,1
+player_c34f925c,Enso Gonzalez,Enso Gonzalez,Enso,González Medina,Gonzalez,,Enso González Medina,Wolverhampton,Wolves,06fwo,652,1
+player_5fe3d9ee,Gustavo Nunes,Gustavo Nunes,Gustavo,Nunes Fernandes Gomes,Nunes,,Gustavo Nunes Fernandes Gomes,Brentford,Brentford,06phr,127,1
+player_8239d39c,Mads Roerslev,Mads Roerslev,Mads,Roerslev Rasmussen,Roerslev,,Mads Roerslev Rasmussen,Brentford,Brentford,05tr5,112,1
+player_f5567020,Fabio Vieira,Fabio Vieira,Fábio,Ferreira Vieira,Fábio Vieira,,Fábio Ferreira Vieira,Arsenal,Arsenal,061z3,23,1
+player_b9c7a209,Joshua Wilson-Esbrand,Joshua Wilson-Esbrand,,,,,,Manchester City,,05wwd,,1
+player_f3da892b,Ajibola Alese,Ajibola Alese,Aji,Alese,Alese,,Aji Alese,Sunderland,Sunderland,05ogg,533,1
+player_b6e98f12,Willy Boly,Willy Boly,Willy,Boly,Boly,,Willy Boly,Nottingham Forest,Nott'm Forest,04qr0,514,1
+player_d82f968c,Maxwel Cornet,Maxwel Cornet,Maxwel,Cornet,Cornet,,Maxwel Cornet,West Ham United,West Ham,05w90,617,1
+player_ae6b6fa5,Leander Dendoncker,Leander Dendoncker,Leander,Dendoncker,Dendoncker,,Leander Dendoncker,Aston Villa,Aston Villa,04u6i,61,1
+player_534b8536,Bryan Gil,Bryan Gil,Bryan,Gil Salvatierra,Bryan,,Bryan Gil Salvatierra,Tottenham Hotspur,Spurs,05uh9,590,1
+player_387ad260,Samuel Iling-Junior,Samuel Iling-Junior,Samuel,Iling-Junior,Iling Jr,,Samuel Iling-Junior,Aston Villa,Aston Villa,06mnb,51,1
+player_100907e3,Tom King,Tom King,Tom,King,King,,Tom King,Everton,Everton,06cmt,630,1
+player_ecbf00a6,Romaine Mundle,Romaine Mundle,Romaine,Mundle,Mundle,,Romaine Mundle,Sunderland,Sunderland,05udw,548,1
+player_332ab33a,Lewis Orford,Lewis Orford,Lewis,Orford,Orford,,Lewis Orford,West Ham United,West Ham,066iz,622,1
+player_57466af7,Seung-Soo Park,Seung-Soo Park,Mark,Gillespie,Gillespie,,"Mark Gillespie,Seung-Soo Park",Newcastle United,Newcastle,06zc0,471,1
+player_99b50019,Jesurun Rak-Sakyi,Jesurun Rak-Sakyi,Jesurun,Rak-Sakyi,J.Rak-Sakyi,,Jesurun Rak-Sakyi,Crystal Palace,Crystal Palace,05rjn,278,1
+player_3a75a2df,Dane Scarlett,Dane Scarlett,Dane,Scarlett,Scarlett,,Dane Scarlett,Tottenham Hotspur,Spurs,05nip,599,1
+player_d85fc099,Joe Worrall,Joe Worrall,Joe,Worrall,Worrall,,Joe Worrall,Burnley,Burnley,061xw,199,1
+player_4a720c28,Jordan Beyer,Jordan Beyer,Jordan,Beyer,Jordan,,Jordan Beyer,Burnley,Burnley,06clx,194,1
+player_2d4c0369,Tawanda Chirewa,Tawanda Chirewa,Tawanda,Chirewa,Chirewa,,Tawanda Chirewa,Wolverhampton,Wolves,06ib6,650,1
+player_b3d479c5,Bashir Humphreys,Bashir Humphreys,Bashir,Humphreys,Humphreys,,Bashir Humphreys,Burnley,Burnley,066sh,193,1
+player_647e5b5d,Sasa Kalajdzic,Sasa Kalajdzic,Saša,Kalajdžić,Kalajdžić,,Saša Kalajdžić,Wolverhampton,Wolves,06492,656,1
+player_23c1382b,Caleb Kporha,Caleb Kporha,Caleb,Kporha,Kporha,,Caleb Kporha,Crystal Palace,Crystal Palace,06nvb,265,1
+player_4809200b,Enock Agyei,Enock Agyei,Enock,Agyei,Boateng,,Enock Agyei,Burnley,Burnley,06cly,203,1
+player_27500a33,Milan Aleksic,Milan Aleksic,Milan,Aleksić,Aleksić,,"Milan Aleksić,Ian Poveda-Ocampo",Sunderland,Sunderland,06v0v,546,1
+player_4cada443,Aaron Anselmino,Aaron Anselmino,Aarón,Anselmino,Anselmino,,Aarón Anselmino,Chelsea,Chelsea,06r5m,234,1
+player_75a3bf2b,Alan Browne,Alan Browne,Alan,Browne,Browne,,Alan Browne,Sunderland,Sunderland,06v0k,555,1
+player_a2f5ba70,Hannes Delcroix,Hannes Delcroix,Hannes,Delcroix,Delcroix,,Hannes Delcroix,Burnley,Burnley,06fuh,188,1
+player_aa441d8d,William Dennis,William Dennis,Will,Dennis,Dennis,,"Will Dennis,Illia Zabarnyi",Bournemouth,Bournemouth,056as,68,1
+player_221cbc61,Romain Faivre,Romain Faivre,Romain,Faivre,Faivre,,Romain Faivre,Bournemouth,Bournemouth,06jgk,92,1
+player_02fd575d,Leo Fuhr Hjelde,Leo Fuhr Hjelde,Leo Fuhr,Hjelde,Hjelde,,Leo Fuhr Hjelde,Sunderland,Sunderland,05x12,536,1
+player_251bf5fb,Niall Huggins,Niall Huggins,Niall,Huggins,Huggins,,Niall Huggins,Sunderland,Sunderland,05r2t,537,1
+player_2639f8bf,Yunus Konak,Yunus Konak,Yunus Emre,Konak,Konak,,Yunus Emre Konak,Brentford,Brentford,06ils,131,1
+player_b2e8a2ea,Paris Maghoma,Paris Maghoma,Jayden,Meghoma,Meghoma,,"Jayden Meghoma,Paris Maghoma,Myles Peart-Harris",Brentford,Brentford,04tsf,118,1
+player_c7fd39b4,Calvin Ramsay,Calvin Ramsay,Calvin,Ramsay,Ramsay,,Calvin Ramsay,Liverpool,Liverpool,061z5,380,1
+player_0d36a186,Remy Rees-Dottin,Remy Rees-Dottin,Remy,Rees-Dottin,Rees-Dottin,,Remy Rees-Dottin,Bournemouth,Bournemouth,06r3w,687,1
+player_bb738c81,Kaden Rodney,Kaden Rodney,Kaden,Rodney,Rodney,,Kaden Rodney,Crystal Palace,Crystal Palace,062oi,281,1
+player_f45398ba,Albert Sambi Lokonga,Albert Sambi Lokonga,Albert,Sambi Lokonga,Sambi,,Albert Sambi Lokonga,Arsenal,Arsenal,05ue3,29,1
+player_62882a2a,Abdallah Sima,Abdallah Sima,Abdallah,Sima,Sima,,Abdallah Sima,Brighton,Brighton,062cj,165,1
+player_868c2e8c,Kota Takai,Kota Takai,Takai,Kōta,Takai,,Takai Kōta,Tottenham Hotspur,Spurs,06ya6,577,1
+player_839e9960,Mike Tresor,Mike Tresor,Mike,Trésor Ndayishimiye,Trésor,,Mike Trésor Ndayishimiye,Burnley,Burnley,06fy5,214,1
+player_bad3cd8f,Rhys Williams,Rhys Williams,Rhys,Williams,R.Williams,,Rhys Williams,Liverpool,Liverpool,05oji,379,1
+player_ff16e09d,Eric da Silva Moreira,Eric da Silva Moreira,Eric,da Silva Moreira,Da Silva Moreira,,Eric da Silva Moreira,Nottingham Forest,Nott'm Forest,06mnd,523,1
+player_31449a5e,Harrison Ashby,Harrison Ashby,Harrison,Ashby,Ashby,,Harrison Ashby,Newcastle United,Newcastle,05ogh,482,1
+player_74edce26,Alex Cairns,Alex Cairns,Alex,Cairns,Cairns,,Alex Cairns,Leeds United,Leeds,06uzw,340,1
+player_588db17f,Emmanuel Dennis,Emmanuel Dennis,,,,,,Nottingham Forest,,05tz8,,1
+player_2bee9f36,Martial Godo,Martial Godo,Martial,Godo,Godo,,Martial Godo,Fulham,Fulham,06441,333,1
+player_36986887,Tyrell Malacia,Tyrell Malacia,Tyrell,Malacia,Malacia,,Tyrell Malacia,Manchester United,Man Utd,062ft,448,1
+player_4072df49,John Ruddy,John Ruddy,,,,,,Newcastle United,,02m3v,,1
+player_116c0434,Max Thompson,Max Thompson,,,,,,Newcastle United,,06zeg,,1
+player_7d384e62,Ahmed Abdullahi,Ahmed Abdullahi,Abdoullah,Ba,Ba,,"Abdoullah Ba,Ahmed Abdullahi",Sunderland,Sunderland,06v0u,554,1
+player_43064186,Rio Cardines,Rio Cardines,Rio,Cardines,Cardines,,Rio Cardines,Crystal Palace,Crystal Palace,06zbt,690,1
+player_1d15ab49,Harrison Jones,Harrison Jones,Harrison,Jones,H.Jones,,Harrison Jones,Sunderland,Sunderland,06v0q,557,1
+player_cec6239c,Benson Manuel,Benson Manuel,Manuel,Benson Hedilazio,Benson,,Manuel Benson Hedilazio,Burnley,Burnley,06c4p,201,1
+player_ccd406db,Benjamin Arthur,Benjamin Arthur,Benjamin,Arthur,Arthur,,"Benjamin Arthur,Benjamin Fredrick",Brentford,Brentford,06kwh,114,1
+player_cc315e02,Ellery Balcombe,Ellery Balcombe,Caoimhín,Kelleher,Kelleher,,"Caoimhín Kelleher,Ellery Balcombe",Brentford,Brentford,05u40,101,1
+player_97f41605,Josh Bowler,Josh Bowler,,,,,,Nottingham Forest,,06cm7,,1
+player_7439b810,Luke Browne,Luke Browne,,,,,,Crystal Palace,,06zoe,,1
+player_fb7a5cde,Jun'ai Byfield,Jun'ai Byfield,,,,,,Tottenham Hotspur,,06zc3,,1
+player_ce347aef,Josh Davidson,Josh Davidson,,,,,,Liverpool,,06zrr,,1
+player_3cf650b3,Krisztian Hegyi,Krisztian Hegyi,Krisztián,Hegyi,Hegyi,,Krisztián Hegyi,West Ham United,West Ham,0645w,602,1
+player_24cd2714,Michael Laffey,Michael Laffey,,,,,,Liverpool,,06zrs,,1
+player_5672e499,Giovanni Leoni,Giovanni Leoni,Giovanni,Leoni,Leoni,,Giovanni Leoni,Liverpool,Liverpool,0701y,692,1
+player_b8be11ba,Thomas McGill,Thomas McGill,Tom,McGill,McGill,,Tom McGill,Brighton,Brighton,05rbn,140,1
+player_a11ba4a7,Callan McKenna,Callan McKenna,Callan,McKenna,McKenna,,Callan McKenna,Bournemouth,Bournemouth,06jgu,69,1
+player_4943ffe0,Timothee Pembélé,Timothee Pembélé,Timothée,Pembélé,Pembele,,Timothée Pembélé,Sunderland,Sunderland,06xzk,540,1
+player_dbc01e74,Nazariy Rusyn,Nazariy Rusyn,Nazarii,Rusyn,Rusyn,,Nazarii Rusyn,Sunderland,Sunderland,06xzq,564,1
+player_94cf8bd1,Luis Hemir Silva Semedo,Luis Hemir Silva Semedo,Luís Hemir,Silva Semedo,Luís Hemir,,Luís Hemir Silva Semedo,Sunderland,Sunderland,06xzp,563,1
+player_3309da0a,Adam Berry,Adam Berry,,,,,,Nottingham Forest,,0700s,,1
+player_6ac0d5d6,Etienne Green,Etienne Green,Etienne,Green,Green,,Etienne Green,Burnley,Burnley,06uzk,184,1
+player_63da5921,Vaclav Hladky,Vaclav Hladky,Václav,Hladký,Hladký,,Václav Hladký,Burnley,Burnley,06mfw,185,1
+player_744f80a2,Andy Moran,Andy Moran,,,,,,Brighton,,05vyh,,1
+player_686d57a8,Marko Stamenic,Marko Stamenic,Marko,Stamenić,Stamenic,,Marko Stamenić,Nottingham Forest,Nott'm Forest,06mmk,524,1
+player_9417bed3,Nectarios Triantis,Nectarios Triantis,Nectarios,Triantis,Triantis,,Nectarios Triantis,Sunderland,Sunderland,06xzl,559,1
+player_b850ced5,James Wright,James Wright,James,Wright,Wright,,James Wright,Aston Villa,Aston Villa,06avm,688,1
+player_52aa4fb5,Julian Eyestone,Julian Eyestone,Julian,Eyestone,Eyestone,,Julian Eyestone,Brentford,Brentford,06on4,104,1
+player_f7ddf06a,Arnaud Kalimuendo,Arnaud Kalimuendo,Arnaud,Kalimuendo,Kalimuendo,,Arnaud Kalimuendo,Nottingham Forest,Nott'm Forest,0703h,696,1
+player_7503bf9e,Jay Matete,Jay Matete,Jay,Matete,Matete,,Jay Matete,Sunderland,Sunderland,06xzo,558,1
+player_78412b7f,Nordi Mukiele,Nordi Mukiele,Nordi,Mukiele,Mukiele,,Nordi Mukiele,Sunderland,Sunderland,0703c,694,1
+player_4d843a6d,Trey Ogunsuyi,Trey Ogunsuyi,,,,,,Sunderland,,06v0w,,1
+player_0e20b1bd,Jackson Tchatchoua,Jackson Tchatchoua,Jackson,Tchatchoua,Tchatchoua,,Jackson Tchatchoua,Wolverhampton,Wolves,070bg,695,1
+player_70d0f2cf,Ibrahima Konate,Ibrahima Konate,Ibrahima,Konaté,Konaté,,Ibrahima Konaté,Liverpool,Liverpool,05u7f,374,1
+player_445a5004,Raul Jimenez,Raul Jimenez,Raúl,Jiménez Rodríguez,Raúl,,Raúl Jiménez Rodríguez,Fulham,Fulham,04qrc,337,1
+player_22016818,Max Kilman,Max Kilman,Maximilian,Kilman,Kilman,,Maximilian Kilman,West Ham United,West Ham,04yey,605,1
+player_0f0a68e3,Ezri Konsa,Ezri Konsa,Ezri,Konsa Ngoyo,Konsa,,Ezri Konsa Ngoyo,Aston Villa,Aston Villa,052ca,38,1
+player_83ce166c,James Hill,James Hill,James,Hill,Hill,,James Hill,Bournemouth,Bournemouth,061vb,77,1
+player_f00fe3df,Aaron Hickey,Aaron Hickey,Aaron,Hickey,Hickey,,Aaron Hickey,Brentford,Brentford,062og,116,1
+player_20d7a14c,Calvin Bassey,Calvin Bassey,Calvin,Bassey,Bassey,,Calvin Bassey,Fulham,Fulham,0554g,318,1
+player_2223fcda,Oliver Sonne,Oliver Sonne,Oliver,Sonne,Sonne,,Oliver Sonne,Burnley,Burnley,06uzl,197,1
+player_1cacf78c,Jurrien Timber,Jurrien Timber,Jurriën,Timber,J.Timber,,Jurriën Timber,Arsenal,Arsenal,06dmj,8,1
+player_22cb8402,Evanilson,Evanilson,,,,,,Bournemouth,,06p6j,,1
+player_7cb4f099,Andrew Robertson,Andrew Robertson,Andrew,Robertson,Robertson,,Andrew Robertson,Liverpool,Liverpool,03gu5,372,1
+player_6ef08b8d,Joseph Gomez,Joseph Gomez,,,,,,Liverpool,,03r93,,1
+player_3e5577cb,Hjalmar Ekdal,Hjalmar Ekdal,Hjalmar,Ekdal,Ekdal,,Hjalmar Ekdal,Burnley,Burnley,06c4h,190,1
+player_df1b6d6f,Kaoru Mitoma,Kaoru Mitoma,Mitoma,Kaoru,Mitoma,,Mitoma Kaoru,Brighton,Brighton,062ci,157,1
+player_0e5e5ae6,Alisson,Alisson,Alisson,Becker,A.Becker,,Alisson Becker,Liverpool,Liverpool,04sjt,366,1
+player_59e619c6,Mads Hermansen,Mads Hermansen,Mads,Hermansen,Hermansen,,Mads Hermansen,West Ham United,West Ham,06mga,679,1
+player_bd6724d2,Tom Cairney,Tom Cairney,Tom,Cairney,Cairney,,Tom Cairney,Fulham,Fulham,0328q,331,1
+player_4236e4b7,Myles Lewis-Skelly,Myles Lewis-Skelly,Myles,Lewis-Skelly,Lewis-Skelly,,Myles Lewis-Skelly,Arsenal,Arsenal,066sd,10,1
+player_b6758c38,Nayef Aguerd,Nayef Aguerd,Nayef,Aguerd,N.Aguerd,,Nayef Aguerd,West Ham United,West Ham,0620k,607,1
+player_ee57f924,Toti,Toti,,,,,,Wolverhampton,,05yg5,,1
+player_dca7e016,David Møller Wolfe,David Møller Wolfe,David,Møller Wolfe,Møller Wolfe,,David Møller Wolfe,Wolverhampton,Wolves,06zqk,682,1
+player_e05775df,Ferdi Kadioglu,Ferdi Kadioglu,Ferdi,Kadıoğlu,F.Kadıoğlu,,Ferdi Kadıoğlu,Brighton,Brighton,06phe,148,1
+player_6d0f3611,Emmanuel Agbadou,Emmanuel Agbadou,Emmanuel,Agbadou,Agbadou,,Emmanuel Agbadou,Wolverhampton,Wolves,06r7k,631,1
+player_f572db19,Matt Doherty,Matt Doherty,Matt,Doherty,Doherty,,Matt Doherty,Wolverhampton,Wolves,02m11,632,1
+player_7687f5fe,David Raya Martín,,David,Raya Martín,Raya,,David Raya Martín,,Arsenal,,1,1
+player_7cacb516,Tommy Setford,,Tommy,Setford,Setford,,Tommy Setford,,Arsenal,,4,1
+player_1dbdf32f,Brayden Clarke,,Brayden,Clarke,Clarke,,Brayden Clarke,,Arsenal,,13,1
+player_2bc208dc,Maldini Kacurri,,Maldini,Kacurri,Kacurri,,Maldini Kacurri,,Arsenal,,14,1
+player_2b25ac9a,Josh Nichols,,Josh,Nichols,Nichols,,Josh Nichols,,Arsenal,,15,1
+player_528ae396,Martin Ødegaard,,Martin,Ødegaard,Ødegaard,,Martin Ødegaard,,Arsenal,,17,1
+player_2c832d79,Martín Zubimendi Ibáñez,,Martín,Zubimendi Ibáñez,Zubimendi,,Martín Zubimendi Ibáñez,,Arsenal,,26,1
+player_8cc824f6,Filip Marschall,,Filip,Marschall,Marschall,,Filip Marschall,,Aston Villa,,35,1
+player_7bdeb200,Lino da Cruz Sousa,,Lino,da Cruz Sousa,Sousa,,Lino da Cruz Sousa,,Aston Villa,,45,1
+player_77e1f56e,Yasin Özcan,,Yasin,Özcan,Yasin,,Yasin Özcan,,Aston Villa,,46,1
+player_cc0de91c,Enzo Barrenechea,,Enzo,Barrenechea,Barrenechea,,Enzo Barrenechea,,Aston Villa,,56,1
+player_2ee2bd9e,Ben Broggio,,Ben,Broggio,Broggio,,Ben Broggio,,Aston Villa,,60,1
+player_1fd72f6b,Kadan Young,,Kadan,Young,Young,,Kadan Young,,Aston Villa,,63,1
+player_16db358d,Zépiqueno Redmond,,Zépiqueno,Redmond,Redmond,,Zépiqueno Redmond,,Aston Villa,,65,1
+player_8c4e0a81,Owen Dodgson,,Owen,Dodgson,Dodgson,,Owen Dodgson,,Burnley,,189,1
+player_f2bf7f8b,Shurandy Sambo,,Shurandy,Sambo,Sambo,,Shurandy Sambo,,Burnley,,196,1
+player_ed627a9c,Darko Churlinov,,Darko,Churlinov,Churlinov,,Darko Churlinov,,Burnley,,204,1
+player_46d363a1,Oluwaseun Adewumi,,Oluwaseun,Adewumi,Adewumi,,Oluwaseun Adewumi,,Burnley,,212,1
+player_7b322b4e,Michael Obafemi,,Michael,Obafemi,Obafemi,,Michael Obafemi,,Burnley,,219,1
+player_8a2873ae,Norberto Murara Neto,,Norberto,Murara Neto,Neto,,Norberto Murara Neto,,Bournemouth,,66,1
+player_21828b4c,Matai Akinmboni,,Matai,Akinmboni,Akinmboni,,Matai Akinmboni,,Bournemouth,,75,1
+player_ae2df7b0,Dominic Sadi,,Dominic,Sadi,Sadi,,"Daniel Adu-Adjei,Dominic Sadi",,Bournemouth,,94,1
+player_45be0c82,Zain Silcott-Duberry,,Zain,Silcott-Duberry,Silcott-Duberry,,Zain Silcott-Duberry,,Bournemouth,,95,1
+player_63624ddc,Francisco Evanilson de Lima Barbosa,,Francisco Evanilson,de Lima Barbosa,Evanilson,,Francisco Evanilson de Lima Barbosa,,Bournemouth,,97,1
+player_48f91dda,Kim Ji-soo,,Kim,Ji-soo,Ji-soo,,Kim Ji-soo,,Brentford,,117,1
+player_2f165752,Ryan Trevitt,,Ryan,Trevitt,Trevitt,,Ryan Trevitt,,Brentford,,134,1
+player_0130d3c1,Iwan Morgan,,Iwan,Morgan,Morgan,,Iwan Morgan,,Brentford,,137,1
+player_c975ebc7,Kjell Scherpen,,Kjell,Scherpen,Scherpen,,Kjell Scherpen,,Brighton,,142,1
+player_96fe0a4e,Pervis Estupiñán Tenorio,,Pervis,Estupiñán Tenorio,Estupiñan,,Pervis Estupiñán Tenorio,,Brighton,,147,1
+player_d4bc19e5,Igor Julio dos Santos de Paulo,,Igor Julio,dos Santos de Paulo,Igor,,Igor Julio dos Santos de Paulo,,Brighton,,149,1
+player_1900a9b7,Jacob Slater,,Jacob,Slater,Slater,,Jacob Slater,,Brighton,,155,1
+player_41bbb747,Jeremy Sarmiento Morante,,Jeremy,Sarmiento Morante,Sarmiento,,Jeremy Sarmiento Morante,,Brighton,,171,1
+player_3c092954,Malick Yalcouyé,,Malick,Yalcouyé,Yalcouye,,Malick Yalcouyé,,Brighton,,174,1
+player_73f70ad1,Adrian Mazilu,,Adrian,Mazilu,Mazilu,,Adrian Mazilu,,Brighton,,176,1
+player_e44d824f,Andrew Moran,,Andrew,Moran,Moran,,Andrew Moran,,Brighton,,177,1
+player_75d0087e,Evan Ferguson,,Evan,Ferguson,Ferguson,,Evan Ferguson,,Brighton,,179,1
+player_01beb465,Mike Penders,,Mike,Penders,Penders,,Mike Penders,,Chelsea,,222,1
+player_a30dee9f,Mamadou Sarr,,Mamadou,Sarr,M.Sarr,,Mamadou Sarr,,Chelsea,,231,1
+player_42aeecbe,Joao Pedro,,João Pedro,Junqueira de Jesus,João Pedro,,"João Pedro Junqueira de Jesus, Joao Pedro, João Pedro Junqueira de Jesus",,Chelsea,05g2o,249,1
+player_a0b3c45e,Chadi Riad Dnanou,,Chadi,Riad Dnanou,Chadi Riad,,Chadi Riad Dnanou,,Crystal Palace,,262,1
+player_e60a3c9b,Rob Holding,,Rob,Holding,Holding,,Rob Holding,,Crystal Palace,,264,1
+player_ef1a9682,Malcolm Ebiowei,,Malcolm,Ebiowei,Ebiowei,,Malcolm Ebiowei,,Crystal Palace,,277,1
+player_2bf18baa,David Ozoh,,David,Ozoh,Ozoh,,David Ozoh,,Crystal Palace,,280,1
+player_2cfa47c7,Roman Dixon,,Roman,Dixon,Dixon,,Roman Dixon,,Everton,,297,1
+player_1fe3cfc2,Reece Welch,,Reece,Welch,Welch,,Reece Welch,,Everton,,298,1
+player_5a280264,Callum Bates,,Callum,Bates,Bates,,Callum Bates,,Everton,,306,1
+player_4a8e71c1,Coby Ebere,,Coby,Ebere,Ebere,,Coby Ebere,,Everton,,307,1
+player_63264872,Isaac Heath,,Isaac,Heath,Heath,,Isaac Heath,,Everton,,308,1
+player_2ffc9c27,Jenson Metcalfe,,Jenson,Metcalfe,Metcalfe,,Jenson Metcalfe,,Everton,,309,1
+player_7393d619,Norberto Bercique Gomes Betuncal,,Norberto Bercique,Gomes Betuncal,Beto,,Norberto Bercique Gomes Betuncal,,Everton,,311,1
+player_5ba1cc13,Martin Sherif,,Martin,Sherif,Sherif,,Martin Sherif,,Everton,,313,1
+player_3293baa7,Tanaka Ao,,Tanaka,Ao,Tanaka,,Tanaka Ao,,Leeds,,358,1
+player_057679d2,Charlie Crew,,Charlie,Crew,Crew,,Charlie Crew,,Leeds,,359,1
+player_2fd8dd4e,Mateo Joseph Fernández-Regatillo,,Mateo,Joseph Fernández-Regatillo,Mateo Joseph,,Mateo Joseph Fernández-Regatillo,,Leeds,,364,1
+player_56889f28,Amara Nallo,,Amara,Nallo,Nallo,,Amara Nallo,,Liverpool,,378,1
+player_36d5605b,Luis Díaz Marulanda,,Luis,Díaz Marulanda,Luis Díaz,,Luis Díaz Marulanda,,Liverpool,,383,1
+player_3e61ec47,James McConnell,,James,McConnell,McConnell,,James McConnell,,Liverpool,,394,1
+player_6905ae09,Tyler Morton,,Tyler,Morton,Morton,,Tyler Morton,,Liverpool,,395,1
+player_5973ac45,Jayden Danns,,Jayden,Danns,Danns,,Jayden Danns,,Liverpool,,398,1
+player_7a0563bd,Elyh Harrison,,Elyh,Harrison,Harrison,,Elyh Harrison,,Man Utd,,433,1
+player_443449f0,Dermot Mee,,Dermot,Mee,Mee,,Dermot Mee,,Man Utd,,435,1
+player_fde35352,Diego León Blanco,Diogo Dalot,Diego,León Blanco,D.Leon,,"Diogo Dalot Teixeira,Diego León Blanco",Manchester United,Man Utd,04qfz,439,1
+player_f2f36fbc,Marcus Rashford,,Marcus,Rashford,Rashford,,Marcus Rashford,,Man Utd,,451,1
+player_90b31e1b,Toby Collyer,,Toby,Collyer,Collyer,,Toby Collyer,,Man Utd,,460,1
+player_59992536,Jayce Fitzgerald,,Jayce,Fitzgerald,Fitzgerald,,Jayce Fitzgerald,,Man Utd,,461,1
+player_1e9ff420,Jack Fletcher,,Jack,Fletcher,J.Fletcher,,"Jack Moorhouse,Jack Fletcher",,Man Utd,,462,1
+player_aba90c13,Chido Obi,,Chido,Obi,Obi,,Chido Obi,,Man Utd,,467,1
+player_6dc83273,Ethan Wheatley,,Ethan,Wheatley,Wheatley,,Ethan Wheatley,,Man Utd,,468,1
+player_2b825cf6,Odysseas Vlachodimos,,Odysseas,Vlachodimos,Odysseas,,Odysseas Vlachodimos,,Newcastle,,472,1
+player_70dd2fd0,Miodrag Pivaš,,Miodrag,Pivaš,Pivas,,Miodrag Pivaš,,Newcastle,,483,1
+player_b2477a55,Antoñito Cordero Campillo,,Antoñito,Cordero Campillo,Antoñito C.,,Antoñito Cordero Campillo,,Newcastle,,492,1
+player_351d824e,Isaac Hayden,,Isaac,Hayden,Hayden,,Isaac Hayden,,Newcastle,,495,1
+player_0dee299c,Garang Kuol,,Garang,Kuol,Kuol,,Garang Kuol,,Newcastle,,496,1
+player_842e72f7,Lewis O'Brien,,Lewis,O'Brien,O'Brien,,Lewis O'Brien,,Nott'm Forest,,520,1
+player_7f71b826,Joe Anderson,Joseph Anderson,Joe,Anderson,Anderson,,Joe Anderson,Sunderland,Sunderland,05uh0,534,1
+player_811bad05,Pierre Ekwah Elimby,,Pierre,Ekwah Elimby,Ekwah,,Pierre Ekwah Elimby,,Sunderland,,556,1
+player_4633d9b0,Ashley Phillips,,Ashley,Phillips,Phillips,,Ashley Phillips,,Spurs,,576,1
+player_bd520234,Son Heung-min,,Son,Heung-min,Son,,Son Heung-min,,Spurs,,579,1
+player_75c81e2f,Yang Min-hyeok,,Yang,Min-hyeok,Min-hyeok,,Yang Min-hyeok,,Spurs,,594,1
+player_a8f8d159,Will Lankshear,,Will,Lankshear,Lankshear,,Will Lankshear,,Spurs,,598,1
+player_778a7470,Kaelan Casey,,Kaelan,Casey,Casey,,Kaelan Casey,,West Ham,,611,1
+player_aa37e944,Luis Guilherme Lira dos Santos,,Luis Guilherme,Lira dos Santos,L.Guilherme,,Luis Guilherme Lira dos Santos,,West Ham,,619,1
+player_6b1bbd31,Hugo Bueno López,,Hugo,Bueno López,H.Bueno,,Hugo Bueno López,,Wolves,,633,1
+player_c74c5dbd,Toti Gomes,,Toti,Gomes,Toti,,Toti Gomes,,Wolves,,637,1
+player_5d1f4a5c,Bastien Meupiyou Menadjou,,Bastien,Meupiyou Menadjou,Meupiyou,,Bastien Meupiyou Menadjou,,Wolves,,639,1
+player_cabe212f,Alfie Pond,,Alfie,Pond,Pond,,Alfie Pond,,Wolves,,641,1
+player_e6411d63,Fer López González,,Fer,López González,Fer López,,Fer López González,,Wolves,,645,1
+player_3d9af301,João Victor Gomes da Silva,,João Victor,Gomes da Silva,Gomes,,João Victor Gomes da Silva,,Wolves,,646,1
+player_3bb6160d,Gonçalo Manuel Ganchinho Guedes,,Gonçalo Manuel,Ganchinho Guedes,Guedes,,Gonçalo Manuel Ganchinho Guedes,,Wolves,,647,1
+player_b022713c,Boubacar Traoré,,Boubacar,Traoré,B.Traore,,Boubacar Traoré,,Wolves,,649,1
+player_4fbbc3e2,Tom Edozie,,Tom,Edozie,Edozie,,Tom Edozie,,Wolves,,651,1
+player_e603ecc1,Joe Hodge,,Joe,Hodge,Hodge,,Joe Hodge,,Wolves,,653,1
+player_b63df8b7,Fábio Soares Silva,,Fábio,Soares Silva,Fábio Silva,,Fábio Soares Silva,,Wolves,,655,1
+player_e1a361f8,Leon Chiwome,,Leon,Chiwome,Chiwome,,Leon Chiwome,,Wolves,,657,1
+player_2e0a88f1,Nathan Fraser,,Nathan,Fraser,Fraser,,Nathan Fraser,,Wolves,,658,1
+player_055ca496,Martin Zubimendi,Martin Zubimendi,,,,,,Arsenal,,06y9z,,1
+player_12b93f1a,Marcos Senesi,Marcos Senesi,,,,,,Bournemouth,,063e7,,1
+player_b4c96c4e,Rodrigo Gomes,Rodrigo Gomes,,,,,,Wolverhampton,,06mn8,,1
+player_8f5870b3,Chido Obi-Martin,Chido Obi-Martin,,,,,,Manchester United,,06roj,,1
+player_ffcb7a03,Igor Julio,Igor Julio,,,,,,Brighton,,06eka,,1
+player_27e4fe6c,Chadi Riad,Chadi Riad,,,,,,Crystal Palace,,06mnn,,1
+player_280392ee,Mateus Mané,Mateus Mané,,,,,,Wolverhampton,,06rpm,,1
+player_db61c2e9,Jose Sa,Jose Sa,,,,,,Wolverhampton,,05udg,,1

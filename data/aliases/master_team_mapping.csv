@@ -1,0 +1,21 @@
+master_team_id,canonical_name,canonical_code,league,fantrax_name,fantrax_code,fpl_name,fpl_code,draft_name,draft_code,fixtures_name,fixtures_code,created_date,last_updated,notes
+team_001,Arsenal,ARS,Premier League,Arsenal,ARS,Arsenal,ARS,ARS,ARS,Arsenal,ARS,2025-01-01,2025-01-01,North London club
+team_002,Aston Villa,AVL,Premier League,Aston Villa,AVL,Aston Villa,AVL,AVL,AVL,Aston Villa,AVL,2025-01-01,2025-01-01,Birmingham based club
+team_003,Brighton & Hove Albion,BHA,Premier League,Brighton,BHA,Brighton,BHA,BHA,BHA,Brighton & Hove Albion,BHA,2025-01-01,2025-01-01,South coast club
+team_004,Burnley,BUR,Premier League,Burnley,BUR,Burnley,BUR,BUR,BUR,Burnley,BUR,2025-01-01,2025-01-01,Promoted club 2025
+team_005,Chelsea,CHE,Premier League,Chelsea,CHE,Chelsea,CHE,CHE,CHE,Chelsea,CHE,2025-01-01,2025-01-01,West London club
+team_006,Crystal Palace,CRY,Premier League,Crystal Palace,CRY,Crystal Palace,CRY,CRY,CRY,Crystal Palace,CRY,2025-01-01,2025-01-01,South London club
+team_007,Everton,EVE,Premier League,Everton,EVE,Everton,EVE,EVE,EVE,Everton,EVE,2025-01-01,2025-01-01,Merseyside club
+team_008,Fulham,FUL,Premier League,Fulham,FUL,Fulham,FUL,FUL,FUL,Fulham,FUL,2025-01-01,2025-01-01,West London club
+team_009,Leeds United,LEE,Premier League,Leeds,LEE,Leeds,LEE,LEE,LEE,Leeds United,LEE,2025-01-01,2025-01-01,Promoted club 2025
+team_010,Liverpool,LIV,Premier League,Liverpool,LIV,Liverpool,LIV,LIV,LIV,Liverpool,LIV,2025-01-01,2025-01-01,Merseyside club
+team_011,Manchester City,MCI,Premier League,Manchester City,MCI,Man City,MCI,MCI,MCI,Manchester City,MCI,2025-01-01,2025-01-01,Defending champions
+team_012,Manchester United,MUN,Premier League,Manchester United,MUN,Man Utd,MUN,MUN,MUN,Manchester United,MUN,2025-01-01,2025-01-01,Old Trafford based
+team_013,Newcastle United,NEW,Premier League,Newcastle,NEW,Newcastle,NEW,NEW,NEW,Newcastle United,NEW,2025-01-01,2025-01-01,Tyneside club
+team_014,Nottingham Forest,NOT,Premier League,Nottingham Forest,NOT,Nott'm Forest,NOT,NOT,NOT,Nottingham Forest,NOT,2025-01-01,2025-01-01,East Midlands club
+team_015,Sunderland,SUN,Premier League,Sunderland,SUN,Sunderland,SUN,SUN,SUN,Sunderland,SUN,2025-01-01,2025-01-01,Promoted club 2025
+team_016,Tottenham Hotspur,TOT,Premier League,Tottenham,TOT,Spurs,TOT,TOT,TOT,Tottenham Hotspur,TOT,2025-01-01,2025-01-01,North London club
+team_017,West Ham United,WHU,Premier League,West Ham,WHU,West Ham,WHU,WHU,WHU,West Ham United,WHU,2025-01-01,2025-01-01,East London club
+team_018,Wolverhampton Wanderers,WOL,Premier League,Wolves,WOL,Wolves,WOL,WOL,WOL,Wolves,WOL,2025-01-01,2025-01-01,West Midlands club
+team_019,Brentford,BRF,Premier League,Brentford,BRF,Brentford,BRF,BRF,BRF,Brentford,BRF,2025-01-01,2025-01-01,West London club
+team_020,AFC Bournemouth,BOU,Premier League,Bournemouth,BOU,Bournemouth,BOU,BOU,BOU,AFC Bournemouth,BOU,2025-01-01,2025-01-01,South coast club

@@ -1,0 +1,217 @@
+# Enhanced League Configuration for Layer A Content Generation
+# This replaces CLI inputs with comprehensive league metadata
+
+# Basic League Information
+league:
+  name: "My Fantasy League"
+  size: 14
+  season: "2025-26"
+  league_type: "draft"  # draft | auction | salary_cap
+  
+  # Current state (updated weekly)
+  current:
+    fantrax_week: 5
+    fpl_gameweek: 10
+    season_start_date: "2024-08-17"
+    last_updated: "2024-12-20"
+
+# Platform Configurations
+platforms:
+  fantrax:
+    enabled: true
+    league_id: "${FANTRAX_LEAGUE_ID}"
+    league_name: "Premier Draft League"
+    h2h: true  # head-to-head vs points-only
+    waiver_type: "faab"  # faab | priority | rolling
+    faab_budget: 200
+    roster:
+      total_spots: 18
+      starting_spots: 11
+      bench_spots: 7
+      positions:
+        GK: 2
+        D: 5  
+        M: 5
+        F: 3
+      formation: "3-4-3"  # default formation
+    scoring:
+      # Will reference external scoring config
+      config_file: "fantrax_scoring.yaml"
+  
+  fpl:
+    enabled: true
+    league_id: "${FPL_LEAGUE_ID}"
+    league_name: "Classic Mini-League"
+    entry_limit: 100000000  # team value limit
+    transfers_per_week: 1
+    chip_usage:
+      wildcard: 2
+      free_hit: 1
+      bench_boost: 1
+      triple_captain: 1
+
+# Team/Manager Mappings (critical for Layer A)
+# TODO: Replace with your actual league team data
+teams:
+  fantrax:
+    # Example teams - replace with your actual data
+    - team_id: "fantrax_12345"
+      team_name: "Arsenal Till I Die"
+      manager_name: "Alice Johnson"
+      manager_display: "Alice"
+    - team_id: "fantrax_12346" 
+      team_name: "City Slickers"
+      manager_name: "Bob Smith"
+      manager_display: "Bob"
+    - team_id: "fantrax_12347"
+      team_name: "Red Devils"
+      manager_name: "Carol Davis"
+      manager_display: "Carol"
+    # Add all your league teams here...
+    # You can get team IDs by running: python scripts/test_api_connectivity.py
+  
+  fpl:
+    # Example FPL entries - replace with your actual data
+    - entry_id: 98765
+      team_name: "Alice's FPL Team"  
+      manager_name: "Alice Johnson"
+      manager_display: "Alice"
+    - entry_id: 98766
+      team_name: "Bob's Picks"
+      manager_name: "Bob Smith" 
+      manager_display: "Bob"
+    # Add all your mini-league entries here...
+    # You can get entry IDs by running: python scripts/test_api_connectivity.py
+
+# Content Generation Settings
+content:
+  # Layer A (Structured) Settings
+  layer_a:
+    max_bullet_facts: 18
+    min_facts_per_section: 2
+    sections:
+      - id: "transfers"
+        title: "Transfer Moves"
+        max_facts: 4
+        enabled: true
+      - id: "captaincy"
+        title: "Captaincy Choices"
+        max_facts: 3
+        enabled: true
+        platforms: ["fpl"]  # FPL only
+      - id: "lineups"
+        title: "Lineup Decisions"
+        max_facts: 3
+        enabled: true
+      - id: "rivalries"
+        title: "Head-to-Head Drama"
+        max_facts: 2
+        enabled: true
+        platforms: ["fantrax"]  # H2H leagues only
+      - id: "streaks"
+        title: "Hot Streaks & Cold Spells"
+        max_facts: 3
+        enabled: true
+      - id: "luck"
+        title: "Lucky Breaks & Bad Beats"
+        max_facts: 3
+        enabled: true
+    
+    # Personalization
+    manager_nicknames:
+      "Alice Johnson": "Alice"
+      "Bob Smith": "Bobby" 
+      "Carol Davis": "CD"
+    
+    # Content tone/style
+    style:
+      emoji_enabled: true
+      profanity_filter: true
+      superlatives: ["struck gold", "nailed it", "disaster", "genius move"]
+  
+  # Layer B (Narrative) Settings  
+  layer_b:
+    enabled: false  # Enable when LLM integration ready
+    llm_provider: "openai"
+    model: "gpt-4"
+    temperature: 0.7
+    max_tokens: 2000
+    prompts:
+      preview_intro: "Generate an engaging preview for this week's fantasy matchups..."
+      review_intro: "Analyze the key storylines from this week's results..."
+
+# Metrics Configuration
+metrics:
+  # Transfer Analysis
+  transfer_roi:
+    windows: [3, 5]  # weeks
+    replacement_level_percentile: 0.75  # 75th percentile as replacement
+    min_games_for_roi: 2
+  
+  # Lineup Efficiency
+  lineup:
+    efficiency_threshold: 0.75  # Below this triggers "wasteful" content
+    optimal_calculation: "brute_force"  # brute_force | heuristic
+    
+  # Rivalry Analysis (FanTrax H2H)
+  nemesis:
+    min_games_required: 3
+    recency_weight: 0.2  # Weight for recent 3 games
+    margin_normalization: 50.0  # Typical score difference
+  
+  # Captaincy Analysis (FPL)
+  captaincy:
+    delta_threshold: 10  # Points difference threshold
+    template_analysis: true  # Compare vs league template
+  
+  # Value Analysis (FPL)
+  value:
+    velocity_threshold: 0.3  # £0.3m change triggers content
+    bank_utilization_threshold: 0.1  # 10% bank utilization
+  
+  # Luck Indicators
+  luck:
+    bad_beat_threshold: 85  # Score this high and lose = bad beat
+    opponent_strength_lookback: 4  # weeks
+    
+# Historical Context
+history:
+  # For calculating season-long trends
+  season_start_week: 1
+  draft_date: "2024-08-15"
+  trade_deadline_week: 20  # if applicable
+  
+  # For YoY comparisons
+  previous_season:
+    enabled: true
+    season: "2024-25"
+    data_available: true
+
+# Weekly Schedule (for automation)
+schedule:
+  preview:
+    day: "friday"
+    time: "09:00"
+    timezone: "US/Central"
+    enabled: true
+  
+  review:
+    day: "monday" 
+    time: "09:00"
+    timezone: "US/Central"
+    enabled: true
+    
+# Legacy compatibility
+paths:
+  inputs_root: data/raw
+  outputs_root: data/processed
+  qa_root: data/qa
+  aliases_root: data/aliases
+
+columns:
+  draft_player_col: Player
+  draft_team_code_col: Team
+  fantasy_team_col: "Fantasy Team"
+
+rules:
+  rules_file: Rules.csv

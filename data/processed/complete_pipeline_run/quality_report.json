@@ -1,0 +1,529 @@
+{
+  "generation_timestamp": "2025-08-19T12:48:08.476837",
+  "total_records": 714,
+  "data_quality_score": 0.0,
+  "completeness_by_field": {
+    "master_player_id": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "player_name": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "position": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "real_team_name": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "master_manager_id": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "master_team_id": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "fpl_player_id": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "fpl_total_points": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "fpl_form": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "fpl_points_per_game": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "fpl_selected_by_percent": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "fpl_goals_scored": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "fpl_assists": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "fpl_clean_sheets": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "fpl_goals_conceded": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "fpl_saves": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "fpl_yellow_cards": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "fpl_red_cards": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "fpl_bonus": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "fpl_bps": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "fpl_minutes": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "fpl_starts": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "fpl_expected_goals": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "fpl_expected_assists": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "fpl_expected_goals_conceded": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "fpl_expected_goal_involvements": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "fpl_ict_index": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "fpl_influence": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "fpl_creativity": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "fpl_threat": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "fpl_transfers_in": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "fpl_transfers_out": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "fpl_transfers_in_event": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "fpl_transfers_out_event": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "fpl_first_name": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "fpl_second_name": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "fpl_web_name": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "fpl_element_type": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "fpl_team_id": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "fpl_team_code": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "fpl_now_cost": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "fpl_cost_change_event": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "fpl_cost_change_start": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "fpl_cost_change_event_fall": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "fpl_cost_change_start_fall": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "fpl_event_points": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "fpl_value_form": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "fpl_value_season": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "fpl_dreamteam_count": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "fpl_in_dreamteam": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "fpl_own_goals": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "fpl_penalties_saved": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "fpl_penalties_missed": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "fpl_assists_per_90": {
+      "non_null_count": 670,
+      "completeness_rate": 0.938375350140056
+    },
+    "fpl_clean_sheets_per_90": {
+      "non_null_count": 670,
+      "completeness_rate": 0.938375350140056
+    },
+    "fpl_goals_conceded_per_90": {
+      "non_null_count": 670,
+      "completeness_rate": 0.938375350140056
+    },
+    "fpl_saves_per_90": {
+      "non_null_count": 670,
+      "completeness_rate": 0.938375350140056
+    },
+    "fpl_starts_per_90": {
+      "non_null_count": 670,
+      "completeness_rate": 0.938375350140056
+    },
+    "fpl_expected_goals_per_90": {
+      "non_null_count": 670,
+      "completeness_rate": 0.938375350140056
+    },
+    "fpl_expected_assists_per_90": {
+      "non_null_count": 670,
+      "completeness_rate": 0.938375350140056
+    },
+    "fpl_expected_goal_involvements_per_90": {
+      "non_null_count": 670,
+      "completeness_rate": 0.938375350140056
+    },
+    "fpl_expected_goals_conceded_per_90": {
+      "non_null_count": 670,
+      "completeness_rate": 0.938375350140056
+    },
+    "fpl_form_rank": {
+      "non_null_count": 670,
+      "completeness_rate": 0.938375350140056
+    },
+    "fpl_form_rank_type": {
+      "non_null_count": 670,
+      "completeness_rate": 0.938375350140056
+    },
+    "fpl_points_per_game_rank": {
+      "non_null_count": 670,
+      "completeness_rate": 0.938375350140056
+    },
+    "fpl_points_per_game_rank_type": {
+      "non_null_count": 670,
+      "completeness_rate": 0.938375350140056
+    },
+    "fpl_selected_rank": {
+      "non_null_count": 670,
+      "completeness_rate": 0.938375350140056
+    },
+    "fpl_selected_rank_type": {
+      "non_null_count": 670,
+      "completeness_rate": 0.938375350140056
+    },
+    "fpl_now_cost_rank": {
+      "non_null_count": 670,
+      "completeness_rate": 0.938375350140056
+    },
+    "fpl_now_cost_rank_type": {
+      "non_null_count": 670,
+      "completeness_rate": 0.938375350140056
+    },
+    "fpl_ict_index_rank": {
+      "non_null_count": 670,
+      "completeness_rate": 0.938375350140056
+    },
+    "fpl_ict_index_rank_type": {
+      "non_null_count": 670,
+      "completeness_rate": 0.938375350140056
+    },
+    "fpl_influence_rank": {
+      "non_null_count": 670,
+      "completeness_rate": 0.938375350140056
+    },
+    "fpl_influence_rank_type": {
+      "non_null_count": 670,
+      "completeness_rate": 0.938375350140056
+    },
+    "fpl_creativity_rank": {
+      "non_null_count": 670,
+      "completeness_rate": 0.938375350140056
+    },
+    "fpl_creativity_rank_type": {
+      "non_null_count": 670,
+      "completeness_rate": 0.938375350140056
+    },
+    "fpl_threat_rank": {
+      "non_null_count": 670,
+      "completeness_rate": 0.938375350140056
+    },
+    "fpl_threat_rank_type": {
+      "non_null_count": 670,
+      "completeness_rate": 0.938375350140056
+    },
+    "fpl_ep_next": {
+      "non_null_count": 670,
+      "completeness_rate": 0.938375350140056
+    },
+    "fpl_ep_this": {
+      "non_null_count": 670,
+      "completeness_rate": 0.938375350140056
+    },
+    "fpl_can_select": {
+      "non_null_count": 670,
+      "completeness_rate": 0.938375350140056
+    },
+    "fpl_can_transact": {
+      "non_null_count": 670,
+      "completeness_rate": 0.938375350140056
+    },
+    "fpl_chance_of_playing_next_round": {
+      "non_null_count": 139,
+      "completeness_rate": 0.19467787114845939
+    },
+    "fpl_chance_of_playing_this_round": {
+      "non_null_count": 130,
+      "completeness_rate": 0.18207282913165265
+    },
+    "fpl_status": {
+      "non_null_count": 670,
+      "completeness_rate": 0.938375350140056
+    },
+    "fpl_news": {
+      "non_null_count": 670,
+      "completeness_rate": 0.938375350140056
+    },
+    "fpl_news_added": {
+      "non_null_count": 139,
+      "completeness_rate": 0.19467787114845939
+    },
+    "fpl_corners_and_indirect_freekicks_order": {
+      "non_null_count": 60,
+      "completeness_rate": 0.08403361344537816
+    },
+    "fpl_corners_and_indirect_freekicks_text": {
+      "non_null_count": 670,
+      "completeness_rate": 0.938375350140056
+    },
+    "fpl_direct_freekicks_order": {
+      "non_null_count": 62,
+      "completeness_rate": 0.08683473389355742
+    },
+    "fpl_direct_freekicks_text": {
+      "non_null_count": 670,
+      "completeness_rate": 0.938375350140056
+    },
+    "fpl_penalties_order": {
+      "non_null_count": 46,
+      "completeness_rate": 0.06442577030812324
+    },
+    "fpl_penalties_text": {
+      "non_null_count": 670,
+      "completeness_rate": 0.938375350140056
+    },
+    "fpl_recoveries": {
+      "non_null_count": 670,
+      "completeness_rate": 0.938375350140056
+    },
+    "fpl_tackles": {
+      "non_null_count": 670,
+      "completeness_rate": 0.938375350140056
+    },
+    "fpl_clearances_blocks_interceptions": {
+      "non_null_count": 670,
+      "completeness_rate": 0.938375350140056
+    },
+    "fpl_photo": {
+      "non_null_count": 670,
+      "completeness_rate": 0.938375350140056
+    },
+    "fpl_removed": {
+      "non_null_count": 670,
+      "completeness_rate": 0.938375350140056
+    },
+    "fpl_special": {
+      "non_null_count": 670,
+      "completeness_rate": 0.938375350140056
+    },
+    "fpl_squad_number": {
+      "non_null_count": 0,
+      "completeness_rate": 0.0
+    },
+    "fpl_region": {
+      "non_null_count": 636,
+      "completeness_rate": 0.8907563025210085
+    },
+    "fpl_team_join_date": {
+      "non_null_count": 637,
+      "completeness_rate": 0.8921568627450981
+    },
+    "fpl_birth_date": {
+      "non_null_count": 637,
+      "completeness_rate": 0.8921568627450981
+    },
+    "fpl_has_temporary_code": {
+      "non_null_count": 670,
+      "completeness_rate": 0.938375350140056
+    },
+    "fpl_opta_code": {
+      "non_null_count": 670,
+      "completeness_rate": 0.938375350140056
+    },
+    "fpl_data_available": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "fantrax_player_id": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "fantrax_name": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "fantrax_short_name": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "fantrax_fppg": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "fantrax_game_time": {
+      "non_null_count": 490,
+      "completeness_rate": 0.6862745098039216
+    },
+    "fantrax_opponent": {
+      "non_null_count": 490,
+      "completeness_rate": 0.6862745098039216
+    },
+    "fantrax_roster_position": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "fantrax_injured": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "fantrax_suspended": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "fantrax_status": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "fantrax_position": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "fantrax_all_positions": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "fantrax_team_name": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "fantrax_team_short_name": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "fantrax_manager_id": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "fantrax_manager_name": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "fantrax_fantasy_team_name": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "fantrax_data_available": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "data_last_updated": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "master_id_confidence": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "data_quality_score": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    },
+    "schema_version": {
+      "non_null_count": 714,
+      "completeness_rate": 1.0
+    }
+  },
+  "conflicts_summary": {
+    "total_conflicts": 0,
+    "resolved_conflicts": 0,
+    "conflict_rate": 0.0
+  },
+  "platform_distribution": {
+    "fpl_only": 0,
+    "fantrax_only": 0,
+    "merged": 0
+  }
+}

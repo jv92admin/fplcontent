@@ -1,0 +1,748 @@
+I play two fantasy leagues, FanTrax and FPL, with a group of friends. We have a private league on FanTrax and FPL for the English Premier League fantasy. FanTrax, we play the draft mode, and FPL, we play the classic FPL mode. I think FanTrax has a Python wrapper API that somebody has created, and FPL has an API too, that I've seen on Reddit. My intention is to pull in data from our private leagues, and some general, you know, upcoming fixture data, past fixture data, etc., and then create some sort of, like, automated recurring content pipeline for my friends and me. I'm imagining, you know, weekly previews, weekly reviews, key transfers that happen, key squad kind of pick changes that happen, subtrends in the group, you know, all that kind of stuff. I'm having to build, like, a small multi-layer LLM pipeline to help us along the way, that can create the various layers of content, but that's, you know, coming later. I did this as a one-off, by copy-pasting CSVs from my FanTrax league for a draft evaluation report card. So I actually have some of that seed data too, on what the report card said, and what the draft data said. That could also be something interesting for the content engine to build off of, potentially, as we go along. But anyway, to get started, I want to kind of brainstorm a potential project plan and architecture with you, that uses these two APIs, and sort of web scraping every week, to kind of, you know, generate this sort of automated content engine. What do you think?
+ChatGPT said:
+Thought for 10s
+
+Love this idea. Let’s sketch a pragmatic v1 you can build fast, then harden/extend it into a reliable weekly “mini-media company” for your leagues.
+
+Phase 0 — Capabilities & building blocks
+
+APIs & wrappers
+
+Fantrax (draft league): solid unofficial Python wrapper fantraxapi with docs + PyPI install. Good for auth, league, rosters, transactions, scoring settings, and weekly matchups. 
+GitHub
+FantraxAPI
+
+FPL (classic + draft): public REST endpoints widely used by the community (/api/bootstrap-static/, /api/fixtures/, team/league endpoints). Multiple wrappers exist (Python fpl async lib; TS fpl-api; community endpoint cheatsheets). 
+fpl.readthedocs.io
++1
+GitHub
+Reddit
++1
+
+FPL Draft endpoints also exist at draft.premierleague.com for draft leagues (if you want to compare with Fantrax draft behaviors). 
+Reddit
+
+Data you can pull weekly
+
+Private-league standings, rosters, lineups, waivers/trades, weekly H2H results (Fantrax). 
+FantraxAPI
+
+Public FPL data: players, teams, positions, prices, EO, fixtures (incl. difficulty meta you can derive), and league standings via endpoints. 
+fpl.readthedocs.io
+Reddit
+
+Optional: live-ish scoring is limited; many rely on post-match updates (there are ways to poll picks/entries per GW, but “truly live” is spotty). Plan your engine around pre/post GW content, not live tickers. 
+Reddit
+
+Phase 1 — MVP (2–3 days of focused work)
+
+Goal: End-to-end weekly “Preview” (Thu/Fri) and “Review” (Mon) for both leagues, published to a static page and pushed to chat.
+
+1) Repo layout
+fantasy-engine/
+  /ingest/        # raw pulls from Fantrax + FPL
+  /models/        # cleaning + joins + feature builders
+  /content/       # Jinja2 templates -> md/html
+  /tasks/         # CLI entrypoints (preview.py, review.py)
+  /storage/       # schema + migrations
+
+2) Storage (SQLite → Postgres later)
+
+Minimal schema:
+
+players (global_id, name, position, fpl_element_id, fantrax_player_id, team_code)
+
+teams (league, team_id, name, manager)
+
+rosters_{platform} (snapshot by gw/week)
+
+transactions_{platform} (timestamped)
+
+fixtures (gw, home, away, kickoff, fpl_difficulty_home/away)
+
+results_{platform} (week/gw, team_id, pts, opp, outcome)
+
+3) Ingestion
+
+Fantrax: use fantraxapi to auth and pull: league meta, teams, weekly lineups/rosters, matchups, and recent transactions. 
+FantraxAPI
+
+FPL: hit:
+
+/api/bootstrap-static/ for global players/teams meta, positions, etc.
+
+/api/fixtures/ for upcoming/past fixtures per GW.
+
+League & team endpoints for your private classic league standings + entries. 
+Reddit
+fpl.readthedocs.io
+
+Tip: keep ingestion idempotent and store raw JSON blobs alongside normalized tables for easy reprocessing.
+
+4) Feature builders (fast wins)
+
+Fixture difficulty: derive simple FDR using team strength from bootstrap-static (or your own ELO-style rolling). 
+GitHub
+
+Form & minutes: 4-GW rolling mins, returns from injury (based on last appearances), delta in selected/EO (FPL).
+
+League deltas: week-over-week standings change, points gained, bench points, captaincy choices, transfers in/out by manager.
+
+5) Content templates (deterministic first, LLM layer later)
+
+Preview (Thu/Fri):
+
+Key upcoming H2H in Fantrax (projected close matchups).
+
+“Watchlist” players (top xMins + favorable fixtures).
+
+FPL captaincy/top fixtures table.
+
+Review (Mon):
+
+Results table + “Gameweek MVP/LVP” (Fantrax & FPL).
+
+Best transfer of the week (net points gained vs previous roster).
+
+Trends: most common pickups, chip usage, table movers.
+
+Start with Jinja2 templates that render HTML/Markdown. Only after you trust the metrics, feed the structured JSON to your LLM to add color commentary.
+
+6) Scheduling & delivery
+
+Scheduler: GitHub Actions or a tiny cron on Fly.io/Render. Two scheduled jobs: Fri 09:00 CT (Preview), Mon 09:00 CT (Review).
+
+Publishing:
+
+Commit rendered HTML to a gh-pages branch or Netlify.
+
+Post links + a short summary into your group’s Slack/Discord.
+
+Phase 2 — Data hygiene & identity mapping
+
+The tricky bit: mapping Fantrax players ↔ FPL elements. Start with robust fuzzy match on name + team + position; cache human overrides.
+
+Seed your mapping table from bootstrap-static (authoritative FPL element IDs). 
+fpl.readthedocs.io
+
+On ingestion, attempt exact (“Surname, Firstname”) + team code match; fallback to fuzzy token set ratio within team; log collisions for manual review.
+
+Save overrides so you never rematch the same edge cases.
+
+Phase 3 — “automated newsroom” architecture
+
+Pipelines
+
+pull_fantrax_week.py → raw & normalized tables (week_id). 
+FantraxAPI
+
+pull_fpl_gw.py → bootstrap, fixtures, classic league snapshots (gw). 
+fpl.readthedocs.io
+
+build_features.py → fixture difficulty, rolling mins, roster deltas.
+
+compose_preview.py / compose_review.py → JSON “outline” objects.
+
+render_content.py → Jinja2 to HTML/MD; optional llm_enhance.py for prose.
+
+LLM “multi-layer”
+
+Layer A (structurer): take your normalized tables → produce bullet-point facts (no creativity).
+
+Layer B (writer): turns facts into 3–5 paragraphs per section in a consistent voice.
+
+Guardrails: always keep facts JSON separate and include inline data citations (manager, match_id, gw). If the LLM strays, you can re-render deterministically.
+
+Versioning
+
+Tag each publication with season, GW/week, and a content hash of the outline to keep a reproducible audit trail.
+
+Phase 4 — Enrichments & nice-to-haves
+
+Transactions spotlight (Fantrax): rank waivers/trades by subsequent points over N weeks vs. replacement level at position. 
+FantraxAPI
+
+Captaincy & chips (FPL): using entry endpoints per GW; add league-wide breakdowns. 
+Reddit
+
+Injury/availability heuristics: minutes trend + days since last appearance; add simple flags.
+
+Visuals: sparkline of team form; fixture congestion chart (kickoff timeline per team).
+
+Delivery: generate a single-page “magazine” and a condensed chat post.
+
+Skeleton code to get you moving (conceptual)
+
+FPL meta + fixtures (requests or fpl lib)
+
+import requests, pandas as pd
+
+BOOT = "https://fantasy.premierleague.com/api/bootstrap-static/"
+FIX  = "https://fantasy.premierleague.com/api/fixtures/"
+
+bootstrap = requests.get(BOOT, timeout=30).json()
+fixtures  = requests.get(FIX,  timeout=30).json()
+
+players = pd.DataFrame(bootstrap["elements"])
+teams   = pd.DataFrame(bootstrap["teams"])
+fx      = pd.DataFrame(fixtures)
+
+
+Refs for these endpoints/wrapper: 
+fpl.readthedocs.io
+Reddit
+
+Fantrax league snapshot (using wrapper)
+
+from fantraxapi import FantraxApi
+
+api = FantraxApi(username="you@example.com", password="••••••")
+league = api.league(league_id="YOUR_LEAGUE_ID")
+
+teams = league.teams()        # team ids, names, managers
+matchups = league.matchups()  # current week H2H
+moves = league.transactions() # waivers/trades
+
+
+Wrapper + docs: 
+GitHub
+FantraxAPI
+
+Ops, auth, and etiquette
+
+Private data: Fantrax needs login; store creds/tokens in a secrets manager. FPL public endpoints are open; for private team/league details you may need to carry session cookies if you go beyond public endpoints. Respect rate limits and Terms of Service. 
+Reddit
+
+Repeatability: pin library versions; write minimal integration tests for the mapping logic and outline composition.
+
+Scheduling windows: set Preview to run after Thursday pressers; Review Monday morning CT ensures stats have settled (FPL adjusts BPS/bonuses after matches).
+
+Milestones checklist
+
+Week 1
+
+ Stand up repo, SQLite, and .env secrets.
+
+ Ingest Fantrax: teams, rosters, matchups, transactions. 
+FantraxAPI
+
+ Ingest FPL: bootstrap + fixtures + your classic league table. 
+fpl.readthedocs.io
+
+ Build player mapping table + manual override file.
+
+ Render v0 Preview/Review HTML from Jinja2 with deterministic copy.
+
+ Schedule two cron jobs; auto-publish to GitHub Pages/Netlify and post to chat.
+
+Week 2
+
+ Add “Best Transfer”, “Manager of the Week”, “Close Matchup of the Week”.
+
+ Add FPL captaincy/EO and chip usage snapshots. 
+Reddit
+
+ Introduce LLM Layer B for stylistic polish (keep facts JSON intact).
+
+If you want, I can stub a repo with:
+
+ready-to-run ingestion scripts for Fantrax + FPL,
+
+a simple Postgres/SQLite schema,
+
+Jinja2 templates for Preview/Review,
+
+and a GitHub Actions workflow for Fri/Mon runs.
+
+Just say the word and share your league IDs (Fantrax + FPL classic), and we’ll wire the first pass end-to-end.
+
+You said:
+Let's brainstorm a bit on the different data structures and metrics we can create from the API data. Other than that, I agree with your pipeline completely. I just want to have some fun with the kind of stats that we might want to measure and the kind of comparisons we can do. For example, one of the ideas I really like is about evaluating transfers in three weeks after they happen or five weeks after they happened. I also like, in terms of fan tracks, using streak data and match-ups to craft narratives across the season. So for example, somebody consistently loses to these two people or kind of stuff like that. For FPL, I think the captain stuff is really cool. We can do kind of chips and boosts and all of that stuff later. I wonder if FPL gives us, it probably doesn't give us quad values. Yeah, what else do you think would be fun? I'm just brainstorming more right now.
+ChatGPT said:
+Thought for 10s
+
+Heck yes—this is the fun part. Below is a menu of data structures to capture once, plus a big buffet of metrics & story “hooks” you can compute every week. I’ll mark which ones are Fantrax-only, FPL-only, or cross-platform.
+
+Core data structures (snapshots you’ll reuse everywhere)
+
+league_week_snapshot (per platform, per GW/week)
+
+league_id, week, created_at
+
+aggregates: standings, points for/against, waiver budget remaining (if applicable), chips used (FPL), trades/waivers count, total transfers
+
+team_week_snapshot
+
+team_id, week, roster_ids, starters, bench, captain/vice (FPL), opponent_team_id (Fantrax H2H), projected_pts (optional)
+
+computed fields: optimal_lineup_points, actual_points, lineup_efficiency = actual/optimal
+
+player_week_fact
+
+player_id, week, minutes (FPL), points (by scoring component), team_code, opponent, home/away, kickoff_dt
+
+rolling windows: r4_mins, r4_pts, r6_pts, flags: return_from_injury, rotation_risk_proxy (low recent mins, short-turnaround fixtures)
+
+transaction_log (Fantrax + FPL)
+
+timestamp, team_id, type (add/drop/trade/waiver), assets_in, assets_out, faab_cost (if any), pre_week_roster, post_week_roster
+
+fixture_table
+
+week, match_id, home, away, kickoff_dt, rest_days_before/after, congestion_index (derived), simple difficulty score
+
+identity_map
+
+fantrax_player_id ↔ fpl_element_id + name/position/team disambiguation + manual overrides
+
+Cross-platform metrics (apply to both leagues)
+
+A. Lineup & manager skill
+
+Lineup Efficiency: actual_points / optimal_points.
+
+Bench Utilization: bench points that realistically could have been fielded (eligible swaps).
+
+Captaincy Edge (FPL-like idea for Fantrax): compare actual “boosted” player (captain/multiplier) vs best possible multiplier that week.
+
+B. Schedule & difficulty
+
+Strength of Schedule Faced (SoS): rank opponents’ form when you played them (Fantrax), or fixture difficulty run over next N weeks (FPL).
+
+Congestion Tax: sum of fixtures in a 10–12 day window for your players; negative correlation with next-week returns.
+
+C. Consistency & volatility
+
+StdDev of Weekly Points per team; Coefficient of Variation as “boom–bust” index.
+
+Floor/Ceiling: median ± 90th percentile of weekly totals.
+
+D. Nemesis/Rivalry matrix (Fantrax esp.)
+
+Nemesis Score: for each pair A→B, combine head-to-head record, average margin, and last 3 results trend.
+
+Upset Index: wins where underdog (lower season avg) beats favorite by >X pts.
+
+E. “Luck” indicators
+
+Points Against Luck (Fantrax): your weekly opponent’s score vs league average.
+
+Optimal Luck: gap between your optimal and opponent’s actual lineup.
+
+F. Roster churn & identity
+
+Churn Rate: fraction of roster changed across last N weeks.
+
+Stack Index: number of players from the same real club in your XI; useful for variance narratives.
+
+Fantrax-specific candy
+
+Transfer/waiver ROI windows (your idea, fleshed out)
+For each incoming player p on date D:
+
+ROI_3/5 = (sum of p’s points in weeks D..D+2 / D..D+4) − (replacement-level points at p’s position over same window).
+
+Add FAAB Efficiency = ROI_5 / FAAB_spent (or / waiver priority cost).
+
+For trades, compute net ROI across both sides vs replacement level.
+
+Streamer Impact
+
+Points from players held ≤2 weeks; contribution to wins; best “one-night stand” pickups leaderboard.
+
+Positional Scarcity Score
+
+For each position: (avg starter points – avg bench/free agent points). Reward managers extracting value from scarce slots.
+
+Matchup Quality Index
+
+For upcoming week: sum of opponent season averages; highlight “gauntlet weeks” vs “cupcake weeks”.
+
+Streak Kit
+
+Win/Loss Streak, High-Score Streak, Underperform Streak (actual < projection by >15% for 2+ weeks).
+
+Narrative hook: “Team X hasn’t beaten Manager Y in 5 tries.”
+
+Trade Balance Monitor
+
+For every trade, track Short-term ROI_3, Mid-term ROI_5, Season-to-date ROI, and Who Won? badges that can flip over time.
+
+FPL-specific candy
+
+(And yes: FPL does expose team value and bank on entry/entry-history endpoints, plus player prices and price changes. So you can do value-based metrics too.)
+
+Captaincy Delta
+
+Compare your captain’s points vs the “Best Viable Captain” from your own squad.
+
+Meta Delta (optional): vs a simple model that picks captain by top projected xPts/top EO in your league.
+
+Hits & Net Transfer Gain
+
+NTG_1 = (points from transfers in) − (points from transfers out next GW) − 4×hits.
+
+Roll into NTG_3/5 windows.
+
+Chip Impact (when you add later)
+
+FH Return Over Baseline: GW points − average of your last 4 GWs without chip, adjusted for fixtures.
+
+Wildcard Stabilization: change in weekly variance pre vs post WC.
+
+Template Deviation
+
+Build a League Template XI (most-owned in your private league that GW).
+
+Maverick Index = points gained from your non-template picks vs template’s alternatives.
+
+Squad Value Dynamics
+
+Value Velocity = Δ(team value) per week;
+
+Bank Utilization = bank / team value;
+
+Price Sensitivity: count of players at risk of fall/rise and how many you caught before rises.
+
+Minutes Risk & Return Flags
+
+Using rolling mins: flag Returning from Injury (≤30’ first week back), High Rotation Risk (low r4_mins + short rest), and track your Risk-adjusted Returns (points per expected minute).
+
+Bench & Autosub Stories
+
+Bench Pain: points stuck on the bench from starters’ viable replacements.
+
+Autosub Save: points recovered due to autosubs; greatest saves leaderboard.
+
+Fixture Run Heatmap
+
+For your XI, sum next N (say 3/5) fixture difficulty; present Green Run Alert and Red Run Warning.
+
+Narrative generators (“sections” your weekly write-ups can render)
+
+Transfer of the Week (Fantrax & FPL): highest ROI_1 and ROI_3, with a progress bar that updates.
+
+Rivalry of the Week (Fantrax): upcoming H2H with biggest Nemesis Score.
+
+The Butterfly Effect: one lineup swap that would have flipped a result.
+
+Manager Form Table: last 4 weeks points, rank change, trend arrow.
+
+The Maverick (FPL): most non-template points gained;
+The Template Hugger: safest picks but steady gains.
+
+Streamer Hall of Fame (Fantrax): best ≥10-point one-week rentals.
+
+Bad Beats: top 3 losses vs the weekly median/league average.
+
+Schedule Storm Watch: teams facing 3 matches in 8–9 days; advise stash/rotation.
+
+Quick formulas & columns to actually compute
+
+optimal_points: brute-force swap: for each position slot, pick max-scoring eligible player from squad (respecting formation/slot).
+
+replacement_level(p): 10th–12th best active player at position in your league that week (tune to league size).
+
+nemesis_score(A,B) = 0.5·winrate + 0.3·(avg_margin_norm) + 0.2·recent_trend (last 3).
+
+luck_pfpa = (opponent_points − league_avg_points_that_week).
+
+maverick_index (FPL) = Σ(non_template_player_points − template_alternative_points).
+
+value_velocity = (team_value_t − team_value_{t-1}).
+
+lineup_efficiency = actual_points / optimal_points.
+
+streamer_points = Σ(points of players added ≤14 days before kickoff and dropped ≤14 days after).
+
+Leaderboards to publish
+
+Manager of the Month (rolling 4 weeks)
+
+Most Efficient Lineups (season & rolling)
+
+Top ROI Transfers (3/5-week windows)
+
+Nemesis & Rivalries
+
+Bench Pain & Autosub Saviors
+
+Streamer Kings
+
+Value Velocity (FPL)
+
+Alert rules (for push summaries)
+
+“Green Run Alert” when 4+ starters have easy fixtures next 3 GWs.
+
+“High Churn” if team replaced >40% of roster in 2 weeks.
+
+“Captaincy Outlier” when chosen captain’s projected rank in squad ≤3rd by xPts.
+
+“Trade On Fire” if ROI_3 > +15 vs replacement.
+
+If you want, I can turn a subset of these into a starter schema (SQLite) plus a few Pandas transforms so you can see numbers on your current leagues immediately. Share a small sample (Fantrax transactions CSV + any FPL GW data you have) and I’ll wire up ROI_3/5, lineup efficiency, nemesis, and bench pain first.
+
+You said:
+I think I really like all the ideas. Another thing I'd like to think about is, the ideal way to do this would probably be to make some sort of deterministic triggers for when a certain stat is considered interesting, right? And that way, that stat would get featured as part of the corpus of data for the first LLM layer that then, you know, irons out the bullet points in narrative fashion, and then the second LLM layer that does the actual presentation. Because otherwise, these datasets are going to blow up really quickly, right?
+ChatGPT said:
+Thought for 9s
+
+Totally. The trick is to pre-shrink the firehose into a small, deterministic set of “worthy facts” before any LLM sees them. Here’s a concrete way to do it that’s simple to implement, tunable, and hard to blow up.
+
+The idea in one line
+
+Compute everything → apply rule-based triggers → assign each hit a score → dedupe & throttle → hand the top N atomic facts (with IDs + evidence) to LLM Layer A.
+
+1) Data shapes you’ll pass between stages
+MetricFact (raw candidates; never shown to users)
+{
+  id: "fantrax.transfer_roi:team=ALPHA:player=123:gw=5",
+  platform: "fantrax" | "fpl",
+  category: "transfer" | "lineup" | "captaincy" | "streak" | "luck" | "rivalry" | ...,
+  metric: "roi_3",              // canonical metric name
+  value: 18.2,                  // numeric (standardized if possible)
+  unit: "pts",
+  window: "3w",
+  subject: { team_id, manager_id, player_id?, opponent_id?, gw, week_dt },
+  baseline: { type: "replacement_level_P", value: 6.5 },
+  evidence: {                    // keep JSON you can cite later
+    inputs: {...},               // metrics used
+    rows: [match_id1, match_id2] // pointers
+  }
+}
+
+TriggerHit (facts that passed a rule)
+{
+  id: "trigger/roi3_banger:team=ALPHA:player=123:gw=5",
+  rule_id: "roi3_banger",
+  severity: 0.0-1.0,
+  novelty: 0.0-1.0,
+  rarity: 0.0-1.0,
+  recency_weight: 0.0-1.0,
+  score: float,                  // composite, see §4
+  display_key: "fantrax.transfer_roi",
+  summary_tokens: 42,            // quick size estimate
+  merge_key: "team=ALPHA:gw=5",  // for dedupe/merging
+  fact_ref: "fantrax.transfer_roi:team=ALPHA:player=123:gw=5"
+}
+
+BulletFact (what you send to LLM Layer A)
+{
+  template: "transfer_roi_win",
+  args: {
+    manager: "Amina", player: "Palmer",
+    window: "3", value: "+18.2", faab: 12, week: 5
+  },
+  cite: [fact_ref, ...] // Layer A keeps these intact
+}
+
+2) Rule types you’ll actually use
+
+Keep rules deterministic, declarative, and short. You can store them in YAML.
+
+Core operators
+
+Threshold: metric >= T
+
+Percentile (within cohort): metric >= P95(position='MID', league='my_fpl_league')
+
+Delta/Jump: metric_t - metric_{t-1} >= Δ
+
+Z-score: (value - mean)/std >= Z
+
+Rank change: rank_delta <= -K
+
+Event count: streak >= K, hits >= K
+
+Top-K: in the week’s sorted list for a category
+
+Example triggers (ready-to-use defaults)
+
+Fantrax
+
+roi3_banger: roi_3 >= +12 AND position_scarcity >= 0.7 → feature transfer
+
+streamer_impact: streamer_points >= 8 AND hold_days <= 7
+
+bad_beat: lost = true AND team_points >= week_p95
+
+lineup_oops: lineup_efficiency <= 0.75 in 2 of last 3 weeks
+
+nemesis_active: nemesis_score(opponent) >= 0.7 AND lost_streak_vs_opponent >= 3
+
+streak_hot: win_streak >= 4 (or p90 of historical)
+
+FPL
+
+cap_punt_miss: captaincy_delta <= -12
+
+maverick_hit: maverick_index >= +15 (non-template points gained)
+
+bench_pain: bench_viable_points >= 15
+
+value_zoom: value_velocity >= 0.3 (0.3m in a GW)
+
+hits_paid_off: hits >= 2 AND ntg_1 >= +8
+
+green_run_alert: fixture_run_next3 <= p10 (easier than 90% of league)
+
+Cross
+
+variance_monster: cv_points >= 0.6 over last 6 weeks
+
+luck_taxed: opp_points - league_avg_week >= +20 (2+ times in 4 wks)
+
+sox_gauntlet: upcoming sos_next2 >= p90
+
+3) The config (human-friendly)
+version: 1
+limits:
+  weekly_max_facts: 18
+  per_team_cap: 2
+  per_category_cap:
+    transfer: 4
+    captaincy: 3
+    lineup: 3
+    rivalry: 2
+    luck: 3
+cooldowns:
+  rule:
+    roi3_banger: 2w       # don’t re-feature same rule for same subject for 2 weeks
+    bench_pain: 1w
+  subject: 1w             # soft throttle per team
+rules:
+  - id: roi3_banger
+    scope: fantrax
+    entity: transfer
+    condition:
+      all:
+        - metric: roi_3
+          op: ">="
+          value: 12
+        - metric: position_scarcity
+          op: ">="
+          value: 0.7
+    severity:
+      formula: "min(1, (roi_3-12)/10 + 0.2*position_scarcity)"
+    merge_key: "team_id:gw"
+  - id: cap_punt_miss
+    scope: fpl
+    entity: captaincy
+    condition:
+      metric: captaincy_delta
+      op: "<="
+      value: -12
+    severity:
+      formula: "min(1, abs(captaincy_delta)/20)"
+
+4) Scoring, novelty, and throttling
+
+Compute a composite score to rank TriggerHits:
+
+severity     = rule’s formula (0..1)
+novelty      = exp(-days_since_last_feature_for_same_rule/τ)  // inverted! lower recency → higher novelty
+rarity       = 1 - percentile_of_value_in_season_cohort
+recency      = 1 if happened this week else decay by 0.8^weeks_ago
+diversity_boost = 1.1 if team hasn’t been featured in past 2 issues else 0.9
+score = 100 * severity * (0.5*novelty + 0.3*rarity + 0.2*recency) * diversity_boost
+
+
+Then apply in order:
+
+Drop anything under a minimum score (e.g., 25).
+
+Dedupe by merge_key (keep highest score; merge args).
+
+Apply caps (per-team, per-category).
+
+Take top N by score (weekly_max_facts).
+
+Record last_featured_at for each (rule, subject) to power novelty/cooldowns.
+
+5) Concrete examples (how the facts would look)
+
+Fantrax – Transfer ROI_3
+
+template: "transfer_roi_win"
+args:
+  manager: "Amina"
+  player: "Cole Palmer"
+  window: "3"
+  value: "+18.2"
+  faab: 12
+  week: 5
+cite:
+  - fact_ref: fantrax.transfer_roi:team=ALPHA:player=palmer:gw=5
+
+
+FPL – Captaincy Miss
+
+template: "captaincy_regret"
+args:
+  manager: "Jai"
+  captain: "Haaland"
+  alt: "Saka"
+  delta: "-14"
+  gw: 7
+cite:
+  - fpl.captaincy_delta:entry=123:gw=7
+  - fpl.player_points:player=haaland:gw=7
+  - fpl.player_points:player=saka:gw=7
+
+
+These BulletFacts are tiny, deterministic, and perfectly LLM-friendly.
+
+6) How it runs (pseudocode)
+facts = compute_metric_facts(week)          # dense, many rows
+hits  = []
+for fact in facts:
+    for rule in RULES:
+        if rule.applies_to(fact) and rule.test(fact):
+            hits.append(make_trigger_hit(fact, rule))
+
+for h in hits:
+    h.score = score(h, history)
+
+hits = dedupe(hits, key="merge_key", keep="max(score)")
+hits = throttle(hits, per_team_cap=2, per_category_cap=RULE_CAPS)
+hits = [h for h in hits if h.score >= 25]
+hits = topk(hits, k=WEEKLY_MAX)
+
+bullet_facts = [render_template(h, FACT_STORE) for h in hits]
+emit_to_layer_A(bullet_facts)               # JSON only
+persist_history(hits)
+
+7) Guardrails so it doesn’t blow up
+
+Min support: require at least N=2 data points for rolling metrics before triggering (avoids week-1 noise).
+
+Hysteresis on thresholds: if you feature bench_pain >= 15, require <= 10 the next week before triggering again for the same team.
+
+Section quotas: your final newsletter has 5–8 bullets; map caps to that.
+
+Entity balance: ensure every issue features ≥3 distinct managers unless there aren’t enough hits.
+
+Unit tests: for each rule, lock in a tiny fixture (CSV) with a known pass/fail.
+
+8) What to log (for observability)
+
+Count of MetricFacts → TriggerHits → Final Bullets
+
+Top rules firing this week + suppressed due to cooldown/caps
+
+Average/median score of published vs suppressed (so you can tune thresholds)
+
+Per-team coverage over rolling 4 weeks
+
+9) Ready-made starter pack (I can wire this quickly)
+
+A rules.yaml like above
+
+A triggers.py that loads rules, evaluates, and outputs bullet_facts.json
+
+A history.sqlite (two tables: featured(rule, subject, week_dt) and coverage(team, last_4w_count))
+
+A handful of Jinja templates for Layer B (or keep them in Layer A as text macros)
+
+If you drop me a tiny sample dump (Fantrax transactions + 1–2 FPL GWs), I’ll plug in these exact rules and show you the resulting bullet_facts for this week.

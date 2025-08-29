@@ -1,0 +1,25 @@
+league_size: 14
+
+paths:
+  inputs_root: data/raw
+  outputs_root: data/processed
+  qa_root: data/qa
+  aliases_root: data/aliases
+
+fixture:
+  early_window_gw_start: 1
+  early_window_gw_end: 6
+
+thresholds:
+  news_top_round_max: 4
+  news_abs_voe_min: 20
+  news_abs_yoy_adp_min: 30
+
+columns:
+  draft_player_col: Player
+  draft_team_code_col: Team
+  fantasy_team_col: "Fantasy Team"
+
+rules:
+  rules_file: Rules.csv
+

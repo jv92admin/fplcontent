@@ -1,0 +1,6 @@
+master_player_id,canonical_name,position,real_team_code,fantrax_2025_name,fantrax_2024_name,fpl_2025_name,fpl_2024_name,draft_2025_name,historical_2024_name,transfers_name,injuries_name,setpieces_name,created_date,last_updated,notes
+player_001,Mohamed Salah,F,LIV,Mohamed Salah Ghaly,Mohamed Salah Ghaly,Mohamed Salah,Mohamed Salah,Mohamed Salah Ghaly,Mohamed Salah,Mohamed Salah,Mohamed Salah,Mohamed Salah,2025-01-01,2025-01-01,Primary penalty taker for Liverpool
+player_002,Cole Palmer,M,CHE,Cole Palmer,Cole Palmer,Cole Palmer,Cole Palmer,Cole Palmer,Cole Palmer,Cole Palmer,Cole Palmer,Cole Palmer,2025-01-01,2025-01-01,Primary set piece taker for Chelsea
+player_003,Bruno Miguel Borges Fernandes,M,MUN,Bruno Miguel Borges Fernandes,Bruno Fernandes,Bruno Fernandes,Bruno Fernandes,Bruno Miguel Borges Fernandes,Bruno Fernandes,Bruno Fernandes,Bruno Fernandes,Bruno Fernandes,2025-01-01,2025-01-01,Captain and penalty taker for Man United
+player_004,Bukayo Saka,M,ARS,Bukayo Saka,Bukayo Saka,Bukayo Saka,Bukayo Saka,Bukayo Saka,Bukayo Saka,Bukayo Saka,Bukayo Saka,Bukayo Saka,2025-01-01,2025-01-01,Arsenal penalty taker
+player_005,Erling Haaland,F,MCI,Erling Haaland,Erling Haaland,Erling Haaland,Erling Haaland,Erling Haaland,Erling Haaland,Erling Haaland,Erling Haaland,Erling Haaland,2025-01-01,2025-01-01,Man City primary striker

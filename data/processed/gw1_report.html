@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gameweek 1: Fantasy Football Debrief</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet" />
+    <style>
+        :root { --brand-dark:#003459; --brand-med:#007EA7; --brand-primary:#00A8E8; --accent:#FFC300; --danger:#FF5733; --success:#28a745; --grid:#e0e0e0; }
+        html, body { height: 100%; }
+        body { font-family:'Inter', sans-serif; background-color:#f0f4f8; color:#1f2937; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+        @page { size: A4; margin: 12mm; }
+        @media print { html, body { background:#ffffff!important; } body { margin:0; color:#111827; } .container { max-width:100%!important; padding:0!important; } .card { box-shadow:none!important; border:1px solid #e5e7eb; } .no-print{display:none!important;} .avoid-break{break-inside:avoid; page-break-inside:avoid;} .page-break{page-break-before:always; break-before:page;} header, footer{display:none!important;} }
+        .card { background-color:#fff; border-radius:.75rem; box-shadow:0 4px 6px -1px rgb(0 0 0 / .1), 0 2px 4px -2px rgb(0 0 0 / .1); transition: transform .2s, box-shadow .2s; }
+        .card:hover { transform: translateY(-5px); box-shadow:0 10px 15px -3px rgb(0 0 0 / .1), 0 4px 6px -2px rgb(0 0 0 / .1); }
+        .kpi-value { font-weight:900; color:var(--brand-primary); }
+        .chart-container { position:relative; width:100%; max-width:700px; margin-left:auto; margin-right:auto; height:400px; max-height:450px; }
+        .luck-chart-container { position:relative; width:100%; max-width:800px; margin-left:auto; margin-right:auto; height:500px; max-height:550px; }
+        .wide-chart-container { position:relative; width:100%; max-width:1200px; margin-left:auto; margin-right:auto; }
+        @media (min-width:768px){ .chart-container{height:450px;} .luck-chart-container{height:550px;} }
+        .table-header { background-color: var(--brand-dark); color:#fff; }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-800">
+    <div class="container mx-auto p-4 md:p-8">
+        <div class="text-center mb-12">
+            <h1 class="text-4xl md:text-6xl font-black text-[var(--brand-dark)] mb-2">GAMEWEEK 1 DEBRIEF</h1>
+            <p class="text-lg md:text-xl text-[var(--brand-med)] font-semibold">Haaland Dominates, Kudus Shines, and Early Fortunes are Forged</p>
+        </div>
+
+        <main class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <section class="card p-6 md:col-span-2 lg:col-span-3 grid grid-cols-1 md:grid-cols-3 gap-6 text-center avoid-break">
+                <div class="border-b-2 md:border-b-0 md:border-r-2 border-gray-200 pb-4 md:pb-0">
+                    <h2 class="text-lg font-semibold text-[var(--brand-med)]">King of the Gameweek</h2>
+                    <p class="text-4xl kpi-value">132.5</p>
+                    <p class="text-sm text-gray-500">Highest Fantrax Score (mBapa FC)</p>
+                </div>
+                <div class="border-b-2 md:border-b-0 md:border-r-2 border-gray-200 pb-4 md:pb-0">
+                    <h2 class="text-lg font-semibold text-[var(--brand-med)]">League Median</h2>
+                    <p class="text-4xl kpi-value">89.5</p>
+                    <p class="text-sm text-gray-500">Fantrax Performance Equator</p>
+                </div>
+                <div>
+                    <h2 class="text-lg font-semibold text-[var(--brand-med)]">Biggest Benching Disaster</h2>
+                    <p class="text-4xl kpi-value">23</p>
+                    <p class="text-sm text-gray-500">Points Benched (Victor-y Road)</p>
+                </div>
+            </section>
+
+            <section class="card p-6 md:col-span-2 lg:col-span-3 avoid-break">
+                <h3 class="text-xl font-bold text-[var(--brand-dark)] mb-4 text-center">Top Player Performances (Fantrax)</h3>
+                <p class="text-center text-gray-600 mb-4">Mohammed Kudus set the pace with an explosive all-around performance, demonstrating the value of rewarding peripheral stats in the Fantrax format.</p>
+                <div class="chart-container h-80 md:h-96"><canvas id="topPerformersChart"></canvas></div>
+            </section>
+
+            <section class="card p-6 md:col-span-2 lg:col-span-3 avoid-break">
+                <h3 class="text-xl font-bold text-[var(--brand-dark)] mb-4 text-center">Process vs. Production (xGI vs. FPL Points)</h3>
+                <p class="text-center text-gray-600 mb-4">Scatter shows xGI vs FPL points, with smart labels for top outliers and no overlaps.</p>
+                <div class="chart-container wide-chart-container" style="height:560px;"><canvas id="xgiChart"></canvas></div>
+            </section>
+
+            <section class="card p-6 md:col-span-2 lg:col-span-3 avoid-break">
+                <h3 class="text-xl font-bold text-[var(--brand-dark)] mb-4 text-center">Draft Value Analysis: A Deeper Look</h3>
+                <p class="text-center text-gray-600 mb-4">Programmatic categorization to highlight elite returns, steals, mainstays, and busts.</p>
+                <div class="chart-container wide-chart-container" style="height:520px;"><canvas id="draftValueChart"></canvas></div>
+            </section>
+
+            <section class="card p-6 md:col-span-2 lg:col-span-3 avoid-break">
+                <h3 class="text-xl font-bold text-[var(--brand-dark)] mb-4 text-center">The Luck Index: A Ranking of Fortunate Outcomes</h3>
+                <p class="text-center text-gray-600 mb-4">This chart ranks managers from the unluckiest loser to the most fortunate winner. Vibezz Football and Sheikhbabu FC were incredibly unlucky to lose with such high scores, while HospitalFC and therealthayirsadam secured wins despite scoring below the league median.</p>
+                <div class="luck-chart-container"><canvas id="luckIndexChart"></canvas></div>
+            </section>
+        </main>
+    </div>
+
+    <script>
+        const FONT_COLOR = getComputedStyle(document.documentElement).getPropertyValue('--brand-dark').trim() || '#003459';
+        const GRID_COLOR = getComputedStyle(document.documentElement).getPropertyValue('--grid').trim() || '#e0e0e0';
+        const PALETTE = { primary:getComputedStyle(document.documentElement).getPropertyValue('--brand-primary').trim()||'#00A8E8', secondary:getComputedStyle(document.documentElement).getPropertyValue('--brand-med').trim()||'#007EA7', tertiary:getComputedStyle(document.documentElement).getPropertyValue('--brand-dark').trim()||'#003459', accent:getComputedStyle(document.documentElement).getPropertyValue('--accent').trim()||'#FFC300', danger:getComputedStyle(document.documentElement).getPropertyValue('--danger').trim()||'#FF5733', success:getComputedStyle(document.documentElement).getPropertyValue('--success').trim()||'#28a745' };
+
+        function processLabel(label) { if (label.length > 16) { const words = label.split(' '); let currentLine = ''; const lines = []; for (const word of words) { if ((currentLine + word).length > 16) { lines.push(currentLine.trim()); currentLine = ''; } currentLine += word + ' '; } lines.push(currentLine.trim()); return lines; } return label; }
+
+        async function loadReportData() { const url = new URL('gw1_report_data.json', window.location.href); url.searchParams.set('t', Date.now().toString()); const res = await fetch(url.toString(), { cache: 'no-store' }); if (!res.ok) throw new Error(`Failed to load ${url}: ${res.status}`); return res.json(); }
+
+        const tooltipTitleCallback = (tooltipItems) => { const item = tooltipItems[0]; let label = item.chart.data.labels[item.dataIndex]; return Array.isArray(label) ? label.join(' ') : label; };
+
+        const baseLayoutPadding = { left: 36, right: 36, top: 24, bottom: 28 };
+        const commonOptions = { maintainAspectRatio:false, layout:{ padding: baseLayoutPadding }, plugins:{ legend:{ labels:{ color:FONT_COLOR, font:{ family:"'Inter', sans-serif", weight:'600' } } }, tooltip:{ callbacks:{ title: tooltipTitleCallback }, backgroundColor:'rgba(0, 52, 89, 0.9)', titleFont:{ size:14, weight:'bold', family:"'Inter', sans-serif" }, bodyFont:{ size:12, family:"'Inter', sans-serif" }, padding:10, cornerRadius:5, displayColors:false } }, scales:{ x:{ ticks:{ color:FONT_COLOR, font:{ family:"'Inter', sans-serif" } }, grid:{ color:GRID_COLOR } }, y:{ ticks:{ color:FONT_COLOR, font:{ family:"'Inter', sans-serif" } }, grid:{ color:GRID_COLOR } } } };
+
+        // Smart labels with distance-aware selection and boundary clamping
+        const smartLabels = { id:'smartLabels', afterDatasetsDraw(chart,args,opts){ const enabled = opts?.enabled !== false; if(!enabled) return; const maxTotal = opts?.maxLabels ?? 24; const perDatasetMax = opts?.perDatasetMax ?? 10; const padding = opts?.padding ?? 6; const minDist = opts?.minDistPx ?? 26; const primaryFrac = opts?.primaryFraction ?? 0.6; const ctx = chart.ctx; const area = chart.chartArea; ctx.save(); ctx.font='bold 11px Inter'; ctx.fillStyle=FONT_COLOR; ctx.textAlign='left';
+            const groups=[]; for(let di=0; di<chart.data.datasets.length; di++){ const ds = chart.data.datasets[di]; const meta = chart.getDatasetMeta(di); if(!ds || !meta || !meta.data) continue; const pts=(ds.data||[]).map((d,pi)=>({ d, pi, di, meta:meta.data[pi] })).filter(p=>p.meta && !isNaN(p.meta.x) && !isNaN(p.meta.y)); pts.forEach(p=>{ p.importance = (p.d.importance != null ? p.d.importance : (p.d.y ?? 0)); }); groups.push({ di, pts }); }
+            const all=[]; groups.forEach(g=> g.pts.forEach(p=> all.push(p)) );
+            all.sort((a,b)=> (b.importance) - (a.importance));
+            const perCount={}; const anchors=[]; const selected=[]; const targetPrimary = Math.max(1, Math.floor(maxTotal * primaryFrac));
+            for(const p of all){ if(selected.length>=targetPrimary) break; const cnt = perCount[p.di] || 0; if (cnt >= perDatasetMax) continue; const ok = anchors.every(a => { const dx=p.meta.x - a.x, dy=p.meta.y - a.y; return (dx*dx + dy*dy) >= (minDist*minDist); }); if(ok){ selected.push(p); anchors.push({ x:p.meta.x, y:p.meta.y }); perCount[p.di] = cnt + 1; } }
+            const remaining = all.filter(p => !selected.includes(p));
+            remaining.forEach(p=>{ let dmin=Infinity; anchors.forEach(a=>{ const dx=p.meta.x-a.x, dy=p.meta.y-a.y; const d=dx*dx+dy*dy; if(d<dmin) dmin=d; }); p._dist = (anchors.length? dmin : Infinity); });
+            remaining.sort((a,b)=> (b._dist - a._dist));
+            for(const p of remaining){ if(selected.length>=maxTotal) break; const cnt = perCount[p.di] || 0; if (cnt >= perDatasetMax) continue; selected.push(p); anchors.push({ x:p.meta.x, y:p.meta.y }); perCount[p.di] = cnt + 1; }
+            const boxes=[]; const placements=[[8,-8],[8,12],[-8,-8],[-8,12],[14,0],[-14,0],[10,18],[-10,18]];
+            for(const p of selected){ const text = p.d.player || ''; if(!text) continue; let placed=false; for(const off of placements){ let x=p.meta.x+off[0], y=p.meta.y+off[1]; const w=ctx.measureText(text).width, h=14; if (x < area.left + padding) x = area.left + padding; if (x + w > area.right - padding) x = area.right - padding - w; if (y - h < area.top + padding) y = area.top + padding + h; if (y > area.bottom - padding) y = area.bottom - padding; const box={ x, y:y-h, w, h }; const overlap = boxes.some(b=> !(x + w < b.x || x > b.x + b.w || y < b.y || y - h > b.y + b.h)); if(!overlap){ ctx.fillText(text, x, y); boxes.push(box); placed=true; break; } } if(!placed){ let x=p.meta.x+6, y=p.meta.y-10; const w=ctx.measureText(text).width, h=14; if (x + w > area.right - padding) x = area.right - padding - w; if (x < area.left + padding) x = area.left + padding; if (y - h < area.top + padding) y = area.top + padding + h; if (y > area.bottom - padding) y = area.bottom - padding; ctx.fillText(text, x, y); boxes.push({ x, y:y-h, w, h }); }
+            }
+            ctx.restore(); } };
+        Chart.register(smartLabels);
+
+        // Top Performers (Bar)
+        (function(){ const el = document.getElementById('topPerformersChart'); const data = { labels:['Mohammed Kudus','Danny Ballard','Antoine Semenyo','Cody Gakpo','Anton Stach'], datasets:[{ label:'Fantrax Points', data:[31.5,35.25,27.0,27.0,26.0], backgroundColor:[PALETTE.primary,PALETTE.secondary,PALETTE.tertiary,PALETTE.accent,PALETTE.danger], borderColor:'#ffffff', borderWidth:2 }] }; const options = Object.assign({}, commonOptions); options.indexAxis='y'; options.plugins = Object.assign({}, commonOptions.plugins, { legend:{ display:false } }); new Chart(el, { type:'bar', data, options }); })();
+
+        // xGI vs FPL points (color-coded)
+        loadReportData().then(DATA => {
+            const points = (DATA.xgi_scatter || []).map(d => ({ x:d.x, y:d.y, player:d.player, category:d.category, importance:(d.y*2 + d.x) }));
+            const byCat = { overperformer:[], underperformer:[], fair:[] };
+            points.forEach(p => { (byCat[p.category] || byCat.fair).push(p); });
+            const datasets = [ { label:'Overperformer', data: byCat.overperformer, backgroundColor: PALETTE.success }, { label:'Underperformer', data: byCat.underperformer, backgroundColor: PALETTE.danger }, { label:'Fair', data: byCat.fair, backgroundColor: PALETTE.accent } ];
+            const el = document.getElementById('xgiChart');
+            const options = Object.assign({}, commonOptions, { plugins: Object.assign({}, commonOptions.plugins, { smartLabels:{ enabled:true, maxLabels: 40, perDatasetMax: 18, padding: 6, minDistPx: 28, primaryFraction: 0.5 } }) });
+            options.scales = Object.assign({}, options.scales, { x: Object.assign({}, options.scales.x, { title:{ display:true, text:'Expected Goal Involvement (xGI)', color:FONT_COLOR, font:{ weight:'bold' } } }), y: Object.assign({}, options.scales.y, { title:{ display:true, text:'FPL Points (GW1)', color:FONT_COLOR, font:{ weight:'bold' } } }) });
+            new Chart(el, { type:'scatter', data:{ datasets }, options });
+        }).catch(err => { console.error('Failed to load xGI data:', err); });
+
+        // Draft Value (Scatter)
+        loadReportData().then(DATA => {
+            const players = (DATA.draft_scatter || []).map(d => ({ player:d.player, round:d.round, points:d.points }));
+            const toRoundPlot = (p) => p.round == null ? 20 : p.round;
+            function categorize(p){ const r = p.round == null ? 20 : p.round; const pts = p.points; if (r <= 2 && pts >= 15) return 'Elite & Delivered'; if ((r >= 10 || r === 20) && pts >= 15) return 'Late-Round Steal'; if (pts <= 0) return 'Busts'; if (r <= 4 && pts <= 8) return 'Busts'; if (r >= 3 && r <= 9 && pts >= 10 && pts <= 20) return 'Mid-Round Mainstays'; return 'Solid'; }
+            const catConfig = { 'Elite & Delivered':{ color:PALETTE.primary }, 'Late-Round Steal':{ color:PALETTE.success }, 'Mid-Round Mainstays':{ color:PALETTE.accent }, 'Busts':{ color:PALETTE.danger }, 'Solid':{ color:'#9ca3af' } };
+            const grouped = Object.keys(catConfig).reduce((acc,k)=>(acc[k]=[],acc),{});
+            players.forEach(p=>{ const cat = categorize(p); grouped[cat].push({ x:toRoundPlot(p), y:p.points, player:p.player, round:p.round, category:cat, importance: (p.points + (p.round?0:(p.points>=15?10:0))) }); });
+            const datasets = Object.keys(catConfig).map(cat=>({ label:cat, data:grouped[cat], backgroundColor:catConfig[cat].color, pointRadius:5, pointHoverRadius:7 })).filter(ds=>ds.data.length);
+            const el = document.getElementById('draftValueChart');
+            const options = Object.assign({}, commonOptions, { plugins: Object.assign({}, commonOptions.plugins, { tooltip: Object.assign({}, commonOptions.plugins.tooltip, { callbacks:{ label:(ctx)=>{ const d = ctx.raw; const r = d.x===20?'Undrafted':`Round ${d.round}`; return `${d.player} — ${r}, ${d.y} pts (${d.category})`; } } }), smartLabels:{ enabled:true, maxLabels: 30, perDatasetMax: 10, padding: 6, minDistPx: 26, primaryFraction: 0.5 } }) });
+            options.scales = Object.assign({}, options.scales, { x: Object.assign({}, options.scales.x, { reverse:true, title:{ display:true, text:'Draft Round (Undrafted at UFA)', color:FONT_COLOR, font:{ weight:'bold' } }, ticks:{ stepSize:1, callback:(v)=> v===20?'UFA':v } }) });
+            new Chart(el, { type:'scatter', data:{ datasets }, options });
+        }).catch(err => { console.error('Failed to load draft data:', err); });
+
+        // Luck Index (Bar) with manager names for all ticks
+        const managerData = [ { manager:'mBapa FC', score:132.5, result:'W' }, { manager:'Rice Rice Baby', score:118.5, result:'W' }, { manager:'Vibezz Football', score:115.75, result:'L' }, { manager:'Sheikhbabu FC', score:112.5, result:'L' }, { manager:'Hopeless FC', score:108.0, result:'W' }, { manager:'Team Rishwanth', score:98.25, result:'W' }, { manager:'Victor-y Road', score:92.5, result:'W' }, { manager:'therealthayirsadam', score:86.5, result:'W' }, { manager:'HospitalFC', score:85.0, result:'W' }, { manager:'trueblueshash', score:84.25, result:'L' }, { manager:'Mabi02', score:82.0, result:'L' }, { manager:'JellyfishDoctor', score:73.0, result:'L' }, { manager:'Kiseki No Sedai', score:50.75, result:'L' }, { manager:'Team m00d3y3', score:41.0, result:'L' } ];
+        const medianScore = 89.5; managerData.forEach(d=>{ d.luck = d.score - medianScore; });
+        const luckLabelsPlugin = { id:'luckLabelsPlugin', afterDatasetsDraw:(chart,args,opts)=>{ const { ctx, chartArea: area, scales:{ y } } = chart; const ds = chart.data.datasets[0]; const meta = chart.getDatasetMeta(0); if(!ds || !meta) return; ctx.save(); ctx.font='bold 11px Inter'; ctx.fillStyle = FONT_COLOR; ctx.textBaseline='middle'; for(let i=0;i<meta.data.length;i++){ const bar = meta.data[i]; const value = ds.data[i]; const padding = 6; let xPos = bar.x + (value >= 0 ? padding : -padding); const label = `${value.toFixed ? value.toFixed(2) : value}`; const w = ctx.measureText(label).width; if (value >= 0 && xPos + w > area.right - 2) xPos = area.right - 2 - w; if (value < 0 && xPos - w < area.left + 2) { ctx.textAlign='left'; xPos = area.left + 2; } else { ctx.textAlign = value >= 0 ? 'left' : 'right'; } ctx.fillText(label, xPos, y.getPixelForValue(i)); } ctx.restore(); } };
+        new Chart(document.getElementById('luckIndexChart'), { type:'bar', data:{ labels: managerData.map(d=>processLabel(d.manager)), datasets:[{ label:'Luck Index Score', data: managerData.map(d=>d.luck), backgroundColor: managerData.map(d=>{ if(d.result==='L' && d.score>medianScore) return PALETTE.danger; if(d.result==='W' && d.score<medianScore) return PALETTE.primary; return '#cccccc'; }) }] }, options:{ maintainAspectRatio:false, layout:{ padding: { left: 56, right: 36, top: 24, bottom: 28 } }, plugins:{ legend:{ labels:{ color:FONT_COLOR, font:{ family:"'Inter', sans-serif", weight:'600' } } }, tooltip:{ callbacks:{ title: tooltipTitleCallback }, backgroundColor:'rgba(0, 52, 89, 0.9)', titleFont:{ size:14, weight:'bold', family:"'Inter', sans-serif" }, bodyFont:{ size:12, family:"'Inter', sans-serif" }, padding:10, cornerRadius:5, displayColors:false }, luckLabelsPlugin:{} }, indexAxis:'y', scales:{ x:{ ticks:{ color:FONT_COLOR, font:{ family:"'Inter', sans-serif" } }, grid:{ color:GRID_COLOR }, title:{ display:true, text:'Points Above / Below League Median (89.5)', color:FONT_COLOR, font:{ weight:'bold' } } }, y:{ ticks:{ autoSkip:false, color:FONT_COLOR, font:{ family:"'Inter', sans-serif" }, padding: 4 }, grid:{ color:GRID_COLOR } } } }, plugins:[luckLabelsPlugin] });
+    </script>
+</body>
+</html>
+
+

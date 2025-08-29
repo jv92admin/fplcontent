@@ -1,0 +1,55 @@
+master_player_id,canonical_name,position,real_team_code,fantrax_2025_name,fantrax_2024_name,fpl_2025_name,fpl_2024_name,draft_2025_name,historical_2024_name,transfers_name,injuries_name,setpieces_name,created_date,last_updated,notes
+player_001,Mohamed Salah,F,LIV,Mohamed Salah Ghaly,Mohamed Salah Ghaly,Mohamed Salah,Mohamed Salah,Mohamed Salah Ghaly,Mohamed Salah,Mohamed Salah,Mohamed Salah,Mohamed Salah,1/1/2025,1/1/2025,Primary penalty taker for Liverpool
+player_002,Cole Palmer,M,CHE,Cole Palmer,Cole Palmer,Cole Palmer,Cole Palmer,Cole Palmer,Cole Palmer,Cole Palmer,Cole Palmer,Cole Palmer,1/1/2025,1/1/2025,Primary set piece taker for Chelsea
+player_003,Bruno Miguel Borges Fernandes,M,MUN,Bruno Miguel Borges Fernandes,Bruno Fernandes,Bruno Fernandes,Bruno Fernandes,Bruno Miguel Borges Fernandes,Bruno Fernandes,Bruno Fernandes,Bruno Fernandes,Bruno Fernandes,1/1/2025,1/1/2025,Captain and penalty taker for Man United
+player_004,Bukayo Saka,M,ARS,Bukayo Saka,Bukayo Saka,Bukayo Saka,Bukayo Saka,Bukayo Saka,Bukayo Saka,Bukayo Saka,Bukayo Saka,Bukayo Saka,1/1/2025,1/1/2025,Arsenal penalty taker
+player_005,Erling Haaland,F,MCI,Erling Haaland,Erling Haaland,Erling Haaland,Erling Haaland,Erling Haaland,Erling Haaland,Erling Haaland,Erling Haaland,Erling Haaland,1/1/2025,1/1/2025,Man City primary striker
+player_006,Gabriel Martinelli,M,UNK,gabriel teodoro martinelli silva,,Gabriel Martinelli,,,Gabriel Martinelli,,,,8/18/2025,8/18/2025,Migrated from old system. Full legal name vs FPL display
+player_007,Rodri,M,UNK,rodrigo hernandez cascante,,Rodri,,,Rodri,,,,8/18/2025,8/18/2025,Migrated from old system. Common name vs nickname
+player_008,Jorginho,M,UNK,jorge luiz frello filho,,Jorginho,,,Jorginho,,,,8/18/2025,8/18/2025,Migrated from old system. Goes by Jorginho
+player_009,Martin Ødegaard,M,UNK,martin odegard,,Martin Ødegaard,,,Martin Odegaard,,,,8/18/2025,8/18/2025,Migrated from old system. Diacritic in Ø; last year stored without diacritic
+player_010,Oleksandr Zinchenko,M,UNK,oleksandr oleksandrovych zinchenko,,Oleksandr Zinchenko,,,Oleksandr Zinchenko,,,,8/18/2025,8/18/2025,Migrated from old system. Patronymic present in Fantrax data
+player_012,Emiliano Martínez,M,UNK,emiliano martinez,,Emiliano Martínez,,,Emiliano Martinez,,,,8/18/2025,8/18/2025,Migrated from old system. Accent on í
+player_013,Ollie Watkins,M,UNK,oliver george arthur watkins,,Ollie Watkins,,,Ollie Watkins,,,,8/18/2025,8/18/2025,Migrated from old system. Prefers shortened first name
+player_014,Diego Carlos,M,UNK,diego carlos santos silva,,Diego Carlos,,,Diego Carlos,,,,8/18/2025,8/18/2025,Migrated from old system. Double given name vs display
+player_015,Justin Kluivert,M,UNK,justin kluivert,,Justin Kluivert,,,Justin Kluivert,,,,8/18/2025,8/18/2025,Migrated from old system. Case/spacing
+player_017,Antoine Semenyo,M,UNK,antoine serge alfred semenyo,,Antoine Semenyo,,,Antoine Semenyo,,,,8/18/2025,8/18/2025,Migrated from old system. Middle names removed
+player_018,Bryan Mbeumo,M,UNK,bryan mbeumo,,Bryan Mbeumo,,,Bryan Mbeumo,,,,8/18/2025,8/18/2025,Migrated from old system. Case/spacing
+player_019,Yoane Wissa,M,UNK,yoane wissa,,Yoane Wissa,,,Yoane Wissa,,,,8/18/2025,8/18/2025,Migrated from old system. Case/spacing
+player_020,Mathias Jensen,M,UNK,mathias jensen,,Mathias Jensen,,,Mathias Jensen,,,,8/18/2025,8/18/2025,Migrated from old system. Case/spacing
+player_021,Pascal Groß,M,UNK,pascal gross,,Pascal Groß,,,Pascal Gross,,,,8/18/2025,8/18/2025,Migrated from old system. German ß vs ss
+player_022,João Pedro,M,UNK,joao pedro junqueira de jesus,,João Pedro,,,Joao Pedro,,,,8/18/2025,8/18/2025,Migrated from old system. Diacritic on João; shared name across leagues
+player_023,Pervis Estupiñán,M,UNK,pervis estupinan,,Pervis Estupiñán,,,Pervis Estupinan,,,,8/18/2025,8/18/2025,Migrated from old system. Spanish ñ
+player_024,Kaoru Mitoma,M,UNK,kaoru mitoma,,Kaoru Mitoma,,,Kaoru Mitoma,,,,8/18/2025,8/18/2025,Migrated from old system. Case/spacing
+player_025,Jacob Bruun Larsen,M,UNK,jacob bruun larsen,,Jacob Bruun Larsen,,,Jacob Bruun Larsen,,,,8/18/2025,8/18/2025,Migrated from old system. Case/spacing
+player_026,Enzo Fernández,M,UNK,enzo jeremias fernandez,,Enzo Fernández,,,Enzo Fernandez,,,,8/18/2025,8/18/2025,Migrated from old system. Accent on á
+player_027,Mykhailo Mudryk,M,UNK,mykhailo mudryk,,Mykhailo Mudryk,,,Mykhailo Mudryk,,,,8/18/2025,8/18/2025,Migrated from old system. Case normalization
+player_028,Marc Cucurella,M,UNK,marc cucurella saseta,,Marc Cucurella,,,Marc Cucurella,,,,8/18/2025,8/18/2025,Migrated from old system. Surname only for display
+player_030,Jean-Philippe Mateta,M,UNK,jean-philippe mateta,,Jean-Philippe Mateta,,,Jean-Philippe Mateta,,,,8/18/2025,8/18/2025,Migrated from old system. Hyphenation/case
+player_032,Eberechi Eze,M,UNK,eberechi eze,,Eberechi Eze,,,Eberechi Eze,,,,8/18/2025,8/18/2025,Migrated from old system. Case/spacing
+player_033,Abdoulaye Doucouré,M,UNK,abdoulaye doucoure,,Abdoulaye Doucouré,,,Abdoulaye Doucoure,,,,8/18/2025,8/18/2025,Migrated from old system. Accent on é
+player_034,Idrissa Gueye,M,UNK,idrissa gueye,,Idrissa Gueye,,,Idrissa Gana Gueye,,,,8/18/2025,8/18/2025,Migrated from old system. 'Gana' sometimes included/omitted
+player_035,João Palhinha,M,UNK,joao palhinha,,João Palhinha,,,Joao Palhinha,,,,8/18/2025,8/18/2025,Migrated from old system. Diacritic on João
+player_038,Luis Díaz,M,UNK,luis diaz,,Luis Díaz,,,Luis Diaz,,,,8/18/2025,8/18/2025,Migrated from old system. Accent on í
+player_040,Trent Alexander-Arnold,M,UNK,trent alexander arnold,,Trent Alexander-Arnold,,,Trent Alexander-Arnold,,,,8/18/2025,8/18/2025,Migrated from old system. Hyphen added
+player_041,Ibrahima Konaté,M,UNK,ibrahima konate,,Ibrahima Konaté,,,Ibrahima Konate,,,,8/18/2025,8/18/2025,Migrated from old system. Accent on é
+player_042,Darwin Núñez,M,UNK,darwin nunez,,Darwin Núñez,,,Darwin Nunez,,,,8/18/2025,8/18/2025,Migrated from old system. Accents on ú and ñ
+player_043,Kevin De Bruyne,M,UNK,kevin de bruyne,,Kevin De Bruyne,,,Kevin de Bruyne,,,,8/18/2025,8/18/2025,Migrated from old system. Surname capitalization varies
+player_045,Rúben Dias,M,UNK,ruben dias,,Rúben Dias,,,Ruben Dias,,,,8/18/2025,8/18/2025,Migrated from old system. Accent on ú
+player_046,Jérémy Doku,M,UNK,jeremy doku,,Jérémy Doku,,,Jeremy Doku,,,,8/18/2025,8/18/2025,Migrated from old system. Accent on é
+player_047,Alejandro Garnacho,M,UNK,alejandro garnacho ferreira,,Alejandro Garnacho,,,Alejandro Garnacho,,,,8/18/2025,8/18/2025,Migrated from old system. Maternal surname omitted
+player_048,Diogo Dalot,M,UNK,jose diogo dalot teixeira,,Diogo Dalot,,,Diogo Dalot,,,,8/18/2025,8/18/2025,Migrated from old system. Goes by middle name + surname
+player_050,Lisandro Martínez,M,UNK,lisandro martinez,,Lisandro Martínez,,,Lisandro Martinez,,,,8/18/2025,8/18/2025,Migrated from old system. Accent on í
+player_051,Alexander Isak,M,UNK,alexander isak,,Alexander Isak,,,Alexander Isak,,,,8/18/2025,8/18/2025,Migrated from old system. Case/spacing
+player_053,Kieran Trippier,M,UNK,kieran trippier,,Kieran Trippier,,,Kieran Trippier,,,,8/18/2025,8/18/2025,Migrated from old system. Case/spacing
+player_055,Taiwo Awoniyi,M,UNK,taiwo awoniyi,,Taiwo Awoniyi,,,Taiwo Awoniyi,,,,8/18/2025,8/18/2025,Migrated from old system. Case/spacing
+player_058,Destiny Udogie,M,UNK,iyenoma destiny udogie,,Destiny Udogie,,,Destiny Udogie,,,,8/18/2025,8/18/2025,Migrated from old system. Middle name first; display uses middle name
+player_060,Pedro Porro,M,UNK,pedro antonio porro sauceda,,Pedro Porro,,,Pedro Porro,,,,8/18/2025,8/18/2025,Migrated from old system. Compound surnames shortened
+player_062,Lucas Paquetá,M,UNK,lucas tolentino coelho de lima,,Lucas Paquetá,,,Lucas Paqueta,,,,8/18/2025,8/18/2025,Migrated from old system. Nickname from birthplace; accent on á
+player_063,Mohammed Kudus,M,UNK,mohammed kudus,,Mohammed Kudus,,,Mohammed Kudus,,,,8/18/2025,8/18/2025,Migrated from old system. Case/spacing
+player_066,Hwang,M,UNK,hwang hee-chan,,Hwang,,,Hee-Chan Hwang,,,,8/18/2025,8/18/2025,Migrated from old system. Display as surname-only in some feeds
+player_067,José Sá,M,UNK,jose malheiro de sa,,José Sá,,,Jose Sa,,,,8/18/2025,8/18/2025,Migrated from old system. Accent on é and á
+player_070,Georginio Rutter,M,UNK,georginio rutter,,Georginio Rutter,,,Georginio Rutter,,,,8/18/2025,8/18/2025,Migrated from old system. Case/spacing
+player_071,Pascal Struijk,M,UNK,pascal strujik,,Pascal Struijk,,,Pascal Struijk,,,,8/18/2025,8/18/2025,Migrated from old system. Common misspelling 'Strujik' -> 'Struijk'
+player_072,Crysencio Summerville,M,UNK,crescencio summerville,,Crysencio Summerville,,,Crysencio Summerville,,,,8/18/2025,8/18/2025,Migrated from old system. Crysencio vs Crescencio spelling
+player_073,Omar Marmoush,M,UNK,omar khaled mohamed abd elsala marmoush,,Omar Marmoush,,,Omar Marmoush,,,,8/18/2025,8/18/2025,Migrated from old system. Long legal name vs display name

@@ -1,0 +1,467 @@
+
+            # Determine ownership status for this row
+            is_fantrax_owned = (fx_ownership is not None)
+            is_fpl_owned = (fpl_ownership is not None)
+            
+            # Set ownership indicators
+            row['fx_owned_status'] = 'owned' if is_fantrax_owned else 'not_owned'
+            row['fpl_owned_status'] = 'owned' if is_fpl_owned else 'not_owned'
+            
+            if is_fantrax_owned:
+                row['fx_roster_position'] = 'active'
+                # Process Fantrax roster data
+                roster_data = fx_ownership['roster_data']
+                
+                # Get player details from Fantrax roster data
+                row['real_team_code'] = roster_data.get('real_team', '')
+                row['position'] = roster_data.get('position', '')
+                row['fx_fantrax_team_name'] = roster_data.get('fantrax_team_name', '')
+                
+                # 🔥 FIXED: Extract canonical manager name from ID resolver
+                fantrax_team_name = roster_data.get('fantrax_team_name', '')
+                manager_info = extractors.id_resolver.manager_mapping.get(fantrax_team_name, {})
+                row['canonical_manager_name'] = manager_info.get('canonical_name', fantrax_team_name)
+                
+                # 🔥 EXPAND: Extract ALL comprehensive FX performance fields using correct stat codes
+                # Core performance (YTD from rosters using actual Fantrax field codes)
+                row['fx_points_ytd'] = roster_data.get('fpts', 0)
+                row['fx_fpts_ytd'] = roster_data.get('fpts', 0)
+                row['fx_fpts_per_game_ytd'] = roster_data.get('fptsPerGame', 0)
+                row['fx_rank_ytd'] = 0  # Rank not available in roster data
+                
+                # Determine if player is GK or Outfield based on table_group
+                table_group = roster_data.get('table_group', 1)  # Default to outfield
+                owned_count += 1
+                
+            
+            if is_fpl_owned:
+                row['fpl_roster_position'] = 'active'
+                # Process FPL pick data
+                pick_data = fpl_ownership['pick_data']
+                fpl_player_data = fpl_ownership['fpl_player_data']
+                
+                # Captain/VC flags
+                row['fpl_captain_flag'] = pick_data.get('is_captain', False)
+                row['fpl_vice_captain_flag'] = pick_data.get('is_vice_captain', False)
+                
+                # 🔥 FIX: Use actual FPL fields from raw_fpl_data
+                if hasattr(fpl_player_data, 'raw_fpl_data') and fpl_player_data.raw_fpl_data:
+                    fpl_mapped = map_fpl_player_bootstrap_data(fpl_player_data.raw_fpl_data)
+                    # Add mapped FPL fields to row
+                    for field_name, value in fpl_mapped.items():
+                        if field_name in row:  # Only add if field exists in schema
+                            row[field_name] = value
+                
+                # Get player details from FPL data
+                row['real_team_code'] = fpl_player_data.team_name
+                row['position'] = fpl_player_data.position
+                row['fx_fantrax_team_name'] = ''  # Not in Fantrax
+                
+                # Set canonical manager name from FPL data - get from manager mapping
+                master_manager_id = manager_id
+                if hasattr(extractors.id_resolver, 'manager_mapping'):
+                    # Look for the canonical name in manager mapping
+                    canonical_name = None
+                    for manager_name, manager_info in extractors.id_resolver.manager_mapping.items():
+                        if manager_info.get('master_manager_id') == master_manager_id:
+                            canonical_name = manager_info.get('canonical_name', manager_name)
+                            break
+                    row['canonical_manager_name'] = canonical_name or f"FPL Manager {master_manager_id}"
+                else:
+                    row['canonical_manager_name'] = f"FPL Manager {master_manager_id}"
+                
+                # Set Fantrax fields to defaults for FPL-only players
+                row['fx_points_ytd'] = 0
+                row['fx_fpts_ytd'] = 0
+                row['fx_fpts_per_game_ytd'] = 0
+                row['fx_rank_ytd'] = 0
+                
+                # 🔥 ENHANCED: Get comprehensive FPL performance data from GW history
+                if gw_data['fpl_player_gw_data'] and fpl_player_data.fpl_id in gw_data['fpl_player_gw_data']:
+                    gw_history = gw_data['fpl_player_gw_data'][fpl_player_data.fpl_id]
+                    
+                    # Map FPL GW data using our mapping functions
+                    from src.fantrax_pipeline.utils.fpl_data_mapper import map_fpl_player_gw_data
+                    fpl_gw_mapped = map_fpl_player_gw_data(gw_history)
+                    
+                    # Add GW-specific FPL fields
+                    for field_name, value in fpl_gw_mapped.items():
+                        if field_name in row:  # Only add if field exists in schema
+                            row[field_name] = value
+                
+                # Get chip usage and manager data from manager GW data
+                if 'entry_id' in fpl_ownership:
+                    entry_id = fpl_ownership['entry_id']
+                    if gw_data['fpl_manager_gw_data'] and entry_id in gw_data['fpl_manager_gw_data']:
+                        manager_gw_data = gw_data['fpl_manager_gw_data'][entry_id]
+                        # Extract manager GW data
+                        if 'gw_history' in manager_gw_data and manager_gw_data['gw_history']:
+                            gw_history = manager_gw_data['gw_history']
+                            row['fpl_gameweek_points'] = gw_history.get('points', 0)
+                            row['fpl_transfers_made'] = gw_history.get('event_transfers', 0)
+                            row['fpl_transfers_cost'] = gw_history.get('event_transfers_cost', 0)
+                            row['fpl_bench_points'] = gw_history.get('points_on_bench', 0)
+                        
+                        # Extract team data from manager teams
+                        if entry_id in gw_data['fpl_manager_teams']:
+                            team_data = gw_data['fpl_manager_teams'][entry_id]
+                            if 'entry_history' in team_data:
+                                entry_history = team_data['entry_history']
+                                row['fpl_team_value'] = entry_history.get('value', 0) / 10  # Convert from tenths
+                                row['fpl_bank'] = entry_history.get('bank', 0) / 10  # Convert from tenths
+                
+                owned_count += 1
+            
+            # Add additional logic for stats extraction, transactions, etc.
+            # (Continue with rest of the ownership processing logic)
+                
+                # 🔥 FIX: Handle roster data based on ownership type
+                roster_data = None
+                table_group = 1  # Default to outfield
+                
+                if is_fantrax_owned:
+                    # Get player details from Fantrax roster data
+                    roster_data = fx_ownership['roster_data']
+                    row['real_team_code'] = roster_data.get('real_team', '')
+                    row['position'] = roster_data.get('position', '')
+                    row['fx_fantrax_team_name'] = roster_data.get('fantrax_team_name', '')
+                    
+                    # 🔥 FIXED: Extract canonical manager name from ID resolver
+                    fantrax_team_name = roster_data.get('fantrax_team_name', '')
+                    manager_info = extractors.id_resolver.manager_mapping.get(fantrax_team_name, {})
+                    row['canonical_manager_name'] = manager_info.get('canonical_name', fantrax_team_name)
+                    
+                    # 🔥 EXPAND: Extract ALL comprehensive FX performance fields using correct stat codes
+                    # Core performance (YTD from rosters using actual Fantrax field codes)
+                    row['fx_points_ytd'] = roster_data.get('fpts', 0)
+                    row['fx_fpts_ytd'] = roster_data.get('fpts', 0)
+                    row['fx_fpts_per_game_ytd'] = roster_data.get('fptsPerGame', 0)
+                    row['fx_rank_ytd'] = 0  # Rank not available in roster data
+                    
+                    # Determine if player is GK or Outfield based on table_group
+                    table_group = roster_data.get('table_group', 1)  # Default to outfield
+                
+                # 🔥 FIXED: Define safe NaN handling function
+                def safe_numeric(val):
+                    num_val = pd.to_numeric(val, errors='coerce')
+                    return 0 if pd.isna(num_val) else num_val
+                
+                # Process Fantrax roster data (only available for Fantrax-owned players)
+                if is_fantrax_owned and roster_data is not None:
+                    if table_group == 0:  # Goalkeeper (5020 codes) - ALL 22 FIELDS
+                        # Core GK performance - handle NaN values properly
+                        row['fx_games_played_ytd'] = safe_numeric(roster_data.get('5020#6060#minus1', 0))
+                        row['fx_goals_ytd'] = safe_numeric(roster_data.get('5020#6090#minus1', 0))
+                        row['fx_assists_ytd'] = safe_numeric(roster_data.get('5020#6000#minus1', 0))
+                        row['fx_key_passes_ytd'] = safe_numeric(roster_data.get('5020#6002#minus1', 0))
+                        row['fx_fouls_suffered_ytd'] = safe_numeric(roster_data.get('5020#6050#minus1', 0))
+                        
+                        # GK-specific performance - handle NaN values properly
+                        row['fx_saves_ytd'] = safe_numeric(roster_data.get('5020#6200#minus1', 0))
+                        row['fx_clean_sheets_ytd'] = safe_numeric(roster_data.get('5020#6250#minus1', 0))
+                        row['fx_goals_against_ytd'] = safe_numeric(roster_data.get('5020#6112#minus1', 0))
+                        row['fx_penalty_saves_ytd'] = safe_numeric(roster_data.get('5020#6170#minus1', 0))
+                        
+                        # Defensive actions & penalties
+                        row['fx_penalties_conceded_ytd'] = roster_data.get('5020#6138#minus1', 0)  # 🔥 FIXED: 6138 = Penalties Conceded
+                        row['fx_penalty_kicks_drawn_ytd'] = roster_data.get('5020#6175#minus1', 0)  # 🔥 FIXED: 6175 = Penalty Kicks Drawn
+                        row['fx_interceptions_ytd'] = roster_data.get('5020#6108#minus1', 0)
+                        
+                        # Discipline 
+                        row['fx_own_goals_ytd'] = roster_data.get('5020#6105#minus1', 0)  # 🔥 FIXED: 6105 = Own Goals
+                        row['fx_cards_yellow_ytd'] = roster_data.get('5020#6280#minus1', 0)
+                        row['fx_cards_red_ytd'] = roster_data.get('5020#6190#minus1', 0)  # 🔥 FIXED: 6190 = Red Cards
+                        
+                        # 🔥 EXPANDED: Additional GK-specific metrics (decoded from API)
+                        row['fx_goals_against_ytd'] = roster_data.get('5020#6112#minus1', 0)  # Goals conceded while GK on field
+                        row['fx_penalty_saves_ytd'] = roster_data.get('5020#6170#minus1', 0)  # Penalty kicks saved
+                        
+                        # 🔥 EXPANDED: Fantasy assist types (specialized assist categories)
+                        row['fx_assists_blocked_shots_ytd'] = roster_data.get('5020#600a#minus1', 0)  # Assists from blocked shots
+                        row['fx_assists_free_kicks_ytd'] = roster_data.get('5020#600b#minus1', 0)  # Assists from free kick goals
+                        row['fx_assists_handballs_ytd'] = roster_data.get('5020#600c#minus1', 0)  # Assists from handballs won
+                        row['fx_assists_own_goals_ytd'] = roster_data.get('5020#600d#minus1', 0)  # Assists from own goals
+                        row['fx_assists_deflections_ytd'] = roster_data.get('5020#600e#minus1', 0)  # Assists from deflected passes
+                        row['fx_assists_rebounds_ytd'] = roster_data.get('5020#600g#minus1', 0)  # Assists from GK rebounds
+                        row['fx_assists_post_rebounds_ytd'] = roster_data.get('5020#600m#minus1', 0)  # Assists from post rebounds
+                else:  # Outfield (5010 codes) - ALL 31 FIELDS
+                    # Set default values for outfield players
+                    row['fx_games_played_ytd'] = 0
+                    row['fx_goals_ytd'] = 0
+                    row['fx_assists_ytd'] = 0
+                    row['fx_key_passes_ytd'] = 0
+                    row['fx_fouls_suffered_ytd'] = 0
+                    row['fx_shots_on_target_ytd'] = 0
+                    row['fx_accurate_crosses_ytd'] = 0
+                    row['fx_dispossessed_ytd'] = 0
+                    
+                    # Only populate with actual data if roster_data exists (Fantrax-owned players)
+                    if roster_data is not None:
+                        # Core outfield performance - handle NaN values properly
+                        row['fx_games_played_ytd'] = safe_numeric(roster_data.get('5010#6060#minus1', 0))
+                        row['fx_goals_ytd'] = safe_numeric(roster_data.get('5010#6090#minus1', 0))
+                        row['fx_assists_ytd'] = safe_numeric(roster_data.get('5010#6000#minus1', 0))
+                        row['fx_key_passes_ytd'] = safe_numeric(roster_data.get('5010#6002#minus1', 0))
+                        row['fx_fouls_suffered_ytd'] = safe_numeric(roster_data.get('5010#6050#minus1', 0))
+                        row['fx_shots_on_target_ytd'] = safe_numeric(roster_data.get('5010#6230#minus1', 0))
+                        
+                        # Passing & possession  
+                        row['fx_accurate_crosses_ytd'] = roster_data.get('5010#6031#minus1', 0)  # 🔥 FIXED: 6031 = Accurate Crosses
+                        row['fx_dispossessed_ytd'] = roster_data.get('5010#6039#minus1', 0)  # 🔥 FIXED: 6039 = Dispossessed
+                        row['fx_successful_dribbles_ytd'] = roster_data.get('5010#6019#minus1', 0)  # 🔥 FIXED: 6019 = Successful Dribbles
+                        row['fx_clearances_ytd'] = roster_data.get('5010#6016#minus1', 0)  # 🔥 FIXED: 6016 = Effective Clearances
+                        
+                        # Defensive actions
+                        row['fx_penalties_conceded_ytd'] = roster_data.get('5010#6138#minus1', 0)  # 🔥 FIXED: 6138 = Penalties Conceded
+                        row['fx_penalty_kicks_drawn_ytd'] = roster_data.get('5010#6175#minus1', 0)  # 🔥 FIXED: 6175 = Penalty Kicks Drawn
+                        row['fx_interceptions_ytd'] = roster_data.get('5010#6108#minus1', 0)
+                        
+                        # Discipline & other
+                        row['fx_own_goals_ytd'] = roster_data.get('5010#6105#minus1', 0)  # 🔥 FIXED: 6105 = Own Goals
+                        row['fx_cards_yellow_ytd'] = roster_data.get('5010#6280#minus1', 0)
+                        row['fx_cards_second_yellow_ytd'] = roster_data.get('5010#6281#minus1', 0)  # 🔥 FIXED: 6281 = Second Yellow Cards  
+                        row['fx_cards_red_ytd'] = roster_data.get('5010#6190#minus1', 0)  # 🔥 FIXED: 6190 = Red Cards
+                        
+                        # 🔥 EXPANDED: Additional outfield-specific metrics (decoded from API)
+                        row['fx_big_chances_missed_ytd'] = roster_data.get('5010#6005#minus1', 0)  # Clear cut scoring opportunities missed
+                        row['fx_aerials_won_ytd'] = roster_data.get('5010#6007#minus1', 0)  # Successful aerial duels won
+                        row['fx_blocked_shots_ytd'] = roster_data.get('5010#6009#minus1', 0)  # Goal attempts blocked by defender
+                        row['fx_goals_against_outfield_ytd'] = roster_data.get('5010#6101#minus1', 0)  # Goals conceded while player on field
+                        row['fx_clean_sheets_outfield_ytd'] = roster_data.get('5010#6251#minus1', 0)  # Clean sheets for outfielders (60+ mins)
+                        row['fx_tackles_won_ytd'] = roster_data.get('5010#6256#minus1', 0)  # Total tackles won (possession/out of play)
+                        row['fx_penalty_misses_ytd'] = roster_data.get('5010#6332#minus1', 0)  # Penalty kicks missed
+                    
+                        # 🔥 EXPANDED: Fantasy assist types (same detailed categories as GK)
+                        row['fx_assists_blocked_shots_ytd'] = roster_data.get('5010#600a#minus1', 0)  # Assists from blocked shots
+                        row['fx_assists_free_kicks_ytd'] = roster_data.get('5010#600b#minus1', 0)  # Assists from free kick goals
+                        row['fx_assists_handballs_ytd'] = roster_data.get('5010#600c#minus1', 0)  # Assists from handballs won
+                        row['fx_assists_own_goals_ytd'] = roster_data.get('5010#600d#minus1', 0)  # Assists from own goals
+                        row['fx_assists_deflections_ytd'] = roster_data.get('5010#600e#minus1', 0)  # Assists from deflected passes
+                        row['fx_assists_rebounds_ytd'] = roster_data.get('5010#600g#minus1', 0)  # Assists from GK rebounds
+                        row['fx_assists_post_rebounds_ytd'] = roster_data.get('5010#600m#minus1', 0)  # Assists from post rebounds
+                    
+                    # 🔥 FIX: Set GK-only fields to 0 for outfield players
+                    row['fx_saves_ytd'] = 0  # GK only
+                    row['fx_clean_sheets_ytd'] = 0  # GK only  
+                    row['fx_goals_against_ytd'] = 0  # GK only
+                    row['fx_penalty_saves_ytd'] = 0  # GK only
+                    
+                    # Set default values for fantasy assist types (will be overridden if roster_data exists)
+                    if roster_data is None:
+                        row['fx_assists_blocked_shots_ytd'] = 0
+                        row['fx_assists_free_kicks_ytd'] = 0
+                        row['fx_assists_handballs_ytd'] = 0
+                        row['fx_assists_own_goals_ytd'] = 0
+                        row['fx_assists_deflections_ytd'] = 0
+                        row['fx_assists_rebounds_ytd'] = 0
+                        row['fx_assists_post_rebounds_ytd'] = 0
+                
+                # 🔥 FIX: Add GW point-in-time performance for OWNED players
+                # 📋 Per FANTRAX_ENDPOINTS_DOCUMENTATION.md: rosters support GW point-in-time cuts
+                if not gw_data['rosters_gw_pit'].empty:
+                    # Find this player's GW point-in-time roster data
+                    gw_roster_data = None
+                    for _, roster_row in gw_data['rosters_gw_pit'].iterrows():
+                        if roster_row.get('master_player_id') == player_id:
+                            gw_roster_data = roster_row
+                            break
+                
+                    if gw_roster_data is not None:
+                        # Extract GW point-in-time comprehensive performance (same structure as YTD)
+                        table_group = gw_roster_data.get('table_group', 1)
+                        
+                        # Use same safe_numeric function for GW data
+                        def safe_numeric_gw(val):
+                            num_val = pd.to_numeric(val, errors='coerce')
+                            return 0 if pd.isna(num_val) else num_val
+                    
+                        if table_group == 0:  # Goalkeeper GW stats - handle NaN properly
+                            row['fx_goals_gw'] = safe_numeric_gw(gw_roster_data.get('5020#6090#minus1', 0))
+                            row['fx_assists_gw'] = safe_numeric_gw(gw_roster_data.get('5020#6000#minus1', 0))
+                            row['fx_saves_gw'] = safe_numeric_gw(gw_roster_data.get('5020#6200#minus1', 0))
+                            row['fx_clean_sheets_gw'] = safe_numeric_gw(gw_roster_data.get('5020#6250#minus1', 0))
+                            row['fx_goals_against_gw'] = safe_numeric_gw(gw_roster_data.get('5020#6112#minus1', 0))
+                        else:  # Outfield GW stats - handle NaN properly
+                            row['fx_goals_gw'] = safe_numeric_gw(gw_roster_data.get('5010#6090#minus1', 0))
+                            row['fx_assists_gw'] = safe_numeric_gw(gw_roster_data.get('5010#6000#minus1', 0))
+                            row['fx_key_passes_gw'] = safe_numeric_gw(gw_roster_data.get('5010#6002#minus1', 0))
+                            row['fx_shots_on_target_gw'] = safe_numeric_gw(gw_roster_data.get('5010#6230#minus1', 0))
+                            row['fx_tackles_won_gw'] = safe_numeric_gw(gw_roster_data.get('5010#6256#minus1', 0))
+                            row['fx_aerials_won_gw'] = safe_numeric_gw(gw_roster_data.get('5010#6007#minus1', 0))
+                        
+                        # 🔥 FIX: Extract ALL comprehensive GW fields for outfield players
+                        row['fx_games_played_gw'] = safe_numeric_gw(gw_roster_data.get('5010#6060#minus1', 0))
+                        row['fx_fouls_suffered_gw'] = safe_numeric_gw(gw_roster_data.get('5010#6050#minus1', 0))
+                        row['fx_accurate_crosses_gw'] = safe_numeric_gw(gw_roster_data.get('5010#6031#minus1', 0))
+                        row['fx_dispossessed_gw'] = safe_numeric_gw(gw_roster_data.get('5010#6039#minus1', 0))
+                        row['fx_successful_dribbles_gw'] = safe_numeric_gw(gw_roster_data.get('5010#6019#minus1', 0))
+                        row['fx_clearances_gw'] = safe_numeric_gw(gw_roster_data.get('5010#6016#minus1', 0))
+                        row['fx_penalties_conceded_gw'] = safe_numeric_gw(gw_roster_data.get('5010#6138#minus1', 0))
+                        row['fx_penalty_kicks_drawn_gw'] = safe_numeric_gw(gw_roster_data.get('5010#6175#minus1', 0))
+                        row['fx_interceptions_gw'] = safe_numeric_gw(gw_roster_data.get('5010#6108#minus1', 0))
+                        row['fx_own_goals_gw'] = safe_numeric_gw(gw_roster_data.get('5010#6105#minus1', 0))
+                        row['fx_cards_yellow_gw'] = safe_numeric_gw(gw_roster_data.get('5010#6280#minus1', 0))
+                        row['fx_cards_second_yellow_gw'] = safe_numeric_gw(gw_roster_data.get('5010#6281#minus1', 0))
+                        row['fx_cards_red_gw'] = safe_numeric_gw(gw_roster_data.get('5010#6190#minus1', 0))
+                        row['fx_big_chances_missed_gw'] = safe_numeric_gw(gw_roster_data.get('5010#6005#minus1', 0))
+                        row['fx_blocked_shots_gw'] = safe_numeric_gw(gw_roster_data.get('5010#6009#minus1', 0))
+                        row['fx_goals_against_outfield_gw'] = safe_numeric_gw(gw_roster_data.get('5010#6101#minus1', 0))
+                        row['fx_clean_sheets_outfield_gw'] = safe_numeric_gw(gw_roster_data.get('5010#6251#minus1', 0))
+                        row['fx_penalty_misses_gw'] = safe_numeric_gw(gw_roster_data.get('5010#6332#minus1', 0))
+                        
+                        # Fantasy assist types for GW
+                        row['fx_assists_blocked_shots_gw'] = safe_numeric_gw(gw_roster_data.get('5010#600a#minus1', 0))
+                        row['fx_assists_free_kicks_gw'] = safe_numeric_gw(gw_roster_data.get('5010#600b#minus1', 0))
+                        row['fx_assists_handballs_gw'] = safe_numeric_gw(gw_roster_data.get('5010#600c#minus1', 0))
+                        row['fx_assists_own_goals_gw'] = safe_numeric_gw(gw_roster_data.get('5010#600d#minus1', 0))
+                        row['fx_assists_deflections_gw'] = safe_numeric_gw(gw_roster_data.get('5010#600e#minus1', 0))
+                        row['fx_assists_rebounds_gw'] = safe_numeric_gw(gw_roster_data.get('5010#600g#minus1', 0))
+                        row['fx_assists_post_rebounds_gw'] = safe_numeric_gw(gw_roster_data.get('5010#600m#minus1', 0))
+                        
+                        # 🔥 FIX: Set GK-only GW fields to 0 for outfield players
+                        row['fx_saves_gw'] = 0  # GK only
+                        row['fx_clean_sheets_gw'] = 0  # GK only
+                        row['fx_goals_against_gw'] = 0  # GK only  
+                        row['fx_penalty_saves_gw'] = 0  # GK only
+                        
+                        # 🔥 FIX: Add basic GW fields for owned players from roster data
+                        row['fx_fpts_gw'] = safe_numeric_gw(gw_roster_data.get('fpts', 0))
+                        row['fx_points_gw'] = safe_numeric_gw(gw_roster_data.get('fpts', 0))
+                        row['fx_fpts_per_game_gw'] = safe_numeric_gw(gw_roster_data.get('fptsPerGame', 0))
+            
+            else:
+                # UNOWNED PLAYER: 1 row with NULL manager
+                row['master_manager_id'] = 'free_agent'
+                row['fx_owned_status'] = 'not_owned'
+                row['fx_roster_position'] = 'free_agent'
+                row['canonical_manager_name'] = 'Free Agent'
+                unowned_count += 1
+                
+                # 🔥 BASIC: Get basic player details from player stats endpoint (limited data)
+                if not gw_data['players_ytd'].empty:
+                    player_match = gw_data['players_ytd'][
+                        gw_data['players_ytd']['master_player_id'] == player_id
+                    ]
+                    if not player_match.empty:
+                        player_data = player_match.iloc[0]
+                        row['real_team_code'] = player_data.get('resolved_real_team', '')
+                        row['position'] = player_data.get('resolved_position', '')  # 🔥 FIXED: Extract position for unowned players
+                        
+                        # 🔥 FIX: Extract all available YTD fields from player stats for consistency
+                        # 📋 Per FANTRAX_ENDPOINTS_DOCUMENTATION.md: getPlayerStats has comprehensive data
+                        row['fx_fpts_ytd'] = player_data.get('fpts', 0)  # Fixed field name consistency
+                        row['fx_fpts_per_game_ytd'] = player_data.get('fptsPerGame', 0)
+                        row['fx_roster_percentage_ytd'] = player_data.get('Ros', '0%')
+                        row['fx_rank_ytd'] = player_data.get('rankOv', 0)
+                        
+                        # 🔥 CORRECTED: Use ONLY available fields from getPlayerStats endpoint
+                        # 📋 Per Section 1 - BASIC fields only: rankOv, status, fpts, fptsPerGame, Ros, plus_per_minus
+                        # NO comprehensive stat codes available (those are roster-only)
+                        
+                        # Set comprehensive fields to 0 for unowned players (expected behavior)
+                        row['fx_games_played_ytd'] = 0  # Not available in player stats
+                        row['fx_goals_ytd'] = 0  # Not available in player stats  
+                        row['fx_assists_ytd'] = 0  # Not available in player stats
+                        row['fx_key_passes_ytd'] = 0  # Not available in player stats
+                        row['fx_shots_on_target_ytd'] = 0  # Not available in player stats
+                        row['fx_saves_ytd'] = 0  # Not available in player stats
+                        row['fx_clean_sheets_ytd'] = 0  # Not available in player stats
+                        row['fx_tackles_won_ytd'] = 0  # Not available in player stats
+                        row['fx_aerials_won_ytd'] = 0  # Not available in player stats
+                        
+                        # 📋 Note: getPlayerStats has BASIC performance only - comprehensive stats are roster-exclusive
+            
+            # === POINT-IN-TIME GW PERFORMANCE ===
+            # Note: Player stats endpoint only has basic fields, comprehensive GW data would need roster comparison
+            if not gw_data['players_gw_pit'].empty:
+                pit_match = gw_data['players_gw_pit'][
+                    gw_data['players_gw_pit']['master_player_id'] == player_id
+                ]
+                
+                if not pit_match.empty:
+                    pit_player = pit_match.iloc[0]
+                    
+                    # 🔥 FIX: Extract GW fields for consistency with owned players
+                    row['fx_fpts_gw'] = pit_player.get('fpts', 0)  # Fixed field name consistency  
+                    row['fx_fpts_per_game_gw'] = pit_player.get('fptsPerGame', 0)
+                    row['fx_rank_gw'] = pit_player.get('rankOv', 0)
+                    
+                    # 🔥 FIXED: Only set comprehensive GW fields to 0 for UNOWNED players
+                    # Don't overwrite owned players' GW data that was correctly extracted above
+                    if row.get('fx_owned_status') == 'not_owned':
+                        # 📋 Per Section 1 - getPlayerStats has BASIC fields only, no comprehensive stats
+                        row['fx_goals_gw'] = 0  # Not available in player stats endpoint
+                        row['fx_assists_gw'] = 0  # Not available in player stats endpoint
+                        row['fx_key_passes_gw'] = 0  # Not available in player stats endpoint
+                        row['fx_shots_on_target_gw'] = 0  # Not available in player stats endpoint
+                        row['fx_saves_gw'] = 0  # Not available in player stats endpoint
+                        row['fx_clean_sheets_gw'] = 0  # Not available in player stats endpoint
+                        row['fx_tackles_won_gw'] = 0  # Not available in player stats endpoint
+                        row['fx_aerials_won_gw'] = 0  # Not available in player stats endpoint
+                    
+                    # 📋 Note: Comprehensive GW stats only available via roster endpoint for owned players
+                    
+                    # Validate expected temporal behavior
+                    gw_points = pit_player.get('fpts', '0')
+                    if gw == 2 and str(gw_points) == '0':
+                        row['data_validation_note'] = 'GW2_point_in_time_zero_as_expected'
+            
+            # === TRANSACTION FLAGS ===
+            # 🔥 FIXED: Use master ID transaction lookup (no name matching needed!)
+            current_player_id = row.get('master_player_id', '')
+            current_manager_id = row.get('master_manager_id', '')
+            transaction_key = (current_player_id, current_manager_id)
+            
+            # Check for ALL transactions (claims/drops AND trades) using the transaction map
+            if transaction_key in transaction_map:
+                transaction = transaction_map[transaction_key]
+                
+                # 🔥 FIXED: Use correct DataFrame column names after extraction fix
+                transaction_type = transaction.get('transactionType', '')  # Now properly extracted
+                claim_type = transaction.get('claimType', '')              # Now properly extracted
+                
+                # Set transaction flags based on what THIS TEAM did
+                if transaction_type == '':  # This is a trade
+                    row['fx_picked_up_flag'] = True  # Receiving team in trade
+                    row['fx_dropped_flag'] = False
+                    row['fx_transaction_subtype'] = 'TRADE'
+                    row['fx_bid_amount'] = 0  # No bid for trades
+                    row['fx_transaction_timestamp'] = transaction.get('date', '')
+                else:  # This is a claim/drop
+                    row['fx_picked_up_flag'] = (transaction_type == 'Claim')
+                    row['fx_dropped_flag'] = (transaction_type == 'Drop')
+                    row['fx_transaction_subtype'] = claim_type  # "FA", "WW"
+                    row['fx_bid_amount'] = transaction.get('bid', 0)           # Fixed: 'bid' column
+                    row['fx_transaction_timestamp'] = transaction.get('date', '')  # Fixed: 'date' column
+            else:
+                # No transactions for this player-manager combination in this gameweek
+                row['fx_picked_up_flag'] = False
+                row['fx_dropped_flag'] = False
+            
+            # === DRAFT CONTEXT (only for GW1) ===
+            # 🔥 FIXED: Use draft lookup dictionary with correct DataFrame column names
+            if gw == 1:
+                if player_name in draft_map:
+                    draft_pick = draft_map[player_name]
+                    
+                    # 🔥 FIXED: Use correct DataFrame column names after extraction fix
+                    row['draft_round'] = draft_pick.get('round', None)              # Now properly extracted
+                    row['draft_position'] = draft_pick.get('pickNumber', None)     # Now properly extracted
+                    row['drafted_by_manager_id'] = draft_pick.get('master_manager_id', None)  # Resolved manager ID
+                    row['draft_timestamp'] = draft_pick.get('modifiedDate', None)  # Now properly extracted
+                else:
+                    # Player not drafted (shouldn't happen in fantasy, but safety)
+                    row['draft_round'] = None
+                    row['draft_position'] = None
+                    row['drafted_by_manager_id'] = None
+                    row['draft_timestamp'] = None
+            
+            # === META DATA ===
+            row['platform_availability'] = 'FX_only'
+            row['temporal_data_source'] = f'GW{gw}_ownership_based'
+            
+            all_master_rows.append(row)
+            gw_rows += 1
+        
+        print(f"   ✅ GW{gw}: {gw_rows} total rows ({owned_count} owned + {unowned_count} unowned)")
+    

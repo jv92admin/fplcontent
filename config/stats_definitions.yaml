@@ -1,0 +1,366 @@
+# Fantasy Football Stats Definitions
+# Comprehensive reference for all calculated metrics, formulas, and triggers
+
+version: 1.0
+last_updated: "2024-12-20"
+
+# Core Concepts
+concepts:
+  replacement_level: |
+    The baseline performance expected from freely available players.
+    Calculated as the average of players ranked 10th-12th at each position
+    in the player pool during the specified time window.
+    
+  value_over_expectation_voe: |
+    Measures whether a player was drafted earlier (reach) or later (value) 
+    than their consensus ranking. Positive VOE = value pick, negative = reach.
+    Formula: VOE = Overall_Pick - ADP_Global
+    
+  lineup_efficiency: |
+    The ratio of actual points scored to the optimal possible lineup points
+    from the same roster. Perfect efficiency = 1.0 (100%).
+    Formula: Efficiency = Actual_Points / Optimal_Points
+
+# Transfer & Roster Metrics
+transfer_metrics:
+  
+  transfer_roi_3w:
+    name: "3-Week Transfer ROI"
+    formula: "SUM(player_points[weeks D..D+2]) - (replacement_level * 3)"
+    unit: "points"
+    description: |
+      Return on investment for a transfer over 3 weeks compared to 
+      replacement level performance at that position.
+    interpretation:
+      positive: "Successful transfer"
+      negative: "Failed transfer" 
+      thresholds:
+        excellent: "> 15"
+        good: "> 8"
+        poor: "< -5"
+    triggers:
+      roi3_banger: "roi_3w >= 12"
+      roi3_disaster: "roi_3w <= -10"
+      
+  transfer_roi_5w:
+    name: "5-Week Transfer ROI"
+    formula: "SUM(player_points[weeks D..D+4]) - (replacement_level * 5)"
+    unit: "points"
+    description: |
+      Longer-term view of transfer success. More reliable than 3-week
+      as it smooths out short-term variance.
+    interpretation:
+      thresholds:
+        excellent: "> 25"
+        good: "> 15"
+        poor: "< -8"
+    triggers:
+      roi5_banger: "roi_5w >= 18"
+      
+  faab_efficiency:
+    name: "FAAB Efficiency"
+    formula: "roi_5w / faab_spent"
+    unit: "points per dollar"
+    description: |
+      How many points gained per FAAB dollar spent. Higher is better.
+      Only applicable to FAAB leagues.
+    interpretation:
+      excellent: "> 0.8"
+      good: "> 0.4"
+      poor: "< 0.1"
+      
+  streamer_impact:
+    name: "Streaming Points"
+    formula: "SUM(points from players held <= 14 days)"
+    unit: "points"
+    description: |
+      Points gained from short-term pickups (streaming). Measures
+      ability to exploit favorable matchups and avoid long-term commitment.
+    triggers:
+      streamer_impact: "streamer_points >= 8 AND hold_days <= 7"
+      
+  churn_rate:
+    name: "Roster Churn Rate"
+    formula: "players_changed / roster_size over N weeks"
+    unit: "fraction"
+    description: |
+      How frequently roster changes occur. High churn can indicate
+      either great waiver activity or poor planning.
+    interpretation:
+      high_churn: "> 0.4 over 4 weeks"
+      stable: "< 0.2 over 4 weeks"
+
+# Lineup & Management Metrics      
+lineup_metrics:
+
+  lineup_efficiency:
+    name: "Lineup Efficiency" 
+    formula: "actual_points / optimal_points"
+    unit: "ratio (0.0-1.0)"
+    description: |
+      How well a manager sets their lineup compared to their best
+      possible lineup from the same roster.
+    interpretation:
+      perfect: "1.0 (100%)"
+      excellent: "> 0.95"
+      good: "> 0.85" 
+      poor: "< 0.75"
+    triggers:
+      lineup_oops: "efficiency <= 0.75"
+      lineup_perfect: "efficiency >= 0.98"
+      
+  bench_pain:
+    name: "Bench Pain Points"
+    formula: "SUM(viable_bench_points that could have started)"
+    unit: "points"
+    description: |
+      Points left on the bench from players who could have reasonably
+      been started given lineup constraints and injury information.
+    triggers:
+      bench_pain: "bench_viable_points >= 15"
+      
+  optimal_miss:
+    name: "Optimal Lineup Miss"
+    formula: "optimal_points - actual_points"
+    unit: "points"
+    description: |
+      Points left on the table due to suboptimal lineup decisions.
+      Different from bench pain as it considers all possible lineups.
+      
+  captain_efficiency_fpl:
+    name: "Captain Choice Efficiency (FPL)"
+    formula: "(captain_points * 2) - (best_possible_captain * 2)"
+    unit: "points"
+    description: |
+      How many points gained/lost by captain choice versus the
+      optimal captain from the same squad.
+    triggers:
+      cap_punt_miss: "captaincy_delta <= -12"
+      cap_nailed_it: "captaincy_delta >= 15"
+
+# Rivalry & Head-to-Head Metrics
+rivalry_metrics:
+
+  nemesis_score:
+    name: "Nemesis Score"
+    formula: "0.5*winrate + 0.3*avg_margin_norm + 0.2*recent_trend"
+    unit: "score (0.0-1.0)"
+    description: |
+      Measures dominance in head-to-head matchups. Higher score means
+      team A typically beats team B. Combines historical record,
+      margin of victory, and recent performance.
+    components:
+      winrate: "wins / total_games"
+      avg_margin_norm: "avg_point_difference / 50"
+      recent_trend: "wins in last 3 games / 3"
+    interpretation:
+      dominant: "> 0.7"
+      competitive: "0.3 - 0.7"
+      dominated: "< 0.3"
+    triggers:
+      nemesis_active: "nemesis_score >= 0.7 AND upcoming_matchup"
+      
+  upset_potential:
+    name: "Upset Index"
+    formula: "wins where underdog (lower season avg) beats favorite by >X pts"
+    unit: "count"
+    description: |
+      Frequency of upsets where the team with lower season average
+      beats a higher-performing team by significant margin.
+      
+  rivalry_intensity:
+    name: "Rivalry Intensity"
+    formula: "variance(point_differences) in head-to-head games"
+    unit: "variance"
+    description: |
+      How unpredictable/close the matchups are between two teams.
+      Higher variance = more dramatic swings.
+
+# Luck & Variance Metrics
+luck_metrics:
+
+  points_against_luck:
+    name: "Points Against Luck"
+    formula: "opponent_points - league_average_that_week"
+    unit: "points"
+    description: |
+      Measures whether you faced unusually strong/weak opposition.
+      Positive = unlucky (faced strong teams), negative = lucky.
+    triggers:
+      luck_taxed: "opp_points_above_avg >= 20 over 2+ weeks"
+      lucky_schedule: "opp_points_above_avg <= -15 over 2+ weeks"
+      
+  bad_beat:
+    name: "Bad Beat"
+    formula: "high_score AND lost = true"
+    unit: "boolean"
+    description: |
+      Scoring well above league average but still losing the matchup.
+      One of the most frustrating fantasy outcomes.
+    triggers:
+      bad_beat: "team_points >= week_p95 AND lost = true"
+      
+  coefficient_of_variation:
+    name: "Scoring Consistency (CV)"
+    formula: "standard_deviation(weekly_scores) / mean(weekly_scores)"
+    unit: "ratio"
+    description: |
+      Measures boom/bust tendency. Lower CV = more consistent scoring.
+      Higher CV = more volatile (high ceiling, low floor).
+    interpretation:
+      very_consistent: "< 0.15"
+      consistent: "0.15 - 0.25" 
+      volatile: "0.25 - 0.4"
+      boom_bust: "> 0.4"
+    triggers:
+      variance_monster: "cv_points >= 0.6 over 6 weeks"
+
+# FPL-Specific Metrics
+fpl_metrics:
+
+  captaincy_delta:
+    name: "Captaincy Delta"
+    formula: "(chosen_captain * 2) - (best_squad_captain * 2)"
+    unit: "points"
+    description: |
+      Points gained/lost by captaincy choice. Negative means you
+      captained the wrong player from your squad.
+    triggers:
+      cap_punt_miss: "captaincy_delta <= -12"
+      
+  value_velocity:
+    name: "Team Value Velocity"
+    formula: "team_value_current - team_value_previous"
+    unit: "millions"
+    description: |
+      Rate of team value change per gameweek. Shows price change timing.
+    triggers:
+      value_zoom: "value_velocity >= 0.3"  # £0.3m in one GW
+      value_bleed: "value_velocity <= -0.2"
+      
+  transfer_efficiency:
+    name: "Net Transfer Gain"
+    formula: "transfer_in_points - transfer_out_points - (4 * hits_taken)"
+    unit: "points"
+    description: |
+      Net points gained from transfers after accounting for hit penalties.
+      Measures transfer timing and decision quality.
+    windows:
+      ntg_1: "1 gameweek"
+      ntg_3: "3 gameweeks" 
+      ntg_5: "5 gameweeks"
+    triggers:
+      hits_paid_off: "hits >= 2 AND ntg_1 >= 8"
+      
+  template_deviation:
+    name: "Template Deviation Score"
+    formula: "points from non-template picks - template_alternative_points"
+    unit: "points"
+    description: |
+      Points gained by deviating from the most popular picks in your
+      mini-league. Positive = successful maverick picks.
+    triggers:
+      maverick_hit: "maverick_index >= 15"
+      template_hugger: "maverick_index <= -10"
+      
+  fixture_run_analysis:
+    name: "Fixture Difficulty Run"
+    formula: "SUM(fixture_difficulty) for next N gameweeks"
+    unit: "difficulty score"
+    description: |
+      Cumulative fixture difficulty for a team's players over upcoming
+      gameweeks. Lower = easier run of games.
+    triggers:
+      green_run_alert: "fixture_run_next3 <= 2.0"
+      red_run_warning: "fixture_run_next3 >= 4.5"
+
+# Seasonal & Trend Metrics
+seasonal_metrics:
+
+  season_trajectory:
+    name: "Season Points Trend"
+    formula: "linear_regression_slope(weekly_points)"
+    unit: "points per week"
+    description: |
+      Whether team performance is improving, declining, or stable
+      over the course of the season.
+    interpretation:
+      improving: "> 1.0 points/week"
+      stable: "-0.5 to 1.0 points/week"
+      declining: "< -0.5 points/week"
+      
+  strength_of_schedule:
+    name: "Strength of Schedule (SoS)"
+    formula: "AVG(opponent_season_average) for games played/upcoming"
+    unit: "points"
+    description: |
+      Average strength of opponents faced or upcoming. Higher = tougher.
+    applications:
+      - "Adjusting team performance for difficulty"
+      - "Identifying upcoming easy/hard runs"
+      
+  positional_scarcity_exploitation:
+    name: "Positional Scarcity Score"
+    formula: "(starter_avg - bench_avg) weighted by position scarcity"
+    unit: "points"
+    description: |
+      How well a team extracts value from scarce positions (typically
+      premium forwards/goalkeepers vs abundant midfielders).
+
+# Trigger Combinations
+trigger_combinations:
+  
+  perfect_week:
+    conditions:
+      - "lineup_efficiency >= 0.98"
+      - "captain_delta >= 10 (FPL only)"
+      - "weekly_score >= league_p90"
+    description: "Everything went right this week"
+    
+  disaster_class:
+    conditions:
+      - "lineup_efficiency <= 0.6" 
+      - "captain_delta <= -15 (FPL only)"
+      - "weekly_score <= league_p10"
+    description: "Nothing went right this week"
+    
+  transfer_master:
+    conditions:
+      - "roi_3w >= 15"
+      - "transfer_count >= 2"
+      - "hits_taken = 0"
+    description: "Multiple successful transfers without taking hits"
+    
+  unlucky_but_good:
+    conditions:
+      - "lineup_efficiency >= 0.9"
+      - "weekly_score >= league_p75"
+      - "result = loss"
+    description: "Managed well but got unlucky with opponent/result"
+
+# Content Templates Reference
+content_templates:
+  transfer_roi_win: "**{manager}** struck gold with **{player}** - gained **{value}** points over **{window} weeks** (FAAB: {faab})"
+  captaincy_regret: "**{manager}** left **{delta}** points on the table captaining **{captain}** over **{alt}**"
+  lineup_wasteful: "**{manager}** left **{wasted_points}** points on the bench (efficiency: **{efficiency}%**)"
+  nemesis_dominance: "**{team_a}** extended their dominance over **{team_b}** (**{winrate}%** win rate)"
+  bad_beat: "**{manager}** scored **{points}** and still lost - unlucky!"
+  streak_building: "**{manager}** is on fire with **{streak}** straight wins"
+  value_surge: "**{manager}**'s team value jumped **£{value}**m in one week"
+
+# Data Quality Notes
+data_quality:
+  missing_data_handling:
+    - "ROI calculations require at least 2 games in window"
+    - "Nemesis scores need minimum 3 historical matchups"  
+    - "Efficiency calculations skip incomplete lineups"
+    
+  calculation_order:
+    - "Player points must be finalized before ROI calculation"
+    - "Optimal lineups calculated before efficiency metrics"
+    - "Historical data required for trend analysis"
+    
+  edge_cases:
+    - "Injury returns may skew recent performance metrics"
+    - "Late transfers may not have full ROI window"
+    - "Season start/end affects rolling window calculations"

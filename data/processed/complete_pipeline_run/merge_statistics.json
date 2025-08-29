@@ -1,0 +1,50 @@
+{
+  "statistics": {
+    "total_players": 0,
+    "fpl_only_players": 0,
+    "fantrax_only_players": 0,
+    "merged_players": 0,
+    "conflicts_detected": 0,
+    "conflicts_resolved": 0,
+    "data_quality_score": 0.0,
+    "merge_timestamp": "2025-08-19T12:48:08.475991"
+  },
+  "conflicts": [],
+  "schema_info": {
+    "version": "1.0.0",
+    "total_fields": 105,
+    "fpl_fields": 76,
+    "fantrax_fields": 17,
+    "derived_fields": 6,
+    "metadata_fields": 6
+  },
+  "generation_result": {
+    "success": true,
+    "processing_duration_seconds": null,
+    "output_file": "data\\processed\\complete_pipeline_run\\complete_fantasy_football_flat_file_20250819_124808.csv",
+    "warnings": [
+      "Field 'position' contains invalid values: {'M', 'D', 'G', 'F'}",
+      "Field 'fpl_value_form' should be numeric type",
+      "Field 'fpl_value_season' should be numeric type",
+      "Field 'fpl_form_rank' should be integer type",
+      "Field 'fpl_form_rank_type' should be integer type",
+      "Field 'fpl_points_per_game_rank' should be integer type",
+      "Field 'fpl_points_per_game_rank_type' should be integer type",
+      "Field 'fpl_selected_rank' should be integer type",
+      "Field 'fpl_selected_rank_type' should be integer type",
+      "Field 'fpl_now_cost_rank' should be integer type",
+      "Field 'fpl_now_cost_rank_type' should be integer type",
+      "Field 'fpl_ict_index_rank' should be integer type",
+      "Field 'fpl_ict_index_rank_type' should be integer type",
+      "Field 'fpl_influence_rank' should be integer type",
+      "Field 'fpl_influence_rank_type' should be integer type",
+      "Field 'fpl_creativity_rank' should be integer type",
+      "Field 'fpl_creativity_rank_type' should be integer type",
+      "Field 'fpl_threat_rank' should be integer type",
+      "Field 'fpl_threat_rank_type' should be integer type",
+      "Field 'fpl_recoveries' should be integer type",
+      "Field 'fpl_tackles' should be integer type",
+      "Field 'fpl_clearances_blocks_interceptions' should be integer type"
+    ]
+  }
+}

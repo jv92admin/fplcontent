@@ -1,0 +1,72 @@
+﻿fantrax_name,fpl_name,last_year_name,mapping_type,confidence,notes
+gabriel teodoro martinelli silva,Gabriel Martinelli,Gabriel Martinelli,both,high,Full legal name vs FPL display
+rodrigo hernandez cascante,Rodri,Rodri,both,high,Common name vs nickname
+jorge luiz frello filho,Jorginho,Jorginho,both,high,Goes by Jorginho
+martin odegard,Martin Ødegaard,Martin Odegaard,both,high,Diacritic in Ø; last year stored without diacritic
+oleksandr oleksandrovych zinchenko,Oleksandr Zinchenko,Oleksandr Zinchenko,both,medium,Patronymic present in Fantrax data
+william saliba,William Saliba,William Saliba,fx_to_fx,high,Standardized capitalization only
+emiliano martinez,Emiliano Martínez,Emiliano Martinez,both,high,Accent on í
+oliver george arthur watkins,Ollie Watkins,Ollie Watkins,both,high,Prefers shortened first name
+diego carlos santos silva,Diego Carlos,Diego Carlos,both,high,Double given name vs display
+justin kluivert,Justin Kluivert,Justin Kluivert,fx_to_fx,high,Case/spacing
+dango aboubacar faissal ouattara,Dango Ouattara,Dango Ouattara,both,high,Long legal vs short display
+antoine serge alfred semenyo,Antoine Semenyo,Antoine Semenyo,both,high,Middle names removed
+bryan mbeumo,Bryan Mbeumo,Bryan Mbeumo,fx_to_fx,high,Case/spacing
+yoane wissa,Yoane Wissa,Yoane Wissa,fx_to_fx,high,Case/spacing
+mathias jensen,Mathias Jensen,Mathias Jensen,fx_to_fx,high,Case/spacing
+pascal gross,Pascal Groß,Pascal Gross,both,high,German ß vs ss
+joao pedro junqueira de jesus,João Pedro,Joao Pedro,both,medium,Diacritic on João; shared name across leagues
+pervis estupinan,Pervis Estupiñán,Pervis Estupinan,both,high,Spanish ñ
+kaoru mitoma,Kaoru Mitoma,Kaoru Mitoma,fx_to_fx,high,Case/spacing
+jacob bruun larsen,Jacob Bruun Larsen,Jacob Bruun Larsen,fx_to_fx,high,Case/spacing
+enzo jeremias fernandez,Enzo Fernández,Enzo Fernandez,both,high,Accent on á
+mykhailo mudryk,Mykhailo Mudryk,Mykhailo Mudryk,fx_to_fx,high,Case normalization
+marc cucurella saseta,Marc Cucurella,Marc Cucurella,both,high,Surname only for display
+benoit badiashile,Benoît Badiashile,Benoit Badiashile,both,high,French diacritic
+jean-philippe mateta,Jean-Philippe Mateta,Jean-Philippe Mateta,fx_to_fx,high,Hyphenation/case
+odsonne edouard,Odsonne Édouard,Odsonne Edouard,both,high,Accent on Édouard
+eberechi eze,Eberechi Eze,Eberechi Eze,fx_to_fx,high,Case/spacing
+abdoulaye doucoure,Abdoulaye Doucouré,Abdoulaye Doucoure,both,high,Accent on é
+idrissa gueye,Idrissa Gueye,Idrissa Gana Gueye,both,high,'Gana' sometimes included/omitted
+joao palhinha,João Palhinha,Joao Palhinha,both,high,Diacritic on João
+raul jimenez,Raúl Jiménez,Raul Jimenez,both,high,Accents on á and é
+andreas pereira,Andreas Pereira,Andreas Pereira,fx_to_fx,high,Case/spacing
+mohamed salah ghaly,Mohamed Salah,Mohamed Salah,both,high,Draft name matches this format
+luis diaz,Luis Díaz,Luis Diaz,both,high,Accent on í
+diogo jose teixeira da silva,Diogo Jota,Diogo Jota,both,medium,Registered surname differs; commonly known as Jota
+trent alexander arnold,Trent Alexander-Arnold,Trent Alexander-Arnold,both,high,Hyphen added
+ibrahima konate,Ibrahima Konaté,Ibrahima Konate,both,high,Accent on é
+darwin nunez,Darwin Núñez,Darwin Nunez,both,high,Accents on ú and ñ
+erling braut haaland,Erling Haaland,Erling Haaland,both,high,Middle name omitted
+kevin de bruyne,Kevin De Bruyne,Kevin de Bruyne,both,high,Surname capitalization varies
+ederson santana de moraes,Ederson,Ederson,both,high,Goes by Ederson
+ruben dias,Rúben Dias,Ruben Dias,both,high,Accent on ú
+jeremy doku,Jérémy Doku,Jeremy Doku,both,high,Accent on é
+bruno miguel borges fernandes,Bruno Fernandes,Bruno Fernandes,both,high,Full legal vs display
+alejandro garnacho ferreira,Alejandro Garnacho,Alejandro Garnacho,both,high,Maternal surname omitted
+jose diogo dalot teixeira,Diogo Dalot,Diogo Dalot,both,high,Goes by middle name + surname
+andre onana,André Onana,Andre Onana,both,high,Accent on é
+lisandro martinez,Lisandro Martínez,Lisandro Martinez,both,high,Accent on í
+alexander isak,Alexander Isak,Alexander Isak,fx_to_fx,high,Case/spacing
+bruno guimaraes rodriguez moura,Bruno Guimarães,Bruno Guimaraes,both,high,Draft has rodriguez not rodrigues
+kieran trippier,Kieran Trippier,Kieran Trippier,fx_to_fx,high,Case/spacing
+morgan gibbs white,Morgan Gibbs-White,Morgan Gibbs-White,both,high,Hyphenation
+taiwo awoniyi,Taiwo Awoniyi,Taiwo Awoniyi,fx_to_fx,high,Case/spacing
+son heung min,Son,Son Heung-min,both,high,FPL short display 'Son' vs full name
+richarlison de andrade,Richarlison,Richarlison,both,high,Goes by Richarlison
+iyenoma destiny udogie,Destiny Udogie,Destiny Udogie,both,high,Middle name first; display uses middle name
+pape matar sarr,Pape Sarr,Pape Matar Sarr,both,high,Middle name dropped in FPL display
+pedro antonio porro sauceda,Pedro Porro,Pedro Porro,both,high,Compound surnames shortened
+emerson aparecido leitao junior,Emerson Royal,Emerson Royal,both,high,'Royal' moniker used in display
+lucas tolentino coelho de lima,Lucas Paquetá,Lucas Paqueta,both,high,Nickname from birthplace; accent on á
+mohammed kudus,Mohammed Kudus,Mohammed Kudus,fx_to_fx,high,Case/spacing
+edson alvarez,Edson Álvarez,Edson Alvarez,both,high,Accent on Á
+matheus dos santos cunha,Matheus Cunha,Matheus Cunha,both,high,Middle names omitted
+hwang hee-chan,Hwang,Hee-Chan Hwang,both,medium,Display as surname-only in some feeds
+jose malheiro de sa,José Sá,Jose Sa,both,high,Accent on é and á
+joao victor gomes da silva,João Gomes,Joao Gomes,both,high,Diacritic on João
+pedro lomba neto,Pedro Neto,Pedro Neto,both,high,Middle name omitted
+georginio rutter,Georginio Rutter,Georginio Rutter,fx_to_fx,high,Case/spacing
+pascal strujik,Pascal Struijk,Pascal Struijk,both,high,Common misspelling 'Strujik' -> 'Struijk'
+crescencio summerville,Crysencio Summerville,Crysencio Summerville,both,high,Crysencio vs Crescencio spelling
+omar khaled mohamed abd elsala marmoush,Omar Marmoush,Omar Marmoush,both,high,Long legal name vs display name

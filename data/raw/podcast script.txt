@@ -1,0 +1,163 @@
+Generate a ready to use audio overview from this script.
+
+
+
+🎙 Podcast Script — Gameweek 1 Preview
+
+Voices:
+
+
+
+James (Host 1) – calm, seasoned BBC-style pundit, slightly posh, steady pace.
+
+Callum (Host 2) – younger, cheekier, sarcastic, slightly faster delivery.
+
+[INTRO MUSIC — upbeat football theme — fade out under dialogue]
+
+James: Welcome, welcome, to the very first Gameweek 1 report for the NIT Parithabangal FanTrax League. The draft’s in the books, the squads are set, and frankly… the overconfidence is already stinking up the place.
+
+Callum: And the panic, mate. You forgot the panic. Some of these lads have already accepted they’re in a relegation scrap before a ball’s even been kicked.
+
+James: That’s a bit harsh—
+
+Callum: Harsh but fair.
+
+James: [chuckles] We’re here to break down the big picture and every single matchup before the first whistle blows. And what a summer it’s been.
+
+Callum: Oh, here we go. Headline news? Big shiny imports from Europe. Viktor Gyökeres to Arsenal — 29 goals in Portugal. Florian Wirtz to Liverpool — Bundesliga assist machine.
+
+James: The big debate — do you stick with proven Premier League stars, or gamble on these continental darlings?
+
+Callum: Well, one manager didn’t just gamble — he’s set fire to the mortgage money. Trueblueshash — the “Relegation King.”
+
+James: Backing Sunderland signings from a team that finished sixteenth in the Championship. Bold…
+
+Callum: …or utterly stupid. We’ll find out soon enough.
+
+[STINGER MUSIC — quick drum & whistle hit]
+
+
+
+Matchup 1: JellyfishDoctor vs. Team Rishwanth
+
+James: First up, David versus Goliath in terms of market value. JellyfishDoctor — lowest squad value, most contrarian build. Leaning heavily on Alexander Isak away at Villa.
+
+Callum: Meanwhile, Rishwanth’s got the Bundesliga’s golden boy, Florian Wirtz, who gets to stroll out at home against Bournemouth’s dodgy defence.
+
+James: Key battle: Isak’s proven PL record versus Wirtz’s high ceiling in a dream debut.
+
+Callum: Prediction? Easy. Wirtz runs riot. Rishwanth takes it. Sorry, JellyfishDoc.
+
+[STINGER MUSIC]
+
+
+
+Matchup 2: Victor-y Road vs. Mabi02
+
+Callum: One team’s got a perfectly healthy squad. The other’s basically a hospital ward. Guess which one’s which?
+
+James: Victor-y Road — fit, balanced, Brennan Johnson at home to Burnley. Nice. Mabi02? Top squad value, yes, but five injuries. Including talisman Phil Foden.
+
+Callum: This isn’t a match preview, it’s a medical report. Unless Foden starts and goes full Messi, Victor-y Road cruises here.
+
+[STINGER MUSIC]
+
+
+
+Matchup 3: Sheikhbabu FC vs. mBapa FC
+
+James: A clash of philosophies. Sheikhbabu FC — stars and value, with Bruno Fernandes and Ollie Watkins. Trouble is, both have brutal top-six clashes.
+
+Callum: mBapa FC’s got Erling Haaland — which is like having cheat mode on — plus a couple of new Liverpool lads, Ekitiké and Frimpong, at home to Bournemouth.
+
+James: Tough call… but those Liverpool fixtures look juicy.
+
+Callum: mBapa edges it for me. Sorry, Sheikhbabu — wrong week for your big names.
+
+[STINGER MUSIC]
+
+
+
+Matchup 4: Hopeless FC vs. Kiseki No Sedai
+
+Callum: Ah, the revenge game.
+
+James: Indeed. Kiseki built their draft around Cole Palmer — who used to be Hopeless FC’s star man. This week, Palmer’s got Palace at home. Perfect.
+
+Callum: Hopeless are relying on Bukayo Saka away at Old Trafford and a squad full of promoted players. That’s… optimistic.
+
+James: Fixtures decide this one. Kiseki wins.
+
+[STINGER MUSIC]
+
+
+
+Matchup 5: Team m00d3y3 vs. HospitalFC
+
+James: Mid-priced solidity versus full-send chaos.
+
+Callum: HospitalFC’s top picks — Gyökeres and Šeško — are literally playing against each other this week. Arsenal at United. That’s brutal.
+
+James: Meanwhile, m00d3y3’s Jarrod Bowen and Danny Welbeck have plum fixtures.
+
+Callum: Fixtures win matches in fantasy. This is m00d3y3 all day.
+
+[STINGER MUSIC]
+
+
+
+Matchup 6: trueblueshash vs. therealthayirsadam
+
+Callum: The battle of the oddballs.
+
+James: Trueblueshash with his Sunderland science experiment versus therealthayirsadam, who’s backed new signings at big clubs — like Omar Marmoush at City.
+
+Callum: Dejan Kulusevski’s injured, though.
+
+James: True. But Cody Gakpo’s home game against Bournemouth might swing it.
+
+Callum: Slight edge to therealthayirsadam for me.
+
+[STINGER MUSIC]
+
+
+
+Matchup 7: Vibezz Football vs. Rice Rice Baby
+
+James: The main event. Vibezz has Mo Salah — dream home fixture versus Bournemouth.
+
+Callum: Rice Rice Baby? A chalk merchant’s dream — João Pedro and Mohammed Kudus, both at home, both dangerous.
+
+James: Salah’s the highest ceiling player this week.
+
+Callum: But Pedro + Kudus combined might just nick it. Could be the highest-scoring tie of the week.
+
+[OUTRO MUSIC — upbeat, fade in]
+
+James: And that’s your Gameweek 1 preview. The squads are set, the narratives are written—
+
+Callum: —and all that’s left is for someone to bench the wrong player and regret it forever.
+
+James: [laughs] We’ll be back next week to break it all down. Good luck, managers.
+
+[OUTRO MUSIC — fade out]
+
+🎧 Voice & Production Notes for Audio
+
+James:
+
+
+
+British RP accent, calm and measured.
+
+Medium pacing, slightly lower pitch.
+
+Callum:
+
+Younger British accent (London or light Northern), quicker pace, cheeky tone.
+
+Music:
+
+Use upbeat sports theme for intro/outro.
+
+Use short 2–3 sec “whistle + drum hit” stinger between matchups.

@@ -1,0 +1,431 @@
+{
+  "kpis": {
+    "top_manager": "Victor-y Road",
+    "top_manager_score": 153.5,
+    "manager_median": 96.5
+  },
+  "xgi_scatter": [
+    {
+      "player": "Erling Haaland",
+      "x": 1.99,
+      "y": 13.0,
+      "goals": 2,
+      "assists": 0,
+      "category": "fair"
+    },
+    {
+      "player": "Hugo Ekitiké",
+      "x": 1.16,
+      "y": 11.0,
+      "goals": 1,
+      "assists": 1,
+      "category": "fair"
+    },
+    {
+      "player": "Antoine Semenyo",
+      "x": 0.93,
+      "y": 15.0,
+      "goals": 2,
+      "assists": 0,
+      "category": "overperformer"
+    },
+    {
+      "player": "Matt O'Riley",
+      "x": 0.93,
+      "y": 10.0,
+      "goals": 1,
+      "assists": 0,
+      "category": "fair"
+    },
+    {
+      "player": "Igor Thiago",
+      "x": 0.92,
+      "y": 6.0,
+      "goals": 1,
+      "assists": 0,
+      "category": "underperformer"
+    },
+    {
+      "player": "Riccardo Calafiori",
+      "x": 0.92,
+      "y": 13.0,
+      "goals": 1,
+      "assists": 0,
+      "category": "overperformer"
+    },
+    {
+      "player": "Elliot Anderson",
+      "x": 0.67,
+      "y": 6.0,
+      "goals": 0,
+      "assists": 1,
+      "category": "fair"
+    },
+    {
+      "player": "Morgan Gibbs-White",
+      "x": 0.66,
+      "y": 5.0,
+      "goals": 0,
+      "assists": 1,
+      "category": "underperformer"
+    },
+    {
+      "player": "Mohammed Kudus",
+      "x": 0.64,
+      "y": 10.0,
+      "goals": 0,
+      "assists": 2,
+      "category": "fair"
+    },
+    {
+      "player": "Cody Gakpo",
+      "x": 0.64,
+      "y": 7.0,
+      "goals": 1,
+      "assists": 0,
+      "category": "fair"
+    },
+    {
+      "player": "Rico Lewis",
+      "x": 0.59,
+      "y": 11.0,
+      "goals": 0,
+      "assists": 1,
+      "category": "fair"
+    },
+    {
+      "player": "Brennan Johnson",
+      "x": 0.56,
+      "y": 8.0,
+      "goals": 1,
+      "assists": 0,
+      "category": "fair"
+    },
+    {
+      "player": "Anton Stach",
+      "x": 0.56,
+      "y": 8.0,
+      "goals": 0,
+      "assists": 1,
+      "category": "fair"
+    },
+    {
+      "player": "David Brooks",
+      "x": 0.38,
+      "y": 4.0,
+      "goals": 0,
+      "assists": 1,
+      "category": "underperformer"
+    },
+    {
+      "player": "Mohamed Salah",
+      "x": 0.37,
+      "y": 8.0,
+      "goals": 1,
+      "assists": 0,
+      "category": "fair"
+    },
+    {
+      "player": "Tijjani Reijnders",
+      "x": 0.34,
+      "y": 10.0,
+      "goals": 1,
+      "assists": 1,
+      "category": "fair"
+    },
+    {
+      "player": "Pape Sarr",
+      "x": 0.22,
+      "y": 6.0,
+      "goals": 0,
+      "assists": 1,
+      "category": "fair"
+    },
+    {
+      "player": "Danny Ballard",
+      "x": 0.19,
+      "y": 17.0,
+      "goals": 1,
+      "assists": 0,
+      "category": "overperformer"
+    },
+    {
+      "player": "Declan Rice",
+      "x": 0.14,
+      "y": 6.0,
+      "goals": 0,
+      "assists": 1,
+      "category": "fair"
+    },
+    {
+      "player": "Dan Ndoye",
+      "x": 0.11,
+      "y": 9.0,
+      "goals": 1,
+      "assists": 0,
+      "category": "fair"
+    },
+    {
+      "player": "Harry Wilson",
+      "x": 0.09,
+      "y": 5.0,
+      "goals": 0,
+      "assists": 1,
+      "category": "fair"
+    },
+    {
+      "player": "Oscar Bobb",
+      "x": 0.07,
+      "y": 6.0,
+      "goals": 0,
+      "assists": 1,
+      "category": "fair"
+    },
+    {
+      "player": "Georginio Rutter",
+      "x": 0.07,
+      "y": 6.0,
+      "goals": 0,
+      "assists": 1,
+      "category": "fair"
+    },
+    {
+      "player": "Alexis Mac Allister",
+      "x": 0.05,
+      "y": 5.0,
+      "goals": 0,
+      "assists": 1,
+      "category": "fair"
+    }
+  ],
+  "draft_scatter": [
+    {
+      "player": "Mohammed Kudus",
+      "round": 2,
+      "points": 31.5,
+      "manager": "Rice Rice Baby"
+    },
+    {
+      "player": "Antoine Semenyo",
+      "round": 1,
+      "points": 27.0,
+      "manager": "Mabi02"
+    },
+    {
+      "player": "Cody Gakpo",
+      "round": 4,
+      "points": 27.0,
+      "manager": "therealthayirsadam"
+    },
+    {
+      "player": "Anton Stach",
+      "round": 14,
+      "points": 26.0,
+      "manager": "HospitalFC"
+    },
+    {
+      "player": "Hugo Ekitiké",
+      "round": 2,
+      "points": 24.5,
+      "manager": "mBapa FC"
+    },
+    {
+      "player": "Erling Haaland",
+      "round": 1,
+      "points": 23.0,
+      "manager": "mBapa FC"
+    },
+    {
+      "player": "Rico Lewis",
+      "round": 10,
+      "points": 19.75,
+      "manager": "Hopeless FC"
+    },
+    {
+      "player": "Mohamed Salah",
+      "round": 1,
+      "points": 19.5,
+      "manager": "Vibezz Football"
+    },
+    {
+      "player": "David Raya",
+      "round": 11,
+      "points": 19.0,
+      "manager": "Sheikhbabu FC"
+    },
+    {
+      "player": "Morgan Gibbs-White",
+      "round": 2,
+      "points": 19.0,
+      "manager": "Vibezz Football"
+    },
+    {
+      "player": "Fabian Schar",
+      "round": 10,
+      "points": 19.0,
+      "manager": "Hopeless FC"
+    },
+    {
+      "player": "Riccardo Calafiori",
+      "round": 16,
+      "points": 18.75,
+      "manager": "Victor-y Road"
+    },
+    {
+      "player": "Dean Henderson",
+      "round": 13,
+      "points": 18.0,
+      "manager": "Hopeless FC"
+    },
+    {
+      "player": "Tijjani Reijnders",
+      "round": 3,
+      "points": 18.0,
+      "manager": "Victor-y Road"
+    },
+    {
+      "player": "Maxence Lacroix",
+      "round": 11,
+      "points": 18.0,
+      "manager": "therealthayirsadam"
+    },
+    {
+      "player": "Bruno Fernandes",
+      "round": 1,
+      "points": 13.5,
+      "manager": "Sheikhbabu FC"
+    },
+    {
+      "player": "Martin Odegaard",
+      "round": 1,
+      "points": 9.5,
+      "manager": "trueblueshash"
+    },
+    {
+      "player": "Florian Wirtz",
+      "round": 1,
+      "points": 9.0,
+      "manager": "Team Rishwanth"
+    },
+    {
+      "player": "Bryan Mbeumo",
+      "round": 2,
+      "points": 8.5,
+      "manager": "therealthayirsadam"
+    },
+    {
+      "player": "Eberechi Eze",
+      "round": 2,
+      "points": 7.5,
+      "manager": "Team m00d3y3"
+    },
+    {
+      "player": "Morgan Rogers",
+      "round": 2,
+      "points": 5.5,
+      "manager": "JellyfishDoctor"
+    },
+    {
+      "player": "Cole Palmer",
+      "round": 1,
+      "points": 5.0,
+      "manager": "Kiseki No Sedai"
+    },
+    {
+      "player": "Benjamin Sesko",
+      "round": 2,
+      "points": 4.5,
+      "manager": "HospitalFC"
+    },
+    {
+      "player": "Jarrod Bowen",
+      "round": 1,
+      "points": 2.5,
+      "manager": "Team m00d3y3"
+    },
+    {
+      "player": "Jeremy Doku",
+      "round": 2,
+      "points": 2.0,
+      "manager": "trueblueshash"
+    },
+    {
+      "player": "Viktor Gyökeres",
+      "round": 1,
+      "points": 2.0,
+      "manager": "HospitalFC"
+    },
+    {
+      "player": "Milos Kerkez",
+      "round": 2,
+      "points": 1.75,
+      "manager": "Kiseki No Sedai"
+    },
+    {
+      "player": "Destiny Udogie",
+      "round": 7,
+      "points": 0.0,
+      "manager": "Rice Rice Baby"
+    },
+    {
+      "player": "Jacob Murphy",
+      "round": 7,
+      "points": 0.0,
+      "manager": "Vibezz Football"
+    },
+    {
+      "player": "James Mcatee",
+      "round": null,
+      "points": 0.0,
+      "manager": "mBapa FC"
+    },
+    {
+      "player": "Evann Guessand",
+      "round": 13,
+      "points": 0.0,
+      "manager": "Sheikhbabu FC"
+    },
+    {
+      "player": "Phil Foden",
+      "round": 3,
+      "points": 0.0,
+      "manager": "Mabi02"
+    },
+    {
+      "player": "Lewis Miley",
+      "round": null,
+      "points": 0.0,
+      "manager": "Team Rishwanth"
+    },
+    {
+      "player": "Alexander Isak",
+      "round": 1,
+      "points": 0.0,
+      "manager": "JellyfishDoctor"
+    },
+    {
+      "player": "Ibrahima Konate",
+      "round": 11,
+      "points": -0.5,
+      "manager": "Team Rishwanth"
+    },
+    {
+      "player": "Andrew Robertson",
+      "round": 14,
+      "points": -1.5,
+      "manager": "Rice Rice Baby"
+    },
+    {
+      "player": "Kaoru Mitoma",
+      "round": 2,
+      "points": -2.0,
+      "manager": "Victor-y Road"
+    },
+    {
+      "player": "Ethan Pinnock",
+      "round": null,
+      "points": -5.5,
+      "manager": "Mabi02"
+    }
+  ]
+}

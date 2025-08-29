@@ -1,0 +1,816 @@
+master_player_id,canonical_name,position,real_team_code,fantrax_2025_name,fantrax_2024_name,fpl_2025_name,fpl_2024_name,draft_2025_name,historical_2024_name,transfers_name,injuries_name,setpieces_name,created_date,last_updated,notes
+player_001,Mohamed Salah,F,LIV,Mohamed Salah Ghaly,Mohamed Salah Ghaly,Mohamed Salah,Mohamed Salah,Mohamed Salah Ghaly,Mohamed Salah,Mohamed Salah,Mohamed Salah,Mohamed Salah,1/1/2025,1/1/2025,Primary penalty taker for Liverpool
+player_002,Cole Palmer,M,CHE,Cole Palmer,Cole Palmer,Cole Palmer,Cole Palmer,Cole Palmer,Cole Palmer,Cole Palmer,Cole Palmer,Cole Palmer,1/1/2025,1/1/2025,Primary set piece taker for Chelsea
+player_003,Bruno Miguel Borges Fernandes,M,MUN,Bruno Miguel Borges Fernandes,Bruno Fernandes,Bruno Fernandes,Bruno Fernandes,Bruno Miguel Borges Fernandes,Bruno Fernandes,Bruno Fernandes,Bruno Fernandes,Bruno Fernandes,1/1/2025,1/1/2025,Captain and penalty taker for Man United
+player_004,Bukayo Saka,M,ARS,Bukayo Saka,Bukayo Saka,Bukayo Saka,Bukayo Saka,Bukayo Saka,Bukayo Saka,Bukayo Saka,Bukayo Saka,Bukayo Saka,1/1/2025,1/1/2025,Arsenal penalty taker
+player_005,Erling Haaland,F,MCI,Erling Haaland,Erling Haaland,Erling Haaland,Erling Haaland,Erling Haaland,Erling Haaland,Erling Haaland,Erling Haaland,Erling Haaland,1/1/2025,1/1/2025,Man City primary striker
+player_006,Gabriel Martinelli,M,UNK,gabriel teodoro martinelli silva,,Gabriel Martinelli,,,Gabriel Martinelli,,,,8/18/2025,8/18/2025,Migrated from old system. Full legal name vs FPL display
+player_007,Rodri,M,UNK,rodrigo hernandez cascante,,Rodri,,,Rodri,,,,8/18/2025,8/18/2025,Migrated from old system. Common name vs nickname
+player_008,Jorginho,M,UNK,jorge luiz frello filho,,Jorginho,,,Jorginho,,,,8/18/2025,8/18/2025,Migrated from old system. Goes by Jorginho
+player_009,Martin Ødegaard,M,UNK,martin odegard,,Martin Ødegaard,,,Martin Odegaard,,,,8/18/2025,8/18/2025,Migrated from old system. Diacritic in Ø; last year stored without diacritic
+player_010,Oleksandr Zinchenko,M,UNK,oleksandr oleksandrovych zinchenko,,Oleksandr Zinchenko,,,Oleksandr Zinchenko,,,,8/18/2025,8/18/2025,Migrated from old system. Patronymic present in Fantrax data
+player_012,Emiliano Martínez,M,UNK,emiliano martinez,,Emiliano Martínez,,,Emiliano Martinez,,,,8/18/2025,8/18/2025,Migrated from old system. Accent on í
+player_013,Ollie Watkins,M,UNK,oliver george arthur watkins,,Ollie Watkins,,,Ollie Watkins,,,,8/18/2025,8/18/2025,Migrated from old system. Prefers shortened first name
+player_014,Diego Carlos,M,UNK,diego carlos santos silva,,Diego Carlos,,,Diego Carlos,,,,8/18/2025,8/18/2025,Migrated from old system. Double given name vs display
+player_015,Justin Kluivert,M,UNK,justin kluivert,,Justin Kluivert,,,Justin Kluivert,,,,8/18/2025,8/18/2025,Migrated from old system. Case/spacing
+player_017,Antoine Semenyo,M,UNK,antoine serge alfred semenyo,,Antoine Semenyo,,,Antoine Semenyo,,,,8/18/2025,8/18/2025,Migrated from old system. Middle names removed
+player_018,Bryan Mbeumo,M,UNK,bryan mbeumo,,Bryan Mbeumo,,,Bryan Mbeumo,,,,8/18/2025,8/18/2025,Migrated from old system. Case/spacing
+player_019,Yoane Wissa,M,UNK,yoane wissa,,Yoane Wissa,,,Yoane Wissa,,,,8/18/2025,8/18/2025,Migrated from old system. Case/spacing
+player_020,Mathias Jensen,M,UNK,mathias jensen,,Mathias Jensen,,,Mathias Jensen,,,,8/18/2025,8/18/2025,Migrated from old system. Case/spacing
+player_021,Pascal Groß,M,UNK,pascal gross,,Pascal Groß,,,Pascal Gross,,,,8/18/2025,8/18/2025,Migrated from old system. German ß vs ss
+player_022,João Pedro,M,UNK,joao pedro junqueira de jesus,,João Pedro,,,Joao Pedro,,,,8/18/2025,8/18/2025,Migrated from old system. Diacritic on João; shared name across leagues
+player_023,Pervis Estupiñán,M,UNK,pervis estupinan,,Pervis Estupiñán,,,Pervis Estupinan,,,,8/18/2025,8/18/2025,Migrated from old system. Spanish ñ
+player_024,Kaoru Mitoma,M,UNK,kaoru mitoma,,Kaoru Mitoma,,,Kaoru Mitoma,,,,8/18/2025,8/18/2025,Migrated from old system. Case/spacing
+player_025,Jacob Bruun Larsen,M,UNK,jacob bruun larsen,,Jacob Bruun Larsen,,,Jacob Bruun Larsen,,,,8/18/2025,8/18/2025,Migrated from old system. Case/spacing
+player_026,Enzo Fernández,M,UNK,enzo jeremias fernandez,,Enzo Fernández,,,Enzo Fernandez,,,,8/18/2025,8/18/2025,Migrated from old system. Accent on á
+player_027,Mykhailo Mudryk,M,UNK,mykhailo mudryk,,Mykhailo Mudryk,,,Mykhailo Mudryk,,,,8/18/2025,8/18/2025,Migrated from old system. Case normalization
+player_028,Marc Cucurella,M,UNK,marc cucurella saseta,,Marc Cucurella,,,Marc Cucurella,,,,8/18/2025,8/18/2025,Migrated from old system. Surname only for display
+player_030,Jean-Philippe Mateta,M,UNK,jean-philippe mateta,,Jean-Philippe Mateta,,,Jean-Philippe Mateta,,,,8/18/2025,8/18/2025,Migrated from old system. Hyphenation/case
+player_032,Eberechi Eze,M,UNK,eberechi eze,,Eberechi Eze,,,Eberechi Eze,,,,8/18/2025,8/18/2025,Migrated from old system. Case/spacing
+player_033,Abdoulaye Doucouré,M,UNK,abdoulaye doucoure,,Abdoulaye Doucouré,,,Abdoulaye Doucoure,,,,8/18/2025,8/18/2025,Migrated from old system. Accent on é
+player_034,Idrissa Gueye,M,UNK,idrissa gueye,,Idrissa Gueye,,,Idrissa Gana Gueye,,,,8/18/2025,8/18/2025,Migrated from old system. 'Gana' sometimes included/omitted
+player_035,João Palhinha,M,UNK,joao palhinha,,João Palhinha,,,Joao Palhinha,,,,8/18/2025,8/18/2025,Migrated from old system. Diacritic on João
+player_038,Luis Díaz,M,UNK,luis diaz,,Luis Díaz,,,Luis Diaz,,,,8/18/2025,8/18/2025,Migrated from old system. Accent on í
+player_040,Trent Alexander-Arnold,M,UNK,trent alexander arnold,,Trent Alexander-Arnold,,,Trent Alexander-Arnold,,,,8/18/2025,8/18/2025,Migrated from old system. Hyphen added
+player_041,Ibrahima Konaté,M,UNK,ibrahima konate,,Ibrahima Konaté,,,Ibrahima Konate,,,,8/18/2025,8/18/2025,Migrated from old system. Accent on é
+player_042,Darwin Núñez,M,UNK,darwin nunez,,Darwin Núñez,,,Darwin Nunez,,,,8/18/2025,8/18/2025,Migrated from old system. Accents on ú and ñ
+player_043,Kevin De Bruyne,M,UNK,kevin de bruyne,,Kevin De Bruyne,,,Kevin de Bruyne,,,,8/18/2025,8/18/2025,Migrated from old system. Surname capitalization varies
+player_045,Rúben Dias,M,UNK,ruben dias,,Rúben Dias,,,Ruben Dias,,,,8/18/2025,8/18/2025,Migrated from old system. Accent on ú
+player_046,Jérémy Doku,M,UNK,jeremy doku,,Jérémy Doku,,,Jeremy Doku,,,,8/18/2025,8/18/2025,Migrated from old system. Accent on é
+player_047,Alejandro Garnacho,M,UNK,alejandro garnacho ferreira,,Alejandro Garnacho,,,Alejandro Garnacho,,,,8/18/2025,8/18/2025,Migrated from old system. Maternal surname omitted
+player_048,Diogo Dalot,M,UNK,jose diogo dalot teixeira,,Diogo Dalot,,,Diogo Dalot,,,,8/18/2025,8/18/2025,Migrated from old system. Goes by middle name + surname
+player_050,Lisandro Martínez,M,UNK,lisandro martinez,,Lisandro Martínez,,,Lisandro Martinez,,,,8/18/2025,8/18/2025,Migrated from old system. Accent on í
+player_051,Alexander Isak,M,UNK,alexander isak,,Alexander Isak,,,Alexander Isak,,,,8/18/2025,8/18/2025,Migrated from old system. Case/spacing
+player_053,Kieran Trippier,M,UNK,kieran trippier,,Kieran Trippier,,,Kieran Trippier,,,,8/18/2025,8/18/2025,Migrated from old system. Case/spacing
+player_055,Taiwo Awoniyi,M,UNK,taiwo awoniyi,,Taiwo Awoniyi,,,Taiwo Awoniyi,,,,8/18/2025,8/18/2025,Migrated from old system. Case/spacing
+player_058,Destiny Udogie,M,UNK,iyenoma destiny udogie,,Destiny Udogie,,,Destiny Udogie,,,,8/18/2025,8/18/2025,Migrated from old system. Middle name first; display uses middle name
+player_060,Pedro Porro,M,UNK,pedro antonio porro sauceda,,Pedro Porro,,,Pedro Porro,,,,8/18/2025,8/18/2025,Migrated from old system. Compound surnames shortened
+player_062,Lucas Paquetá,M,UNK,lucas tolentino coelho de lima,,Lucas Paquetá,,,Lucas Paqueta,,,,8/18/2025,8/18/2025,Migrated from old system. Nickname from birthplace; accent on á
+player_063,Mohammed Kudus,M,UNK,mohammed kudus,,Mohammed Kudus,,,Mohammed Kudus,,,,8/18/2025,8/18/2025,Migrated from old system. Case/spacing
+player_066,Hwang,M,UNK,hwang hee-chan,,Hwang,,,Hee-Chan Hwang,,,,8/18/2025,8/18/2025,Migrated from old system. Display as surname-only in some feeds
+player_067,José Sá,M,UNK,jose malheiro de sa,,José Sá,,,Jose Sa,,,,8/18/2025,8/18/2025,Migrated from old system. Accent on é and á
+player_070,Georginio Rutter,M,UNK,georginio rutter,,Georginio Rutter,,,Georginio Rutter,,,,8/18/2025,8/18/2025,Migrated from old system. Case/spacing
+player_071,Pascal Struijk,M,UNK,pascal strujik,,Pascal Struijk,,,Pascal Struijk,,,,8/18/2025,8/18/2025,Migrated from old system. Common misspelling 'Strujik' -> 'Struijk'
+player_072,Crysencio Summerville,M,UNK,crescencio summerville,,Crysencio Summerville,,,Crysencio Summerville,,,,8/18/2025,8/18/2025,Migrated from old system. Crysencio vs Crescencio spelling
+player_073,Omar Marmoush,M,UNK,omar khaled mohamed abd elsala marmoush,,Omar Marmoush,,,Omar Marmoush,,,,8/18/2025,8/18/2025,Migrated from old system. Long legal name vs display name
+player_074,David Raya Martín,G,ARS,David Raya,,Raya,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_076,Karl Hein,G,ARS,Karl Hein,,Hein,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_077,Tommy Setford,G,ARS,Setford,,Setford,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_079,Riccardo Calafiori,D,ARS,Riccardo Calafiori,,Calafiori,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_080,Jurriën Timber,D,ARS,Jurrien Timber,,J.Timber,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_081,Jakub Kiwior,D,ARS,Jakub Kiwior,,Kiwior,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_084,Brayden Clarke,D,ARS,Clarke,,Clarke,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_085,Maldini Kacurri,D,ARS,Kacurri,,Kacurri,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_086,Josh Nichols,D,ARS,Nichols,,Nichols,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_087,Noni Madueke,M,ARS,Noni Madueke,,Madueke,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_088,Leandro Trossard,M,ARS,Leandro Trossard,,Trossard,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_089,Declan Rice,M,ARS,Declan Rice,,Rice,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_090,Mikel Merino Zazón,M,ARS,Mikel Merino,,Merino,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_091,Fábio Ferreira Vieira,M,ARS,Fabio Vieira,,Fábio Vieira,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_092,Christian Nørgaard,M,ARS,Christian Norgaard,,Nørgaard,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_093,Ethan Nwaneri,M,ARS,Ethan Nwaneri,,Nwaneri,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_096,Ismeal Kabia,M,ARS,Kabia,,Kabia,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_097,Albert Sambi Lokonga,M,ARS,Albert Sambi Lokonga,,Sambi,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_098,Kai Havertz,F,ARS,Kai Havertz,,Havertz,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_101,Viktor Gyökeres,F,ARS,Viktor Gyökeres,,Gyökeres,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_102,Marco Bizot,G,AVL,Marco Bizot,,M.Bizot,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_103,Joe Gauci,G,AVL,Gauci,,Gauci,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_105,Matty Cash,D,AVL,Matty Cash,,Cash,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_106,Lucas Digne,D,AVL,Lucas Digne,,Digne,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_107,Ezri Konsa Ngoyo,D,AVL,Ezri Konsa,,Konsa,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_108,Ian Maatsen,D,AVL,Ian Maatsen,,Maatsen,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_112,Álex Moreno Lopera,D,AVL,Alex Moreno,,Alex Moreno,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_113,Lamare Bogarde,D,AVL,Lamare Bogarde,,Bogarde,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_114,Lino da Cruz Sousa,D,AVL,Borna Sosa,,Sousa,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_115,Yasin Özcan,D,AVL,Yasin Ayari,,Yasin,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_117,Youri Tielemans,M,AVL,Youri Tielemans,,Tielemans,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_119,Emiliano Buendía Stati,M,AVL,Emiliano Buendia,,Buendía,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_120,Samuel Iling-Junior,M,AVL,Samuel Iling-Junior,,Iling Jr,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_121,Jacob Ramsey,M,AVL,Jacob Ramsey,,J.Ramsey,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_122,Donyell Malen,M,AVL,Donyell Malen,,Malen,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_123,John McGinn,M,AVL,John McGinn,,McGinn,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_129,Ben Broggio,M,AVL,Broggio,,Broggio,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_130,Leander Dendoncker,M,AVL,Wataru Endo,,Dendoncker,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_132,Kadan Young,M,AVL,Young,,Young,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_133,Zépiqueno Redmond,F,AVL,Redmond,,Redmond,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_134,Evann Guessand,M,AVL,Evann Guessand,,Guessand,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_136,Max Weiß,G,BUR,Max Weiß,,Weiss,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_137,Etienne Green,G,BUR,Chris Wood,,Green,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_138,Václav Hladký,G,BUR,Vaclav Hladky,,Hladký,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_140,Kyle Walker,D,BUR,Kyle Walker-Peters,,Walker,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_141,Hannes Delcroix,D,BUR,Hannes Delcroix,,Delcroix,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_143,Hjalmar Ekdal,D,BUR,Hjalmar Ekdal,,Ekdal,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_144,Maxime Estève,D,BUR,Maxime Esteve,,Estève,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_145,Quilindschy Hartman,D,BUR,Quilindschy Hartman,,Hartman,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_148,Lucas Pires Silva,D,BUR,Lucas Pires,,Lucas Pires,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_149,Shurandy Sambo,D,BUR,Sambo,,Sambo,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_151,Axel Tuanzebe,D,BUR,Axel Tuanzebe,,Tuanzebe,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_152,Joe Worrall,D,BUR,Joe Worrall,,Worrall,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_155,Enock Agyei,M,BUR,Enock Agyei,,Boateng,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_156,Darko Churlinov,M,BUR,Churlinov,,Churlinov,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_157,Josh Cullen,M,BUR,Josh Cullen,,Cullen,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_158,Marcus Edwards,M,BUR,Marcus Edwards,,Edwards,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_160,Luca Koleosho,M,BUR,Luca Koleosho,,Koleosho,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_161,Josh Laurent,M,BUR,Josh Laurent,,Laurent,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_162,Loum Tchaouna,M,BUR,Loum Tchaouna,,Tchaouna,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_164,Oluwaseun Adewumi,M,BUR,Adewumi,,Adewumi,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_166,Mike Trésor Ndayishimiye,M,BUR,Mike Tresor,,Trésor,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_167,Zian Flemming,F,BUR,Zian Flemming,,Flemming,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_168,Zeki Amdouni,F,BUR,Zeki Amdouni,,Amdouni,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_169,Lyle Foster,F,BUR,Lyle Foster,,Foster,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_172,Martin Dúbravka,G,BUR,Martin Dubravka,,Dúbravka,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_173,Lesley Ugochukwu,M,BUR,Lesley Ugochukwu,,Ugochukwu,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_174,Armando Broja,F,BUR,Armando Broja,,Broja,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_176,Đorđe Petrović,G,BOU,Djordje Petrovic,,Petrović,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_177,Will Dennis,G,BOU,Dennis Cirkin,,Dennis,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_178,Callan McKenna,G,BOU,Callan McKenna,,McKenna,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_182,Adam Smith,D,BOU,Adam Smith,,Smith,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_183,Adrien Truffert,D,BOU,Adrien Truffert,,Truffert,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_184,Matai Akinmboni,D,BOU,Akinmboni,,Akinmboni,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_185,Owen Bevan,D,BOU,Owen Bevan,,Bevan,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_187,Julián Araujo Zúñiga,D,BOU,Julian Araujo,,J.Araujo,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_188,Chris Mepham,D,BOU,Chris Mepham,,Mepham,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_190,Marcus Tavernier,M,BOU,Marcus Tavernier,,Tavernier,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_191,Tyler Adams,M,BOU,Tyler Adams,,Adams,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_192,David Brooks,M,BOU,David Brooks,,Brooks,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_193,Ryan Christie,M,BOU,Ryan Christie,,Christie,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_197,Luis Sinisterra Lucumí,M,BOU,Luis Sinisterra,,Sinisterra,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_198,Romain Faivre,M,BOU,Romain Faivre,,Faivre,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_200,Dominic Sadi,M,BOU,Noah Sadiki,,Sadi,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_201,Zain Silcott-Duberry,M,BOU,Silcott-Duberry,,Silcott-Duberry,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_202,Ben Winterburn,M,BOU,Dan Burn,,Winterburn,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_204,Enes Ünal,F,BOU,Enes Unal,,Enes Ünal,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_205,Daniel Adu-Adjei,F,BOU,Adu-Adjei,,Adu-Adjei,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_206,Eli Junior Kroupi,F,BOU,Eli Kroupi,,Kroupi.Jr,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_208,Remy Rees-Dottin,M,BOU,Remy Rees-Dottin,,Rees-Dottin,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_209,Caoimhín Kelleher,G,BRE,Caoimhin Kelleher,,Kelleher,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_211,Matthew Cox,G,BRE,Matthew Cox,,Cox,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_212,Julian Eyestone,G,BRE,Julian Eyestone,,Eyestone,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_214,Nathan Collins,D,BRE,Nathan Collins,,Collins,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_216,Kristoffer Ajer,D,BRE,Kristoffer Ajer,,Ajer,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_217,Rico Henry,D,BRE,Rico Henry,,Henry,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_218,Michael Kayode,D,BRE,Michael Kayode,,Kayode,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_219,Ethan Pinnock,D,BRE,Ethan Pinnock,,Pinnock,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_220,Mads Roerslev Rasmussen,D,BRE,Mads Roerslev,,Roerslev,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_221,Sepp van den Berg,D,BRE,Sepp van den Berg,,Van den Berg,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_223,Benjamin Fredrick,D,BRE,Fredrick,,Fredrick,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_224,Aaron Hickey,D,BRE,Aaron Hickey,,Hickey,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_225,Kim Ji-soo,D,BRE,Ji-soo,,Ji-soo,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_226,Jayden Meghoma,D,BRE,Jayden Meghoma,,Meghoma,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_227,Kevin Schade,M,BRE,Kevin Schade,,Schade,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_228,Mikkel Damsgaard,M,BRE,Mikkel Damsgaard,,Damsgaard,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_229,Antoni Milambo,M,BRE,Antoni Milambo,,Milambo,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_231,Vitaly Janelt,M,BRE,Vitaly Janelt,,Janelt,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_233,Frank Onyeka,M,BRE,Frank Onyeka,,Onyeka,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_234,Yehor Yarmoliuk,M,BRE,Ehor Yarmolyuk,,Yarmoliuk,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_235,Romelle Donovan,M,BRE,Romelle Donovan,,Donovan,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_236,Yunus Emre Konak,M,BRE,Yunus Konak,,Konak,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_237,Paris Maghoma,M,BRE,Paris Maghoma,,Maghoma,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_239,Ryan Trevitt,M,BRE,Trevitt,,Trevitt,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_244,Tom McGill,G,BHA,Thomas McGill,,McGill,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_245,Carl Rushworth,G,BHA,Rushworth,,Rushworth,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_246,Kjell Scherpen,G,BHA,Scherpen,,Scherpen,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_247,Olivier Boscagli,D,BHA,Olivier Boscagli,,Boscagli,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_248,Diego Coppola,D,BHA,Diego Coppola,,Coppola,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_249,Maxim De Cuyper,D,BHA,Maxim De Cuyper,,De Cuyper,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_251,Ferdi Kadıoğlu,D,BHA,Ferdi Kadioglu,,F.Kadıoğlu,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_253,Tariq Lamptey,D,BHA,Tariq Lamptey,,Lamptey,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_255,Joël Veltman,D,BHA,Joel Veltman,,Veltman,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_256,Adam Webster,D,BHA,Adam Webster,,Webster,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_258,Jacob Slater,D,BHA,Slater,,Slater,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_259,Charlie Tasker,D,BHA,Tasker,,Tasker,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_261,Solly March,M,BHA,Solly March,,March,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_263,Julio Enciso Espínola,M,BHA,Julio Enciso,,Enciso,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_264,Brajan Gruda,M,BHA,Brajan Gruda,,Gruda,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_266,Matt O'Riley,M,BHA,Matt O'Riley,,O'Riley,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_267,Abdallah Sima,M,BHA,Abdallah Sima,,Sima,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_270,Facundo Buonanotte,M,BHA,Facundo Buonanotte,,Buonanotte,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_271,Diego Gómez Amarilla,M,BHA,Diego Gómez,,Gomez,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_275,Mats Wieffer,M,BHA,Mats Wieffer,,Wieffer,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_276,Malick Yalcouyé,M,BHA,Yalcouye,,Yalcouye,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_277,Joe Knight,M,BHA,Knight,,Knight,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_278,Adrian Mazilu,M,BHA,Mazilu,,Mazilu,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_280,Danny Welbeck,F,BHA,Danny Welbeck,,Welbeck,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_282,Stefanos Tzimas,F,BHA,Stefanos Tzimas,,Tzimas,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_283,Charalampos Kostoulas,F,BHA,Charalampos Kostoulas,,Kostoulas,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_284,Robert Lynch Sánchez,G,CHE,Robert Sanchez,,Sánchez,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_285,Filip Jörgensen,G,CHE,Filip Jørgensen,,Jörgensen,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_286,Mike Penders,G,CHE,Penders,,Penders,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_290,Levi Samuels Colwill,D,CHE,Levi Colwill,,Colwill,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_291,Malo Gusto,D,CHE,Malo Gusto,,Gusto,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_293,Wesley Fofana,D,CHE,Wesley Fofana,,Fofana,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_295,Tosin Adarabioyo,D,CHE,Tosin Adarabioyo,,Tosin,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_296,Josh Acheampong,D,CHE,Josh Acheampong,,Acheampong,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_297,Aarón Anselmino,D,CHE,Aaron Anselmino,,Anselmino,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_298,Estêvão Almeida de Oliveira Gonçalves,M,CHE,Estevao Willian Almeida de Oliveira Gonçalves,,Estêvão,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_299,Jamie Bynoe-Gittens,M,CHE,Jamie Gittens,,Gittens,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_300,Christopher Nkunku,M,CHE,Christopher Nkunku,,Nkunku,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_301,Moisés Caicedo Corozo,M,CHE,Moises Caicedo,,Caicedo,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_303,Roméo Lavia,M,CHE,Romeo Lavia,,Lavia,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_305,Dário Luís Essugo,M,CHE,Dario Essugo,,D.Essugo,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_306,Kendry Páez Andrade,M,CHE,Paez,,Paez,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_307,Liam Delap,F,CHE,Liam Delap,,Delap,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_309,Jorrel Hato,D,CHE,Jorrel Hato,,Hato,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_310,Walter Benítez,G,CRY,Walter Benítez,,Benitez,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_311,Remi Matthews,G,CRY,Remi Matthews,,Matthews,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_312,Daniel Muñoz Mejía,D,CRY,Daniel Munoz,,Muñoz,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_313,Maxence Lacroix,D,CRY,Maxence Lacroix,,Lacroix,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_314,Tyrick Mitchell,D,CRY,Dominic Solanke,,Mitchell,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_316,Marc Guéhi,D,CRY,Marc Guehi,,Guéhi,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_317,Chris Richards,D,CRY,Chris Richards,,Richards,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_318,Chadi Riad Dnanou,D,CRY,Chadi Riad,,Chadi Riad,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_319,Nathaniel Clyne,D,CRY,Nathaniel Clyne,,Clyne,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_320,Rob Holding,D,CRY,Holding,,Holding,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_321,Caleb Kporha,D,CRY,Caleb Kporha,,Kporha,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_324,Romain Esse,M,CRY,Ryan Sessegnon,,Esse,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_325,Will Hughes,M,CRY,Will Hughes,,Hughes,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_328,Adam Wharton,M,CRY,Adam Wharton,,Wharton,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_329,Asher Agbinone,M,CRY,Asher Agbinone,,Agbinone,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_331,Justin Devenny,M,CRY,Justin Devenny,,Devenny,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_332,Malcolm Ebiowei,M,CRY,Ebiowei,,Ebiowei,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_333,Jesurun Rak-Sakyi,M,CRY,Jesurun Rak-Sakyi,,J.Rak-Sakyi,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_334,Matheus França de Oliveira,M,CRY,Matheus Franca,,M.França,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_335,David Ozoh,M,CRY,Ozoh,,Ozoh,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_336,Kaden Rodney,M,CRY,Kaden Rodney,,Rodney,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_338,Eddie Nketiah,F,CRY,Eddie Nketiah,,Nketiah,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_340,Rio Cardines,M,CRY,Rio Cardines,,Cardines,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_343,Mark Travers,G,EVE,Mark Travers,,Travers,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_344,Harry Tyrer,G,EVE,Harry Tyrer,,Tyrer,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_345,Jarrad Branthwaite,D,EVE,Jarrad Branthwaite,,Branthwaite,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_347,Vitalii Mykolenko,D,EVE,Vitalii Mykolenko,,Mykolenko,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_349,Séamus Coleman,D,EVE,Seamus Coleman,,Coleman,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_352,Roman Dixon,D,EVE,Dixon,,Dixon,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_353,Reece Welch,D,EVE,Welch,,Welch,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_354,Iliman Ndiaye,M,EVE,Iliman Ndiaye,,Ndiaye,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_355,Dwight McNeil,M,EVE,Dwight McNeil,,McNeil,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_356,Carlos Alcaraz Durán,M,EVE,Carlos Alcaraz,,Alcaraz,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_358,Tim Iroegbunam,M,EVE,Tim Iroegbunam,,Iroegbunam,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_362,Isaac Heath,M,EVE,Heath,,Heath,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_366,Youssef Ramalho Chermiti,F,EVE,Youssef Chermiti,,Y.Chermiti,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_367,Martin Sherif,F,EVE,Sherif,,Sherif,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_368,Jack Grealish,M,EVE,Jack Grealish,,Grealish,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_369,Tom King,G,EVE,Joshua King,,King,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_370,Adam Aznou,D,EVE,Adam Aznou,,Aznou,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_371,Bernd Leno,G,FUL,Bernd Leno,,Leno,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_372,Steven Benda,G,FUL,Benda,,Benda,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_376,Timothy Castagne,D,FUL,Timothy Castagne,,Castagne,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_377,Issa Diop,D,FUL,Issa Diop,,Diop,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_379,Kenny Tete,D,FUL,Kenny Tete,,Tete,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_380,Samuel Amissah,D,FUL,Amissah,,Amissah,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_383,Adama Traoré Diarra,M,FUL,Adama Traore,,Adama,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_387,Sander Berge,M,FUL,Sander Berge,,Berge,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_388,Tom Cairney,M,FUL,Tom Cairney,,Cairney,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_389,Saša Lukić,M,FUL,Sasa Lukic,,Lukić,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_390,Martial Godo,M,FUL,Martial Godo,,Godo,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_396,Benjamin Lecomte,G,FUL,Benjamin Lecomte,,Lecomte,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_428,Giorgi Mamardashvili,G,LIV,Giorgi Mamardashvili,,Mamardashvili,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_429,Ármin Pécsi,G,LIV,Armin Pécsi,,Pécsi,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_431,Jeremie Frimpong,D,LIV,Jeremie Frimpong,,Frimpong,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_432,Milos Kerkez,D,LIV,Milos Kerkez,,Kerkez,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_434,Virgil van Dijk,D,LIV,Virgil van Dijk,,Virgil,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_435,Conor Bradley,D,LIV,Conor Bradley,,Bradley,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_437,Konstantinos Tsimikas,D,LIV,Konstantinos Tsimikas,,Tsimikas,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_438,Amara Nallo,D,LIV,Nallo,,Nallo,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_439,Rhys Williams,D,LIV,Rhys Williams,,R.Williams,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_440,Calvin Ramsay,D,LIV,Calvin Ramsay,,Ramsay,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_441,Florian Wirtz,M,LIV,Florian Wirtz,,Wirtz,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_442,Cody Gakpo,M,LIV,Cody Gakpo,,Gakpo,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_443,Federico Chiesa,M,LIV,Federico Chiesa,,Chiesa,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_444,Alexis Mac Allister,M,LIV,Alexis Mac Allister,,Mac Allister,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_445,Dominik Szoboszlai,M,LIV,Dominik Szoboszlai,,Szoboszlai,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_446,Curtis Jones,M,LIV,Curtis Jones,,C.Jones,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_447,Harvey Elliott,M,LIV,Harvey Elliott,,Elliott,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_448,Ryan Gravenberch,M,LIV,Ryan Gravenberch,,Gravenberch,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_449,Ben Doak,M,LIV,Ben Doak,,Doak,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_453,Tyler Morton,M,LIV,Morton,,Morton,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_456,Jayden Danns,F,LIV,Danns,,Danns,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_457,Hugo Ekitiké,F,LIV,Hugo Ekitiké,,Ekitiké,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_458,Rio Ngumoha,M,LIV,Rio Ngumoha,,Ngumoha,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_459,Giovanni Leoni,D,LIV,Giovanni Leoni,,Leoni,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_461,Stefan Ortega Moreno,G,UNK,,,Ortega Moreno,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_462,Marcus Bettinelli,G,UNK,,,Bettinelli,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_464,Joško Gvardiol,D,UNK,,,Gvardiol,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_465,Manuel Akanji,D,UNK,,,Akanji,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_467,Abdukodir Khusanov,D,UNK,,,Khusanov,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_472,Nico O'Reilly,D,UNK,,,O’Reilly,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_474,Phil Foden,M,UNK,,,Foden,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_475,Sávio Moreira de Oliveira,M,UNK,Savio,,Savinho,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_478,İlkay Gündoğan,M,UNK,,,Gündoğan,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_479,Mateo Kovačić,M,UNK,,,Kovačić,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_480,Nico González Iglesias,M,UNK,,,N.Gonzalez,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_481,Oscar Bobb,M,UNK,,,Bobb,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_482,Claudio Echeverri,M,UNK,,,Echeverri,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_483,Tijjani Reijnders,M,UNK,,,Reijnders,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_484,Sverre Nypan,M,UNK,,,Nypan,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_488,Tom Heaton,G,UNK,,,Heaton,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_489,Dermot Mee,G,UNK,,,Mee,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_490,Matthijs de Ligt,D,UNK,,,De Ligt,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_491,Noussair Mazraoui,D,UNK,,,Mazraoui,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_492,Diego León Blanco,D,UNK,,,D.Leon,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_493,Patrick Dorgu,D,UNK,,,Dorgu,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_494,Harry Maguire,D,UNK,,,Maguire,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_495,Luke Shaw,D,UNK,,,Shaw,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_496,Leny Yoro,D,UNK,,,Yoro,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_497,Harry Amass,D,UNK,,,Amass,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_499,Ayden Heaven,D,UNK,,,Heaven,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_500,Tyrell Malacia,D,UNK,,,Malacia,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_502,Marcus Rashford,M,UNK,,,Rashford,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_506,Jadon Sancho,M,UNK,,,Sancho,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_507,Carlos Henrique Casimiro,M,UNK,,,Casemiro,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_508,Kobbie Mainoo,M,UNK,,,Mainoo,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_509,Manuel Ugarte Ribeiro,M,UNK,,,Ugarte,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_510,Toby Collyer,M,UNK,,,Collyer,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_511,Jayce Fitzgerald,M,UNK,,,Fitzgerald,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_512,Jack Fletcher,M,UNK,,,J.Fletcher,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_513,Sékou Koné,M,UNK,,,Kone,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_514,Jack Moorhouse,M,UNK,,,Moorhouse,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_515,Rasmus Højlund,F,UNK,Rasmus Hojlund,,Højlund,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_516,Joshua Zirkzee,F,UNK,,,Zirkzee,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_518,Ethan Wheatley,F,UNK,,,Wheatley,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_519,Benjamin Sesko,F,UNK,,,Šeško,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_520,Nick Pope,G,UNK,,,Pope,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_521,Mark Gillespie,G,UNK,,,Gillespie,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_522,Odysseas Vlachodimos,G,UNK,,,Odysseas,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_524,Fabian Schär,D,UNK,,,Schär,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_525,Sven Botman,D,UNK,,,Botman,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_527,Tino Livramento,D,UNK,Valentino Livramento,,Livramento,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_528,Emil Krafth,D,UNK,,,Krafth,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_529,Jamaal Lascelles,D,UNK,,,Lascelles,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_530,Alex Murphy,D,UNK,,,A.Murphy,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_532,Miodrag Pivaš,D,UNK,,,Pivas,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_533,Matt Targett,D,UNK,,,Targett,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_538,Joelinton Cássio Apolinário de Lira,M,UNK,Joelinton,,Joelinton,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_539,Sandro Tonali,M,UNK,,,Tonali,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_540,Antoñito Cordero Campillo,M,UNK,,,Antoñito C.,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_541,Joe Willock,M,UNK,,,Willock,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_542,Isaac Hayden,M,UNK,,,Hayden,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_543,Garang Kuol,M,UNK,,,Kuol,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_546,Sean Neave,F,UNK,,,Neave,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_547,Aaron Ramsdale,G,UNK,,,Ramsdale,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_548,Malick Thiaw,D,UNK,,,Thiaw,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_549,Seung-Soo Park,M,UNK,,,Seung soo,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_551,Matz Sels,G,UNK,,,Sels,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_552,Carlos Miguel dos Santos Pereira,G,UNK,,,C.Miguel,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_553,Matt Turner,G,UNK,,,Turner,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_554,Nikola Milenković,D,UNK,,,Milenković,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_555,Murillo Costa dos Santos,D,UNK,Murillo,,Murillo,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_556,Ola Aina,D,UNK,,,Aina,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_558,David Mota Veiga Teixeira do Carmo,D,UNK,,,David Carmo,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_562,Zach Abbott,D,UNK,,,Abbott,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_563,Willy Boly,D,UNK,,,Boly,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_566,Nicolás Domínguez,M,UNK,,,Dominguez,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_568,Ibrahim Sangaré,M,UNK,,,Sangaré,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_569,Ryan Yates,M,UNK,,,Yates,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_570,Eric da Silva Moreira,M,UNK,,,Da Silva Moreira,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_571,Marko Stamenić,M,UNK,,,Stamenic,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_574,Dan Ndoye,M,UNK,,,Ndoye,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_575,Angus Gunn,G,UNK,,,Gunn,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_577,Marc Guiu Paz,F,UNK,,,Marc Guiu,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_579,Simon Moore,G,UNK,,,Moore,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_580,Blondy Nna Noukeu,G,UNK,,,Nna Noukeu,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_582,Trai Hume,D,UNK,,,Hume,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_583,Aji Alese,D,UNK,,,Alese,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_585,Leo Fuhr Hjelde,D,UNK,,,Hjelde,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_586,Niall Huggins,D,UNK,,,Huggins,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_588,Luke O'Nien,D,UNK,,,O'Nien,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_589,Timothée Pembélé,D,UNK,,,Pembele,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_590,Reinildo Mandava,D,UNK,,,Reinildo,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_592,Simon Adingra,M,UNK,,,Adingra,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_595,Milan Aleksić,M,UNK,,,Aleksić,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_596,Enzo Le Fée,M,UNK,,,E.Le Fée,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_597,Romaine Mundle,M,UNK,,,Mundle,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_599,Ian Poveda-Ocampo,M,UNK,,,Poveda,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_600,Chris Rigg,M,UNK,,,Rigg,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_602,Chemsdine Talbi,M,UNK,,,Talbi,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_604,Alan Browne,M,UNK,,,Browne,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_605,Pierre Ekwah Elimby,M,UNK,,,Ekwah,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_608,Nectarios Triantis,M,UNK,,,Triantis,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_610,Eliezer Mayenda Dossou,F,UNK,,,Mayenda,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_611,Ahmed Abdullahi,F,UNK,,,Abdullahi,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_612,Luís Hemir Silva Semedo,F,UNK,,,Luís Hemir,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_613,Nazarii Rusyn,F,UNK,,,Rusyn,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_614,Granit Xhaka,M,UNK,,,Xhaka,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_617,Omar Alderete,D,UNK,,,Alderete,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_618,Nordi Mukiele,D,UNK,,,Mukiele,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_619,Guglielmo Vicario,G,UNK,,,Vicario,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_620,Brandon Austin,G,UNK,,,Austin,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_621,Antonín Kinský,G,UNK,,,Kinsky,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_622,Cristian Romero,D,UNK,,,Romero,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_623,Kevin Danso,D,UNK,,,Danso,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_624,Ben Davies,D,UNK,,,Davies,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_625,Radu Drăgușin,D,UNK,,,Dragusin,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_626,Djed Spence,D,UNK,,,Spence,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_627,Micky van de Ven,D,UNK,,,Van de Ven,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_629,Takai Kōta,D,UNK,,,Takai,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_630,Luka Vušković,D,UNK,,,Vuskovic,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_633,Dejan Kulusevski,M,UNK,,,Kulusevski,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_636,Lucas Bergvall,M,UNK,,,Bergvall,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_637,Yves Bissouma,M,UNK,,,Bissouma,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_639,Manor Solomon,M,UNK,,,Solomon,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_641,Archie Gray,M,UNK,,,Gray,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_643,Yang Min-hyeok,M,UNK,,,Min-hyeok,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_644,Callum Olusesi,M,UNK,,,Olusesi,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_646,Will Lankshear,F,UNK,,,Lankshear,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_647,Dane Scarlett,F,UNK,,,Scarlett,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_648,João Maria Lobo Alves Palhares Costa Palhinha Gonçalves,M,UNK,,,J.Palhinha,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_649,Alphonse Areola,G,WHU,Alphonse Areola,,Areola,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_650,Wes Foderingham,G,WHU,Wes Foderingham,,Foderingham,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_651,Krisztián Hegyi,G,WHU,Krisztian Hegyi,,Hegyi,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_652,El Hadji Malick Diouf,D,WHU,El Hadji Malick Diouf,,Diouf,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_653,Maximilian Kilman,D,WHU,Max Kilman,,Kilman,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_654,Konstantinos Mavropanos,D,WHU,Konstantinos Mavropanos,,Mavropanos,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_655,Nayef Aguerd,D,WHU,Nayef Aguerd,,N.Aguerd,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_656,Ollie Scarles,D,WHU,Oliver Scarles,,Scarles,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_657,Jean-Clair Todibo,D,WHU,Jean-Clair Todibo,,Todibo,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_659,Kaelan Casey,D,WHU,Casey,,Casey,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_660,Tomáš Souček,M,WHU,Tomas Soucek,,Souček,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_663,Maxwel Cornet,M,WHU,Maxwel Cornet,,Cornet,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_665,Luis Guilherme Lira dos Santos,M,WHU,Luis Guilherme,,L.Guilherme,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_667,Andy Irving,M,WHU,Andy Irving,,Irving,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_669,Freddie Potts,M,WHU,Freddie Potts,,Potts,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_670,Jarrod Bowen,F,WHU,Jarrod Bowen,,Bowen,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_671,Niclas Füllkrug,F,WHU,Niclas Füllkrug,,Füllkrug,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_675,Mads Hermansen,G,WHU,Mads Hermansen,,Hermansen,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_677,Daniel Bentley,G,UNK,,,Bentley,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_679,Matt Doherty,D,UNK,,,Doherty,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_680,Hugo Bueno López,D,UNK,,,H.Bueno,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_683,Santiago Ignacio Bueno,D,UNK,,,S.Bueno,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_684,Toti Gomes,D,UNK,,,Toti,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_685,Ki-Jana Hoever,D,UNK,,,Hoever,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_687,Pedro Cardoso de Lima,D,UNK,,,Pedro Lima,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_688,Alfie Pond,D,UNK,,,Pond,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_690,Jean-Ricner Bellegarde,M,UNK,,,Bellegarde,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_692,Gonçalo Manuel Ganchinho Guedes,M,UNK,,,Guedes,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_695,Tawanda Chirewa,M,UNK,,,Chirewa,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_696,Tom Edozie,M,UNK,,,Edozie,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_698,Joe Hodge,M,UNK,,,Hodge,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_699,Jørgen Strand Larsen,F,UNK,Jorgen Strand Larsen,,Strand Larsen,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_700,Fábio Soares Silva,F,UNK,,,Fábio Silva,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_701,Saša Kalajdžić,F,UNK,,,Kalajdžić,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_702,Leon Chiwome,F,UNK,,,Chiwome,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_703,Nathan Fraser,F,UNK,,,Fraser,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_704,Jhon Arias,M,UNK,,,J.Arias,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_705,David Møller Wolfe,D,UNK,,,Møller Wolfe,,,,,,,8/18/2025,8/18/2025,Bulk imported from FPL API on 2025-08-18
+player_0706,James Trafford,,,James Trafford,,,,,,,,,,,
+player_0707,Ederson,,,Ederson,,,,,,,,,,,
+player_0708,Rico Lewis,,,Rico Lewis,,,,,,,,,,,
+player_0709,Aaron Wan-Bissaka,,,Aaron Wan-Bissaka,,,,,,,,,,,
+player_0710,Rayan Cherki,,,Rayan Cherki,,,,,,,,,,,
+player_0711,Amadou Onana,,,Amadou Onana,,,,,,,,,,,
+player_0712,Anthony Elanga,,,Anthony Elanga,,,,,,,,,,,
+player_0713,Callum Hudson-Odoi,,,Callum Hudson-Odoi,,,,,,,,,,,
+player_0714,Andrew Robertson,,,Andrew Robertson,,,,,,,,,,,
+player_0715,Callum Wilson,,,Callum Wilson,,,,,,,,,,,
+player_0716,Carlos Baleba,,,Carlos Baleba,,,,,,,,,,,
+player_0717,Ismaila Sarr,,,Ismaila Sarr,,,,,,,,,,,
+player_0718,James Mcatee,,,James Mcatee,,,,,,,,,,,
+player_0719,Arnaud Kalimuendo,,,Arnaud Kalimuendo,,,,,,,,,,,
+player_0720,Richarlison,,,Richarlison,,,,,,,,,,,
+player_0721,James Tarkowski,,,James Tarkowski,,,,,,,,,,,
+player_0722,Elliot Anderson,,,Elliot Anderson,,,,,,,,,,,
+player_0723,Jaidon Anthony,,,Jaidon Anthony,,,,,,,,,,,
+player_0724,Igor Thiago,,,Igor Thiago,,,,,,,,,,,
+player_0725,James Ward-Prowse,,,James Ward-Prowse,,,,,,,,,,,
+player_0726,Alisson,,,Alisson,,,,,,,,,,,
+player_0727,Kiernan Dewsbury-Hall,,,Kiernan Dewsbury-Hall,,,,,,,,,,,
+player_0728,Amad Diallo,,,Amad Diallo,,,,,,,,,,,
+player_0729,Dango Ouattara,,,Dango Ouattara,,,,,,,,,,,
+player_0730,Beto,,,Beto,,,,,,,,,,,
+player_0731,Antonee Robinson,,,Antonee Robinson,,,,,,,,,,,
+player_0732,Lewis Hall,,,Lewis Hall,,,,,,,,,,,
+player_0733,Anthony Gordon,,,Anthony Gordon,,,,,,,,,,,
+player_0734,Pedro Neto,,,Pedro Neto,,,,,,,,,,,
+player_0735,Fabio Carvalho,,,Fabio Carvalho,,,,,,,,,,,
+player_0736,Pape Sarr,,,Pape Sarr,,,,,,,,,,,
+player_0737,Harry Wilson,,,Harry Wilson,,,,,,,,,,,
+player_0738,Omari Hutchinson,,,Omari Hutchinson,,,,,,,,,,,
+player_0739,Neco Williams,,,Neco Williams,,,,,,,,,,,
+player_0740,Keane Lewis-Potter,,,Keane Lewis-Potter,,,,,,,,,,,
+player_0741,Evanilson,,,Evanilson,,,,,,,,,,,
+player_0742,Jack Hinshelwood,,,Jack Hinshelwood,,,,,,,,,,,
+player_0743,Joao Gomes,,,Joao Gomes,,,,,,,,,,,
+player_0744,Dean Henderson,,,Dean Henderson,,,,,,,,,,,
+player_0745,William Saliba,,,William Saliba,,,,,,,,,,,
+player_0746,Brenden Aaronson,,,Brenden Aaronson,,,,,,,,,,,
+player_0747,Morgan Gibbs-White,,,Morgan Gibbs-White,,,,,,,,,,,
+player_0748,Jacob Murphy,,,Jacob Murphy,,,,,,,,,,,
+player_0749,Wilfried Gnonto,,,Wilfried Gnonto,,,,,,,,,,,
+player_0750,Marcos Senesi,,,Marcos Senesi,,,,,,,,,,,
+player_0751,Bart Verbruggen,,,Bart Verbruggen,,,,,,,,,,,
+player_0752,Matheus Nunes,,,Matheus Nunes,,,,,,,,,,,
+player_0753,Pau Torres,,,Pau Torres,,,,,,,,,,,
+player_0754,Harvey Barnes,,,Harvey Barnes,,,,,,,,,,,
+player_0755,Mason Mount,,,Mason Mount,,,,,,,,,,,
+player_0756,Morgan Rogers,,,Morgan Rogers,,,,,,,,,,,
+player_0757,Jayden Bogle,,,Jayden Bogle,,,,,,,,,,,
+player_0758,Reece James,,,Reece James,,,,,,,,,,,
+player_0759,Martin Zubimendi,,,Martin Zubimendi,,,,,,,,,,,
+player_0760,Thierno Barry,,,Thierno Barry,,,,,,,,,,,
+player_0761,Nathan Patterson,,,Nathan Patterson,,,,,,,,,,,
+player_0762,Bernardo Silva,,,Bernardo Silva,,,,,,,,,,,
+player_0763,Wilson Odobert,,,Wilson Odobert,,,,,,,,,,,
+player_0764,Mathys Tel,,,Mathys Tel,,,,,,,,,,,
+player_0765,Gabriel Gudmundsson,,,Gabriel Gudmundsson,,,,,,,,,,,
+player_0766,Raul Jimenez,,,Raul Jimenez,,,,,,,,,,,
+player_0767,Myles Lewis-Skelly,,,Myles Lewis-Skelly,,,,,,,,,,,
+player_0768,Ben White,,,Ben White,,,,,,,,,,,
+player_0769,Bruno Guimaraes,,,Bruno Guimaraes,,,,,,,,,,,
+player_0770,Brennan Johnson,,,Brennan Johnson,,,,,,,,,,,
+player_0771,Matheus Cunha,,,Matheus Cunha,,,,,,,,,,,
+player_0772,Rodrigo Muniz,,,Rodrigo Muniz,,,,,,,,,,,
+player_0773,Rayan Ait-Nouri,,,Rayan Ait-Nouri,,,,,,,,,,,
+player_0774,Danny Ballard,,,Danny Ballard,,,,,,,,,,,
+player_0775,Alex Iwobi,,,Alex Iwobi,,,,,,,,,,,
+player_0776,Marshall Munetsi,,,Marshall Munetsi,,,,,,,,,,,
+player_0777,Daniel James,,,Daniel James,,,,,,,,,,,
+player_0778,Anton Stach,,,Anton Stach,,,,,,,,,,,
+player_0779,Nicolas Jackson,,,Nicolas Jackson,,,,,,,,,,,
+player_0780,Jordan Pickford,,,Jordan Pickford,,,,,,,,,,,
+player_0781,Gabriel Magalhaes,,,Gabriel Magalhaes,,,,,,,,,,,
+player_0782,Nico González,,,Nico González,,,,,,,,,,,
+player_0783,Joel Piroe,,,Joel Piroe,,,,,,,,,,,
+player_0784,Yankuba Minteh,,,Yankuba Minteh,,,,,,,,,,,
+player_0785,Jan-Paul van Hecke,,,Jan-Paul van Hecke,,,,,,,,,,,
+player_0786,Emile Smith Rowe,,,Emile Smith Rowe,,,,,,,,,,,
+player_0787,Igor Jesus Maciel da Cruz,,,Igor Jesus Maciel da Cruz,,,,,,,,,,,
+player_0788,Jake O'Brien,,,Jake O'Brien,,,,,,,,,,,
+player_0789,Andreas Pereira,,,Andreas Pereira,,,,,,,,,,,
+player_0790,Jack Harrison,,,Jack Harrison,,,,,,,,,,,
+player_0791,James Garner,,,James Garner,,,,,,,,,,,
+player_0792,Manuel Ugarte,,,Manuel Ugarte,,,,,,,,,,,
+player_0793,Fer Lopez,,,Fer Lopez,,,,,,,,,,,
+player_0794,Leon Bailey,,,Leon Bailey,,,,,,,,,,,
+player_0795,Jota Silva,,,Jota Silva,,,,,,,,,,,
+player_0796,Ilia Gruev,,,Ilia Gruev,,,,,,,,,,,
+player_0797,Joachim Andersen,,,Joachim Andersen,,,,,,,,,,,
+player_0798,Lukas Nmecha,,,Lukas Nmecha,,,,,,,,,,,
+player_0799,Arrizabalaga,,,Arrizabalaga,,,,,,,,,,,
+player_0800,Gabriel,,,Gabriel,,,,,,,,,,,
+player_0801,Saliba,,,Saliba,,,,,,,,,,,
+player_0802,Lewis-Skelly,,,Lewis-Skelly,,,,,,,,,,,
+player_0803,White,,,White,,,,,,,,,,,
+player_0804,Zinchenko,,,Zinchenko,,,,,,,,,,,
+player_0805,Saka,,,Saka,,,,,,,,,,,
+player_0806,Ødegaard,,,Ødegaard,,,,,,,,,,,
+player_0807,Martinelli,,,Martinelli,,,,,,,,,,,
+player_0808,Zubimendi,,,Zubimendi,,,,,,,,,,,
+player_0809,Nelson,,,Nelson,,,,,,,,,,,
+player_0810,G.Jesus,,,G.Jesus,,,,,,,,,,,
+player_0811,Mosquera,,,Mosquera,,,,,,,,,,,
+player_0812,Martinez,,,Martinez,,,,,,,,,,,
+player_0813,Marschall,,,Marschall,,,,,,,,,,,
+player_0814,Mings,,,Mings,,,,,,,,,,,
+player_0815,Pau,,,Pau,,,,,,,,,,,
+player_0816,A.García,,,A.García,,,,,,,,,,,
+player_0817,Rogers,,,Rogers,,,,,,,,,,,
+player_0818,Bailey,,,Bailey,,,,,,,,,,,
+player_0819,Barkley,,,Barkley,,,,,,,,,,,
+player_0820,Barrenechea,,,Barrenechea,,,,,,,,,,,
+player_0821,Dobbin,,,Dobbin,,,,,,,,,,,
+player_0822,Kamara,,,Kamara,,,,,,,,,,,
+player_0823,Onana,,,Onana,,,,,,,,,,,
+player_0824,Jimoh-Aloba,,,Jimoh-Aloba,,,,,,,,,,,
+player_0825,Watkins,,,Watkins,,,,,,,,,,,
+player_0826,Wright,,,Wright,,,,,,,,,,,
+player_0827,Roberts,,,Roberts,,,,,,,,,,,
+player_0828,Dodgson,,,Dodgson,,,,,,,,,,,
+player_0829,Humphreys,,,Humphreys,,,,,,,,,,,
+player_0830,Jordan,,,Jordan,,,,,,,,,,,
+player_0831,Sonne,,,Sonne,,,,,,,,,,,
+player_0832,Anthony,,,Anthony,,,,,,,,,,,
+player_0833,Benson,,,Benson,,,,,,,,,,,
+player_0834,Bruun Larsen,,,Bruun Larsen,,,,,,,,,,,
+player_0835,Hannibal,,,Hannibal,,,,,,,,,,,
+player_0836,A.Ramsey,,,A.Ramsey,,,,,,,,,,,
+player_0837,Banel,,,Banel,,,,,,,,,,,
+player_0838,Barnes,,,Barnes,,,,,,,,,,,
+player_0839,Obafemi,,,Obafemi,,,,,,,,,,,
+player_0840,Neto,,,Neto,,,,,,,,,,,
+player_0841,Paulsen,,,Paulsen,,,,,,,,,,,
+player_0842,Zabarnyi,,,Zabarnyi,,,,,,,,,,,
+player_0843,Senesi,,,Senesi,,,,,,,,,,,
+player_0844,Hill,,,Hill,,,,,,,,,,,
+player_0845,Soler,,,Soler,,,,,,,,,,,
+player_0846,Kluivert,,,Kluivert,,,,,,,,,,,
+player_0847,Semenyo,,,Semenyo,,,,,,,,,,,
+player_0848,Cook,,,Cook,,,,,,,,,,,
+player_0849,Philip,,,Philip,,,,,,,,,,,
+player_0850,Scott,,,Scott,,,,,,,,,,,
+player_0851,H.Traorè,,,H.Traorè,,,,,,,,,,,
+player_0852,Diakité,,,Diakité,,,,,,,,,,,
+player_0853,O.Dango,,,O.Dango,,,,,,,,,,,
+player_0854,Balcombe,,,Balcombe,,,,,,,,,,,
+player_0855,Valdimarsson,,,Valdimarsson,,,,,,,,,,,
+player_0856,Lewis-Potter,,,Lewis-Potter,,,,,,,,,,,
+player_0857,Arthur,,,Arthur,,,,,,,,,,,
+player_0858,Carvalho,,,Carvalho,,,,,,,,,,,
+player_0859,Henderson,,,Henderson,,,,,,,,,,,
+player_0860,Jensen,,,Jensen,,,,,,,,,,,
+player_0861,Nunes,,,Nunes,,,,,,,,,,,
+player_0862,Peart-Harris,,,Peart-Harris,,,,,,,,,,,
+player_0863,Wissa,,,Wissa,,,,,,,,,,,
+player_0864,Thiago,,,Thiago,,,,,,,,,,,
+player_0865,Morgan,,,Morgan,,,,,,,,,,,
+player_0866,Steele,,,Steele,,,,,,,,,,,
+player_0867,Verbruggen,,,Verbruggen,,,,,,,,,,,
+player_0868,Dunk,,,Dunk,,,,,,,,,,,
+player_0869,Estupiñan,,,Estupiñan,,,,,,,,,,,
+player_0870,Igor,,,Igor,,,,,,,,,,,
+player_0871,Van Hecke,,,Van Hecke,,,,,,,,,,,
+player_0872,Cashin,,,Cashin,,,,,,,,,,,
+player_0873,Mitoma,,,Mitoma,,,,,,,,,,,
+player_0874,Georginio,,,Georginio,,,,,,,,,,,
+player_0875,Minteh,,,Minteh,,,,,,,,,,,
+player_0876,Hinshelwood,,,Hinshelwood,,,,,,,,,,,
+player_0877,Ayari,,,Ayari,,,,,,,,,,,
+player_0878,Baleba,,,Baleba,,,,,,,,,,,
+player_0879,Milner,,,Milner,,,,,,,,,,,
+player_0880,Sarmiento,,,Sarmiento,,,,,,,,,,,
+player_0881,Watson,,,Watson,,,,,,,,,,,
+player_0882,Moran,,,Moran,,,,,,,,,,,
+player_0883,Ferguson,,,Ferguson,,,,,,,,,,,
+player_0884,Slonina,,,Slonina,,,,,,,,,,,
+player_0885,Cucurella,,,Cucurella,,,,,,,,,,,
+player_0886,James,,,James,,,,,,,,,,,
+player_0887,Chalobah,,,Chalobah,,,,,,,,,,,
+player_0888,B.Badiashile,,,B.Badiashile,,,,,,,,,,,
+player_0889,M.Sarr,,,M.Sarr,,,,,,,,,,,
+player_0890,Palmer,,,Palmer,,,,,,,,,,,
+player_0891,Enzo,,,Enzo,,,,,,,,,,,
+player_0892,George,,,George,,,,,,,,,,,
+player_0893,Mudryk,,,Mudryk,,,,,,,,,,,
+player_0894,Andrey Santos,,,Andrey Santos,,,,,,,,,,,
+player_0895,N.Jackson,,,N.Jackson,,,,,,,,,,,
+player_0896,Sosa,,,Sosa,,,,,,,,,,,
+player_0897,Eze,,,Eze,,,,,,,,,,,
+player_0898,Sarr,,,Sarr,,,,,,,,,,,
+player_0899,Doucouré,,,Doucouré,,,,,,,,,,,
+player_0900,Kamada,,,Kamada,,,,,,,,,,,
+player_0901,Lerma,,,Lerma,,,,,,,,,,,
+player_0902,Ahamada,,,Ahamada,,,,,,,,,,,
+player_0903,Umeh,,,Umeh,,,,,,,,,,,
+player_0904,Mateta,,,Mateta,,,,,,,,,,,
+player_0905,Édouard,,,Édouard,,,,,,,,,,,
+player_0906,Marsh,,,Marsh,,,,,,,,,,,
+player_0907,Dewsbury-Hall,,,Dewsbury-Hall,,,,,,,,,,,
+player_0908,Pickford,,,Pickford,,,,,,,,,,,
+player_0909,Tarkowski,,,Tarkowski,,,,,,,,,,,
+player_0910,O'Brien,,,O'Brien,,,,,,,,,,,
+player_0911,Keane,,,Keane,,,,,,,,,,,
+player_0912,Patterson,,,Patterson,,,,,,,,,,,
+player_0913,Gana,,,Gana,,,,,,,,,,,
+player_0914,Garner,,,Garner,,,,,,,,,,,
+player_0915,Armstrong,,,Armstrong,,,,,,,,,,,
+player_0916,Bates,,,Bates,,,,,,,,,,,
+player_0917,Ebere,,,Ebere,,,,,,,,,,,
+player_0918,Metcalfe,,,Metcalfe,,,,,,,,,,,
+player_0919,Barry,,,Barry,,,,,,,,,,,
+player_0920,Robinson,,,Robinson,,,,,,,,,,,
+player_0921,Andersen,,,Andersen,,,,,,,,,,,
+player_0922,Bassey,,,Bassey,,,,,,,,,,,
+player_0923,J.Cuenca,,,J.Cuenca,,,,,,,,,,,
+player_0924,Iwobi,,,Iwobi,,,,,,,,,,,
+player_0925,Smith Rowe,,,Smith Rowe,,,,,,,,,,,
+player_0926,Andreas,,,Andreas,,,,,,,,,,,
+player_0927,Sessegnon,,,Sessegnon,,,,,,,,,,,
+player_0928,Wilson,,,Wilson,,,,,,,,,,,
+player_0929,Harris,,,Harris,,,,,,,,,,,
+player_0930,Reed,,,Reed,,,,,,,,,,,
+player_0931,Raúl,,,Raúl,,,,,,,,,,,
+player_0932,Muniz,,,Muniz,,,,,,,,,,,
+player_0933,Meslier,,,Meslier,,,,,,,,,,,
+player_0934,Cairns,,,Cairns,,,,,,,,,,,
+player_0935,Darlow,,,Darlow,,,,,,,,,,,
+player_0936,Bogle,,,Bogle,,,,,,,,,,,
+player_0937,Struijk,,,Struijk,,,,,,,,,,,
+player_0938,Bijol,,,Bijol,,,,,,,,,,,
+player_0939,Bornauw,,,Bornauw,,,,,,,,,,,
+player_0940,Byram,,,Byram,,,,,,,,,,,
+player_0941,Gudmundsson,,,Gudmundsson,,,,,,,,,,,
+player_0942,Rodon,,,Rodon,,,,,,,,,,,
+player_0943,Schmidt,,,Schmidt,,,,,,,,,,,
+player_0944,Aaronson,,,Aaronson,,,,,,,,,,,
+player_0945,Gnonto,,,Gnonto,,,,,,,,,,,
+player_0946,Harrison,,,Harrison,,,,,,,,,,,
+player_0947,Ampadu,,,Ampadu,,,,,,,,,,,
+player_0948,Greenwood,,,Greenwood,,,,,,,,,,,
+player_0949,Gruev,,,Gruev,,,,,,,,,,,
+player_0950,Ramazani,,,Ramazani,,,,,,,,,,,
+player_0951,Tanaka,,,Tanaka,,,,,,,,,,,
+player_0952,Crew,,,Crew,,,,,,,,,,,
+player_0953,Gelhardt,,,Gelhardt,,,,,,,,,,,
+player_0954,Gyabi,,,Gyabi,,,,,,,,,,,
+player_0955,Piroe,,,Piroe,,,,,,,,,,,
+player_0956,Bamford,,,Bamford,,,,,,,,,,,
+player_0957,Mateo Joseph,,,Mateo Joseph,,,,,,,,,,,
+player_0958,Nmecha,,,Nmecha,,,,,,,,,,,
+player_0959,Longstaff,,,Longstaff,,,,,,,,,,,
+player_0960,Stach,,,Stach,,,,,,,,,,,
+player_0961,Perri,,,Perri,,,,,,,,,,,
+player_0962,Calvert-Lewin,,,Calvert-Lewin,,,,,,,,,,,
+player_0963,A.Becker,,,A.Becker,,,,,,,,,,,
+player_0964,Woodman,,,Woodman,,,,,,,,,,,
+player_0965,Robertson,,,Robertson,,,,,,,,,,,
+player_0966,Konaté,,,Konaté,,,,,,,,,,,
+player_0967,M.Salah,,,M.Salah,,,,,,,,,,,
+player_0968,Endo,,,Endo,,,,,,,,,,,
+player_0969,Bajcetic,,,Bajcetic,,,,,,,,,,,
+player_0970,McConnell,,,McConnell,,,,,,,,,,,
+player_0971,Nyoni,,,Nyoni,,,,,,,,,,,
+player_0972,Darwin,,,Darwin,,,,,,,,,,,
+player_0973,Trafford,,,Trafford,,,,,,,,,,,
+player_0974,Ederson M.,,,Ederson M.,,,,,,,,,,,
+player_0975,Aït-Nouri,,,Aït-Nouri,,,,,,,,,,,
+player_0976,Aké,,,Aké,,,,,,,,,,,
+player_0977,Matheus N.,,,Matheus N.,,,,,,,,,,,
+player_0978,Rúben,,,Rúben,,,,,,,,,,,
+player_0979,Stones,,,Stones,,,,,,,,,,,
+player_0980,Lewis,,,Lewis,,,,,,,,,,,
+player_0981,Vitor Reis,,,Vitor Reis,,,,,,,,,,,
+player_0982,Marmoush,,,Marmoush,,,,,,,,,,,
+player_0983,Bernardo,,,Bernardo,,,,,,,,,,,
+player_0984,Cherki,,,Cherki,,,,,,,,,,,
+player_0985,Doku,,,Doku,,,,,,,,,,,
+player_0986,Rodrigo,,,Rodrigo,,,,,,,,,,,
+player_0987,Phillips,,,Phillips,,,,,,,,,,,
+player_0988,Haaland,,,Haaland,,,,,,,,,,,
+player_0989,Mbeumo,,,Mbeumo,,,,,,,,,,,
+player_0990,Bayindir,,,Bayindir,,,,,,,,,,,
+player_0991,Dalot,,,Dalot,,,,,,,,,,,
+player_0992,Fredricson,,,Fredricson,,,,,,,,,,,
+player_0993,B.Fernandes,,,B.Fernandes,,,,,,,,,,,
+player_0994,Cunha,,,Cunha,,,,,,,,,,,
+player_0995,Amad,,,Amad,,,,,,,,,,,
+player_0996,Garnacho,,,Garnacho,,,,,,,,,,,
+player_0997,Antony,,,Antony,,,,,,,,,,,
+player_0999,Obi,,,Obi,,,,,,,,,,,
+player_1000,Hall,,,Hall,,,,,,,,,,,
+player_1001,Burn,,,Burn,,,,,,,,,,,
+player_1002,Trippier,,,Trippier,,,,,,,,,,,
+player_1003,Ashby,,,Ashby,,,,,,,,,,,
+player_1004,Gordon,,,Gordon,,,,,,,,,,,
+player_1005,Elanga,,,Elanga,,,,,,,,,,,
+player_1006,Bruno G.,,,Bruno G.,,,,,,,,,,,
+player_1007,J.Murphy,,,J.Murphy,,,,,,,,,,,
+player_1008,L.Miley,,,L.Miley,,,,,,,,,,,
+player_1009,Isak,,,Isak,,,,,,,,,,,
+player_1010,Osula,,,Osula,,,,,,,,,,,
+player_1011,McAtee,,,McAtee,,,,,,,,,,,
+player_1012,N.Williams,,,N.Williams,,,,,,,,,,,
+player_1013,Jair Cunha,,,Jair Cunha,,,,,,,,,,,
+player_1014,Morato,,,Morato,,,,,,,,,,,
+player_1015,O.Richards,,,O.Richards,,,,,,,,,,,
+player_1016,Gibbs-White,,,Gibbs-White,,,,,,,,,,,
+player_1018,Anderson,,,Anderson,,,,,,,,,,,
+player_1019,Jota,,,Jota,,,,,,,,,,,
+player_1020,Wood,,,Wood,,,,,,,,,,,
+player_1021,Igor Jesus,,,Igor Jesus,,,,,,,,,,,
+player_1022,Awoniyi,,,Awoniyi,,,,,,,,,,,
+player_1023,Hutchinson,,,Hutchinson,,,,,,,,,,,
+player_1024,Kalimuendo,,,Kalimuendo,,,,,,,,,,,
+player_1025,Ballard,,,Ballard,,,,,,,,,,,
+player_1026,Cirkin,,,Cirkin,,,,,,,,,,,
+player_1027,Johnson,,,Johnson,,,,,,,,,,,
+player_1028,Seelt,,,Seelt,,,,,,,,,,,
+player_1029,Diarra,,,Diarra,,,,,,,,,,,
+player_1030,Neil,,,Neil,,,,,,,,,,,
+player_1031,Sadiki,,,Sadiki,,,,,,,,,,,
+player_1032,Ba,,,Ba,,,,,,,,,,,
+player_1033,H.Jones,,,H.Jones,,,,,,,,,,,
+player_1034,Matete,,,Matete,,,,,,,,,,,
+player_1035,Isidor,,,Isidor,,,,,,,,,,,
+player_1036,Roefs,,,Roefs,,,,,,,,,,,
+player_1037,Masuaku,,,Masuaku,,,,,,,,,,,
+player_1038,Udogie,,,Udogie,,,,,,,,,,,
+player_1039,Son,,,Son,,,,,,,,,,,
+player_1040,Maddison,,,Maddison,,,,,,,,,,,
+player_1041,Kudus,,,Kudus,,,,,,,,,,,
+player_1042,Tel,,,Tel,,,,,,,,,,,
+player_1043,Bentancur,,,Bentancur,,,,,,,,,,,
+player_1044,Odobert,,,Odobert,,,,,,,,,,,
+player_1045,Bryan,,,Bryan,,,,,,,,,,,
+player_1046,P.M.Sarr,,,P.M.Sarr,,,,,,,,,,,
+player_1047,Solanke,,,Solanke,,,,,,,,,,,
+player_1048,Emerson,,,Emerson,,,,,,,,,,,
+player_1049,Wan-Bissaka,,,Wan-Bissaka,,,,,,,,,,,
+player_1050,L.Paquetá,,,L.Paquetá,,,,,,,,,,,
+player_1051,Ward-Prowse,,,Ward-Prowse,,,,,,,,,,,
+player_1052,Summerville,,,Summerville,,,,,,,,,,,
+player_1053,Álvarez,,,Álvarez,,,,,,,,,,,
+player_1054,G.Rodriguez,,,G.Rodriguez,,,,,,,,,,,
+player_1055,Earthy,,,Earthy,,,,,,,,,,,
+player_1056,Orford,,,Orford,,,,,,,,,,,
+player_1057,Marshall,,,Marshall,,,,,,,,,,,
+player_1058,Walker-Peters,,,Walker-Peters,,,,,,,,,,,
+player_1059,Johnstone,,,Johnstone,,,,,,,,,,,
+player_1060,Agbadou,,,Agbadou,,,,,,,,,,,
+player_1061,R.Gomes,,,R.Gomes,,,,,,,,,,,
+player_1062,Meupiyou,,,Meupiyou,,,,,,,,,,,
+player_1063,Hee Chan,,,Hee Chan,,,,,,,,,,,
+player_1064,André,,,André,,,,,,,,,,,
+player_1065,Fer López,,,Fer López,,,,,,,,,,,
+player_1066,Gomes,,,Gomes,,,,,,,,,,,
+player_1067,Munetsi,,,Munetsi,,,,,,,,,,,
+player_1068,B.Traore,,,B.Traore,,,,,,,,,,,
+player_1069,Gonzalez,,,Gonzalez,,,,,,,,,,,
+player_1070,Tchatchoua,,,Tchatchoua,,,,,,,,,,,

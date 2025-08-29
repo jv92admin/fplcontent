@@ -1,0 +1,3283 @@
+{
+  "current_season": {
+    "teams": [
+      {
+        "team_id": "fantrax_espjbqdame3q53a7",
+        "league": "fantrax",
+        "name": "Hopeless FC",
+        "manager": ""
+      },
+      {
+        "team_id": "fantrax_7kbgdj5gme3q53a6",
+        "league": "fantrax",
+        "name": "HospitalFC",
+        "manager": ""
+      },
+      {
+        "team_id": "fantrax_1wvfocjwme5i5c8d",
+        "league": "fantrax",
+        "name": "JellyfishDoctor",
+        "manager": ""
+      },
+      {
+        "team_id": "fantrax_p1l3e5qhme3q53a7",
+        "league": "fantrax",
+        "name": "Kiseki No Sedai",
+        "manager": ""
+      },
+      {
+        "team_id": "fantrax_07hzge2ame3x5zg1",
+        "league": "fantrax",
+        "name": "Mabi02",
+        "manager": ""
+      },
+      {
+        "team_id": "fantrax_n8e42echme3q53a6",
+        "league": "fantrax",
+        "name": "mBapa FC",
+        "manager": ""
+      },
+      {
+        "team_id": "fantrax_iw7hcbixme3q53a6",
+        "league": "fantrax",
+        "name": "Rice Rice Baby",
+        "manager": ""
+      },
+      {
+        "team_id": "fantrax_8er1hm7dme3q53a7",
+        "league": "fantrax",
+        "name": "Sheikhbabu FC",
+        "manager": ""
+      },
+      {
+        "team_id": "fantrax_im53tmcdme3q53a6",
+        "league": "fantrax",
+        "name": "Team m00d3y3",
+        "manager": ""
+      },
+      {
+        "team_id": "fantrax_p5mbfalzme3q53a6",
+        "league": "fantrax",
+        "name": "Team Rishwanth",
+        "manager": ""
+      },
+      {
+        "team_id": "fantrax_2cprsbg4me3qrxny",
+        "league": "fantrax",
+        "name": "therealthayirsadam",
+        "manager": ""
+      },
+      {
+        "team_id": "fantrax_p52s59w6me3q53a6",
+        "league": "fantrax",
+        "name": "trueblueshash",
+        "manager": ""
+      },
+      {
+        "team_id": "fantrax_wsojuy8zme3q53a7",
+        "league": "fantrax",
+        "name": "Vibezz Football",
+        "manager": ""
+      },
+      {
+        "team_id": "fantrax_5ymhim47me3q53a6",
+        "league": "fantrax",
+        "name": "Victor-y Road",
+        "manager": ""
+      }
+    ],
+    "transactions": [
+      {
+        "transaction_id": "fantrax_o7h2iqozmeacjlic",
+        "platform": "fantrax",
+        "league_id": "hqtk2s6lme3q539t",
+        "team_id": "fantrax_1wvfocjwme5i5c8d",
+        "transaction_type": "transaction",
+        "assets_in": [
+          "fantrax_06pib",
+          "fantrax_052cd"
+        ],
+        "assets_out": [],
+        "faab_cost": 0,
+        "week_or_gw": null,
+        "transaction_dt": "2025-08-15T03:01:25.512893"
+      },
+      {
+        "transaction_id": "fantrax_tixfxcm3meablti9",
+        "platform": "fantrax",
+        "league_id": "hqtk2s6lme3q539t",
+        "team_id": "fantrax_n8e42echme3q53a6",
+        "transaction_type": "transaction",
+        "assets_in": [
+          "fantrax_04io4",
+          "fantrax_06nvg"
+        ],
+        "assets_out": [],
+        "faab_cost": 0,
+        "week_or_gw": null,
+        "transaction_dt": "2025-08-15T03:01:25.585392"
+      },
+      {
+        "transaction_id": "fantrax_dqey04dhme8ml1vr",
+        "platform": "fantrax",
+        "league_id": "hqtk2s6lme3q539t",
+        "team_id": "fantrax_espjbqdame3q53a7",
+        "transaction_type": "transaction",
+        "assets_in": [
+          "fantrax_068yc",
+          "fantrax_06v01"
+        ],
+        "assets_out": [],
+        "faab_cost": 0,
+        "week_or_gw": null,
+        "transaction_dt": "2025-08-15T03:01:25.585443"
+      },
+      {
+        "transaction_id": "fantrax_94nx58uqme8m50w3",
+        "platform": "fantrax",
+        "league_id": "hqtk2s6lme3q539t",
+        "team_id": "fantrax_n8e42echme3q53a6",
+        "transaction_type": "transaction",
+        "assets_in": [
+          "fantrax_06nvg",
+          "fantrax_06v0s"
+        ],
+        "assets_out": [],
+        "faab_cost": 0,
+        "week_or_gw": null,
+        "transaction_dt": "2025-08-15T03:01:25.585495"
+      },
+      {
+        "transaction_id": "fantrax_ygrocie7me8m309a",
+        "platform": "fantrax",
+        "league_id": "hqtk2s6lme3q539t",
+        "team_id": "fantrax_n8e42echme3q53a6",
+        "transaction_type": "transaction",
+        "assets_in": [
+          "fantrax_06v0s",
+          "fantrax_05tr9"
+        ],
+        "assets_out": [],
+        "faab_cost": 0,
+        "week_or_gw": null,
+        "transaction_dt": "2025-08-15T03:01:25.585552"
+      },
+      {
+        "transaction_id": "fantrax_id9sc1v0me7um16f",
+        "platform": "fantrax",
+        "league_id": "hqtk2s6lme3q539t",
+        "team_id": "fantrax_p1l3e5qhme3q53a7",
+        "transaction_type": "transaction",
+        "assets_in": [
+          "fantrax_062p3",
+          "fantrax_05os8"
+        ],
+        "assets_out": [],
+        "faab_cost": 0,
+        "week_or_gw": null,
+        "transaction_dt": "2025-08-15T03:01:25.586047"
+      },
+      {
+        "transaction_id": "fantrax_k0wi6zltme5z83au",
+        "platform": "fantrax",
+        "league_id": "hqtk2s6lme3q539t",
+        "team_id": "fantrax_wsojuy8zme3q53a7",
+        "transaction_type": "transaction",
+        "assets_in": [
+          "fantrax_06fxv",
+          "fantrax_0666p"
+        ],
+        "assets_out": [],
+        "faab_cost": 0,
+        "week_or_gw": null,
+        "transaction_dt": "2025-08-15T03:01:25.586111"
+      },
+      {
+        "transaction_id": "fantrax_34vu1k04me83oatx",
+        "platform": "fantrax",
+        "league_id": "hqtk2s6lme3q539t",
+        "team_id": "fantrax_im53tmcdme3q53a6",
+        "transaction_type": "transaction",
+        "assets_in": [
+          "fantrax_05gcp",
+          "fantrax_04hk9"
+        ],
+        "assets_out": [],
+        "faab_cost": 0,
+        "week_or_gw": null,
+        "transaction_dt": "2025-08-15T03:01:25.586157"
+      },
+      {
+        "transaction_id": "fantrax_l8qv9biqme7gljxg",
+        "platform": "fantrax",
+        "league_id": "hqtk2s6lme3q539t",
+        "team_id": "fantrax_n8e42echme3q53a6",
+        "transaction_type": "transaction",
+        "assets_in": [
+          "fantrax_05uhs",
+          "fantrax_04lnu"
+        ],
+        "assets_out": [],
+        "faab_cost": 0,
+        "week_or_gw": null,
+        "transaction_dt": "2025-08-15T03:01:25.586210"
+      },
+      {
+        "transaction_id": "fantrax_hhgefmn5me78q1qb",
+        "platform": "fantrax",
+        "league_id": "hqtk2s6lme3q539t",
+        "team_id": "fantrax_7kbgdj5gme3q53a6",
+        "transaction_type": "transaction",
+        "assets_in": [
+          "fantrax_06p5s",
+          "fantrax_03dx3"
+        ],
+        "assets_out": [],
+        "faab_cost": 0,
+        "week_or_gw": null,
+        "transaction_dt": "2025-08-15T03:01:25.586268"
+      },
+      {
+        "transaction_id": "fantrax_ft2wc1tdme6mlcep",
+        "platform": "fantrax",
+        "league_id": "hqtk2s6lme3q539t",
+        "team_id": "fantrax_1wvfocjwme5i5c8d",
+        "transaction_type": "transaction",
+        "assets_in": [
+          "fantrax_06cmu",
+          "fantrax_06fuw"
+        ],
+        "assets_out": [],
+        "faab_cost": 0,
+        "week_or_gw": null,
+        "transaction_dt": "2025-08-15T03:01:25.586324"
+      }
+    ],
+    "rosters": [
+      {
+        "team_id": "fantrax_espjbqdame3q53a7",
+        "week": 1,
+        "roster_ids": [
+          "fantrax_032f9",
+          "fantrax_03frx",
+          "fantrax_05nzu",
+          "fantrax_05n07",
+          "fantrax_04tig",
+          "fantrax_06clt",
+          "fantrax_04qfq",
+          "fantrax_04y92",
+          "fantrax_05r8o",
+          "fantrax_06v02",
+          "fantrax_06mow",
+          "fantrax_052ca",
+          "fantrax_068yc",
+          "fantrax_04spw",
+          "fantrax_06fxe",
+          "fantrax_062dt"
+        ],
+        "starters": [
+          "fantrax_032f9",
+          "fantrax_03frx",
+          "fantrax_05nzu",
+          "fantrax_05n07",
+          "fantrax_04tig",
+          "fantrax_06clt",
+          "fantrax_04qfq",
+          "fantrax_04y92",
+          "fantrax_05r8o",
+          "fantrax_06v02",
+          "fantrax_06mow"
+        ],
+        "bench": [
+          "fantrax_052ca",
+          "fantrax_068yc",
+          "fantrax_04spw",
+          "fantrax_06fxe",
+          "fantrax_062dt"
+        ],
+        "snapshot_dt": "2025-08-15 03:01:25.689219"
+      },
+      {
+        "team_id": "fantrax_7kbgdj5gme3q53a6",
+        "week": 1,
+        "roster_ids": [
+          "fantrax_04mr4",
+          "fantrax_05os4",
+          "fantrax_06mw0",
+          "fantrax_06mx0",
+          "fantrax_0687c",
+          "fantrax_063q8",
+          "fantrax_038ze",
+          "fantrax_03yr0",
+          "fantrax_06rma",
+          "fantrax_04tsb",
+          "fantrax_06zxy",
+          "fantrax_06p4j",
+          "fantrax_06ezb",
+          "fantrax_06p5s",
+          "fantrax_06zbx",
+          "fantrax_06cm1"
+        ],
+        "starters": [
+          "fantrax_04mr4",
+          "fantrax_05os4",
+          "fantrax_06mw0",
+          "fantrax_06mx0",
+          "fantrax_0687c",
+          "fantrax_063q8",
+          "fantrax_038ze",
+          "fantrax_03yr0",
+          "fantrax_06rma",
+          "fantrax_04tsb",
+          "fantrax_06zxy"
+        ],
+        "bench": [
+          "fantrax_06p4j",
+          "fantrax_06ezb",
+          "fantrax_06p5s",
+          "fantrax_06zbx",
+          "fantrax_06cm1"
+        ],
+        "snapshot_dt": "2025-08-15 03:01:25.788180"
+      },
+      {
+        "team_id": "fantrax_1wvfocjwme5i5c8d",
+        "week": 1,
+        "roster_ids": [
+          "fantrax_06cmu",
+          "fantrax_05w9i",
+          "fantrax_06p4k",
+          "fantrax_063zi",
+          "fantrax_06crm",
+          "fantrax_04abn",
+          "fantrax_02lm7",
+          "fantrax_05uht",
+          "fantrax_06mpp",
+          "fantrax_06y9n",
+          "fantrax_03fgo",
+          "fantrax_02lp9",
+          "fantrax_060wh",
+          "fantrax_03jly",
+          "fantrax_06pib",
+          "fantrax_0646f"
+        ],
+        "starters": [
+          "fantrax_06cmu",
+          "fantrax_05w9i",
+          "fantrax_06p4k",
+          "fantrax_063zi",
+          "fantrax_06crm",
+          "fantrax_04abn",
+          "fantrax_02lm7",
+          "fantrax_05uht",
+          "fantrax_06mpp",
+          "fantrax_06y9n",
+          "fantrax_03fgo"
+        ],
+        "bench": [
+          "fantrax_02lp9",
+          "fantrax_060wh",
+          "fantrax_03jly",
+          "fantrax_06pib",
+          "fantrax_0646f"
+        ],
+        "snapshot_dt": "2025-08-15 03:01:25.885306"
+      },
+      {
+        "team_id": "fantrax_p1l3e5qhme3q53a7",
+        "week": 1,
+        "roster_ids": [
+          "fantrax_05udg",
+          "fantrax_06do9",
+          "fantrax_05s08",
+          "fantrax_05a6e",
+          "fantrax_052h5",
+          "fantrax_067ys",
+          "fantrax_068yd",
+          "fantrax_05l8q",
+          "fantrax_04yo7",
+          "fantrax_06p6j",
+          "fantrax_02m5b",
+          "fantrax_05opl",
+          "fantrax_06clz",
+          "fantrax_062p3",
+          "fantrax_06yxe",
+          "fantrax_04ge7"
+        ],
+        "starters": [
+          "fantrax_05udg",
+          "fantrax_06do9",
+          "fantrax_05s08",
+          "fantrax_05a6e",
+          "fantrax_052h5",
+          "fantrax_067ys",
+          "fantrax_068yd",
+          "fantrax_05l8q",
+          "fantrax_04yo7",
+          "fantrax_06p6j",
+          "fantrax_02m5b"
+        ],
+        "bench": [
+          "fantrax_05opl",
+          "fantrax_06clz",
+          "fantrax_062p3",
+          "fantrax_06yxe",
+          "fantrax_04ge7"
+        ],
+        "snapshot_dt": "2025-08-15 03:01:25.979792"
+      },
+      {
+        "team_id": "fantrax_07hzge2ame3x5zg1",
+        "week": 1,
+        "roster_ids": [
+          "fantrax_04sjt",
+          "fantrax_05u1m",
+          "fantrax_03rzp",
+          "fantrax_05uoc",
+          "fantrax_05r34",
+          "fantrax_04abb",
+          "fantrax_068lx",
+          "fantrax_06cmm",
+          "fantrax_06fvn",
+          "fantrax_05o6h",
+          "fantrax_068y0",
+          "fantrax_04yey",
+          "fantrax_0635j",
+          "fantrax_05gcc",
+          "fantrax_04qfm",
+          "fantrax_05rl4"
+        ],
+        "starters": [
+          "fantrax_04sjt",
+          "fantrax_05u1m",
+          "fantrax_03rzp",
+          "fantrax_05uoc",
+          "fantrax_05r34",
+          "fantrax_04abb",
+          "fantrax_068lx",
+          "fantrax_06cmm",
+          "fantrax_06fvn",
+          "fantrax_05o6h",
+          "fantrax_068y0"
+        ],
+        "bench": [
+          "fantrax_04yey",
+          "fantrax_0635j",
+          "fantrax_05gcc",
+          "fantrax_04qfm",
+          "fantrax_05rl4"
+        ],
+        "snapshot_dt": "2025-08-15 03:01:26.083061"
+      },
+      {
+        "team_id": "fantrax_n8e42echme3q53a6",
+        "week": 1,
+        "roster_ids": [
+          "fantrax_05oef",
+          "fantrax_02lsa",
+          "fantrax_06rlj",
+          "fantrax_06v05",
+          "fantrax_06fwi",
+          "fantrax_05rb8",
+          "fantrax_04p0d",
+          "fantrax_05748",
+          "fantrax_044w8",
+          "fantrax_06zbz",
+          "fantrax_061vq",
+          "fantrax_05oeh",
+          "fantrax_0626q",
+          "fantrax_05ye7",
+          "fantrax_05uhs",
+          "fantrax_04io4"
+        ],
+        "starters": [
+          "fantrax_05oef",
+          "fantrax_02lsa",
+          "fantrax_06rlj",
+          "fantrax_06v05",
+          "fantrax_06fwi",
+          "fantrax_05rb8",
+          "fantrax_04p0d",
+          "fantrax_05748",
+          "fantrax_044w8",
+          "fantrax_06zbz",
+          "fantrax_061vq"
+        ],
+        "bench": [
+          "fantrax_05oeh",
+          "fantrax_0626q",
+          "fantrax_05ye7",
+          "fantrax_05uhs",
+          "fantrax_04io4"
+        ],
+        "snapshot_dt": "2025-08-15 03:01:26.178922"
+      },
+      {
+        "team_id": "fantrax_iw7hcbixme3q53a6",
+        "week": 1,
+        "roster_ids": [
+          "fantrax_05oz3",
+          "fantrax_04fk5",
+          "fantrax_063y7",
+          "fantrax_062x7",
+          "fantrax_04adp",
+          "fantrax_06v07",
+          "fantrax_06fv8",
+          "fantrax_063hu",
+          "fantrax_0435m",
+          "fantrax_05ogb",
+          "fantrax_04mi4",
+          "fantrax_05g2o",
+          "fantrax_03gu5",
+          "fantrax_051k3",
+          "fantrax_06exb",
+          "fantrax_03r8x"
+        ],
+        "starters": [
+          "fantrax_05oz3",
+          "fantrax_063y7",
+          "fantrax_062x7",
+          "fantrax_04adp",
+          "fantrax_06v07",
+          "fantrax_06fv8",
+          "fantrax_063hu",
+          "fantrax_0435m",
+          "fantrax_05ogb",
+          "fantrax_04mi4",
+          "fantrax_05g2o"
+        ],
+        "bench": [
+          "fantrax_04fk5",
+          "fantrax_03gu5",
+          "fantrax_051k3",
+          "fantrax_06exb",
+          "fantrax_03r8x"
+        ],
+        "snapshot_dt": "2025-08-15 03:01:26.279334"
+      },
+      {
+        "team_id": "fantrax_8er1hm7dme3q53a7",
+        "week": 1,
+        "roster_ids": [
+          "fantrax_05tqx",
+          "fantrax_06rgg",
+          "fantrax_06jgi",
+          "fantrax_062ts",
+          "fantrax_0427d",
+          "fantrax_05opj",
+          "fantrax_05gcr",
+          "fantrax_04agz",
+          "fantrax_0639x",
+          "fantrax_061vk",
+          "fantrax_05ocl",
+          "fantrax_06zce",
+          "fantrax_02oq8",
+          "fantrax_06zwj",
+          "fantrax_06mn0",
+          "fantrax_06y9o"
+        ],
+        "starters": [
+          "fantrax_05tqx",
+          "fantrax_06rgg",
+          "fantrax_06jgi",
+          "fantrax_062ts",
+          "fantrax_0427d",
+          "fantrax_05opj",
+          "fantrax_05gcr",
+          "fantrax_04agz",
+          "fantrax_0639x",
+          "fantrax_061vk",
+          "fantrax_05ocl"
+        ],
+        "bench": [
+          "fantrax_06zce",
+          "fantrax_02oq8",
+          "fantrax_06zwj",
+          "fantrax_06mn0",
+          "fantrax_06y9o"
+        ],
+        "snapshot_dt": "2025-08-15 03:01:26.379177"
+      },
+      {
+        "team_id": "fantrax_im53tmcdme3q53a6",
+        "week": 1,
+        "roster_ids": [
+          "fantrax_045ob",
+          "fantrax_06ex4",
+          "fantrax_066sd",
+          "fantrax_06fwz",
+          "fantrax_05nt6",
+          "fantrax_04spq",
+          "fantrax_0522h",
+          "fantrax_068n8",
+          "fantrax_046c5",
+          "fantrax_04qrc",
+          "fantrax_05uor",
+          "fantrax_04qfz",
+          "fantrax_05omu",
+          "fantrax_05gcp",
+          "fantrax_05oig",
+          "fantrax_02lnx"
+        ],
+        "starters": [
+          "fantrax_045ob",
+          "fantrax_06ex4",
+          "fantrax_066sd",
+          "fantrax_06fwz",
+          "fantrax_05nt6",
+          "fantrax_04spq",
+          "fantrax_0522h",
+          "fantrax_068n8",
+          "fantrax_046c5",
+          "fantrax_04qrc",
+          "fantrax_05uor"
+        ],
+        "bench": [
+          "fantrax_04qfz",
+          "fantrax_05omu",
+          "fantrax_05gcp",
+          "fantrax_05oig",
+          "fantrax_02lnx"
+        ],
+        "snapshot_dt": "2025-08-15 03:01:26.474532"
+      },
+      {
+        "team_id": "fantrax_p5mbfalzme3q53a6",
+        "week": 1,
+        "roster_ids": [
+          "fantrax_06cmb",
+          "fantrax_05y9n",
+          "fantrax_05u7f",
+          "fantrax_052cb",
+          "fantrax_04mdn",
+          "fantrax_05r94",
+          "fantrax_06mvz",
+          "fantrax_06v21",
+          "fantrax_06o2t",
+          "fantrax_06zna",
+          "fantrax_056iy",
+          "fantrax_06v0g",
+          "fantrax_05ojf",
+          "fantrax_05w7t",
+          "fantrax_03rxs",
+          "fantrax_06v12"
+        ],
+        "starters": [
+          "fantrax_06cmb",
+          "fantrax_05y9n",
+          "fantrax_05u7f",
+          "fantrax_052cb",
+          "fantrax_04mdn",
+          "fantrax_05r94",
+          "fantrax_06mvz",
+          "fantrax_06v21",
+          "fantrax_06o2t",
+          "fantrax_06zna",
+          "fantrax_056iy"
+        ],
+        "bench": [
+          "fantrax_06v0g",
+          "fantrax_05ojf",
+          "fantrax_05w7t",
+          "fantrax_03rxs",
+          "fantrax_06v12"
+        ],
+        "snapshot_dt": "2025-08-15 03:01:26.564340"
+      },
+      {
+        "team_id": "fantrax_2cprsbg4me3qrxny",
+        "week": 1,
+        "roster_ids": [
+          "fantrax_04f6h",
+          "fantrax_05l27",
+          "fantrax_06pia",
+          "fantrax_06uyc",
+          "fantrax_0554i",
+          "fantrax_06c6g",
+          "fantrax_04sat",
+          "fantrax_06cms",
+          "fantrax_067yv",
+          "fantrax_05trb",
+          "fantrax_06rf9",
+          "fantrax_04tm0",
+          "fantrax_05n3v",
+          "fantrax_05oh0",
+          "fantrax_05uns",
+          "fantrax_05ylx"
+        ],
+        "starters": [
+          "fantrax_04f6h",
+          "fantrax_05l27",
+          "fantrax_06pia",
+          "fantrax_06uyc",
+          "fantrax_0554i",
+          "fantrax_06c6g",
+          "fantrax_04sat",
+          "fantrax_06cms",
+          "fantrax_067yv",
+          "fantrax_05trb",
+          "fantrax_06rf9"
+        ],
+        "bench": [
+          "fantrax_04tm0",
+          "fantrax_05n3v",
+          "fantrax_05oh0",
+          "fantrax_05uns",
+          "fantrax_05ylx"
+        ],
+        "snapshot_dt": "2025-08-15 03:01:26.660140"
+      },
+      {
+        "team_id": "fantrax_p52s59w6me3q53a6",
+        "week": 1,
+        "roster_ids": [
+          "fantrax_04yme",
+          "fantrax_06y9m",
+          "fantrax_051k7",
+          "fantrax_06dmj",
+          "fantrax_06ymu",
+          "fantrax_06fup",
+          "fantrax_06v0p",
+          "fantrax_05r9b",
+          "fantrax_06y9z",
+          "fantrax_06ybp",
+          "fantrax_0689w",
+          "fantrax_05o8o",
+          "fantrax_05yct",
+          "fantrax_04fk6",
+          "fantrax_06fhy",
+          "fantrax_06rm8"
+        ],
+        "starters": [
+          "fantrax_04yme",
+          "fantrax_06y9m",
+          "fantrax_051k7",
+          "fantrax_06dmj",
+          "fantrax_06ymu",
+          "fantrax_06fup",
+          "fantrax_06v0p",
+          "fantrax_05r9b",
+          "fantrax_06y9z",
+          "fantrax_06ybp",
+          "fantrax_0689w"
+        ],
+        "bench": [
+          "fantrax_05o8o",
+          "fantrax_05yct",
+          "fantrax_04fk6",
+          "fantrax_06fhy",
+          "fantrax_06rm8"
+        ],
+        "snapshot_dt": "2025-08-15 03:01:26.763361"
+      },
+      {
+        "team_id": "fantrax_wsojuy8zme3q53a7",
+        "week": 1,
+        "roster_ids": [
+          "fantrax_03yww",
+          "fantrax_05ybq",
+          "fantrax_063e7",
+          "fantrax_03vlj",
+          "fantrax_061vp",
+          "fantrax_068ym",
+          "fantrax_04qr9",
+          "fantrax_03am7",
+          "fantrax_03aqp",
+          "fantrax_067zv",
+          "fantrax_03u2b",
+          "fantrax_050jq",
+          "fantrax_0558w",
+          "fantrax_06fxv",
+          "fantrax_0524k",
+          "fantrax_064a0"
+        ],
+        "starters": [
+          "fantrax_03yww",
+          "fantrax_05ybq",
+          "fantrax_063e7",
+          "fantrax_03vlj",
+          "fantrax_061vp",
+          "fantrax_068ym",
+          "fantrax_04qr9",
+          "fantrax_03am7",
+          "fantrax_03aqp",
+          "fantrax_067zv",
+          "fantrax_03u2b"
+        ],
+        "bench": [
+          "fantrax_050jq",
+          "fantrax_0558w",
+          "fantrax_06fxv",
+          "fantrax_0524k",
+          "fantrax_064a0"
+        ],
+        "snapshot_dt": "2025-08-15 03:01:26.849172"
+      },
+      {
+        "team_id": "fantrax_5ymhim47me3q53a6",
+        "week": 1,
+        "roster_ids": [
+          "fantrax_04qor",
+          "fantrax_044ei",
+          "fantrax_06phe",
+          "fantrax_05akv",
+          "fantrax_04e1e",
+          "fantrax_05ylj",
+          "fantrax_0647t",
+          "fantrax_062ci",
+          "fantrax_06v06",
+          "fantrax_06jgs",
+          "fantrax_061ya",
+          "fantrax_067yz",
+          "fantrax_06nu7",
+          "fantrax_05o4b",
+          "fantrax_051k0",
+          "fantrax_061vn"
+        ],
+        "starters": [
+          "fantrax_04qor",
+          "fantrax_06phe",
+          "fantrax_05akv",
+          "fantrax_04e1e",
+          "fantrax_05ylj",
+          "fantrax_0647t",
+          "fantrax_062ci",
+          "fantrax_06v06",
+          "fantrax_06jgs",
+          "fantrax_061ya",
+          "fantrax_067yz"
+        ],
+        "bench": [
+          "fantrax_044ei",
+          "fantrax_06nu7",
+          "fantrax_05o4b",
+          "fantrax_051k0",
+          "fantrax_061vn"
+        ],
+        "snapshot_dt": "2025-08-15 03:01:26.946456"
+      }
+    ],
+    "fpl_players": 685,
+    "collection_date": "2025-08-14T22:01:27.796260"
+  },
+  "historical_data": {
+    "last_season_actual_scores": {
+      "file_path": "data/raw/Last Season Actual Scores.csv",
+      "rows": 680,
+      "columns": [
+        "Player",
+        "Team",
+        "Position",
+        "RkOv",
+        "Status",
+        "FPts",
+        "FP/G",
+        "%Drafted",
+        "ADP"
+      ],
+      "sample_data": [
+        {
+          "Player": "Mohamed Salah",
+          "Team": "LIV",
+          "Position": "F",
+          "RkOv": 1,
+          "Status": "VIBEZ",
+          "FPts": 739.5,
+          "FP/G": 19.46,
+          "%Drafted": "100",
+          "ADP": "1.9"
+        },
+        {
+          "Player": "Bryan Mbeumo",
+          "Team": "MUN",
+          "Position": "F",
+          "RkOv": 2,
+          "Status": "thayirsa",
+          "FPts": 603.5,
+          "FP/G": 15.88,
+          "%Drafted": "100",
+          "ADP": "12.1"
+        },
+        {
+          "Player": "Cole Palmer",
+          "Team": "CHE",
+          "Position": "M",
+          "RkOv": 3,
+          "Status": "KNS",
+          "FPts": 589.5,
+          "FP/G": 15.93,
+          "%Drafted": "100",
+          "ADP": "2.6"
+        }
+      ]
+    },
+    "draft_results": {
+      "file_path": "data/raw/Draft Results.csv",
+      "rows": 224,
+      "columns": [
+        "Round",
+        "Pick",
+        "Ov Pick",
+        "Pos",
+        "Player",
+        "Team",
+        "Fantasy Team"
+      ],
+      "sample_data": [
+        {
+          "Round": 1,
+          "Pick": 1,
+          "Ov Pick": 1,
+          "Pos": "F",
+          "Player": "Mohamed Salah Ghaly",
+          "Team": "LIV",
+          "Fantasy Team": "Vibezz Football"
+        },
+        {
+          "Round": 1,
+          "Pick": 2,
+          "Ov Pick": 2,
+          "Pos": "M",
+          "Player": "Cole Palmer",
+          "Team": "CHE",
+          "Fantasy Team": "Kiseki No Sedai"
+        },
+        {
+          "Round": 1,
+          "Pick": 3,
+          "Ov Pick": 3,
+          "Pos": "F",
+          "Player": "Erling Haaland",
+          "Team": "MCI",
+          "Fantasy Team": "mBapa FC"
+        }
+      ]
+    },
+    "team_report": {
+      "file_path": "data/processed/team_report.csv",
+      "rows": 14,
+      "columns": [
+        "Fantasy Team",
+        "Picks",
+        "VOE_Total",
+        "VOE_Avg",
+        "Proj_FPts_Team",
+        "FPts_2425_Team",
+        "MaxStackSize",
+        "MeanStackSize",
+        "%D",
+        "%F",
+        "%G",
+        "%M"
+      ],
+      "sample_data": [
+        {
+          "Fantasy Team": "Hopeless FC",
+          "Picks": 16,
+          "VOE_Total": -1201.0,
+          "VOE_Avg": -75.0625,
+          "Proj_FPts_Team": 3681.25,
+          "FPts_2425_Team": 3278.5,
+          "MaxStackSize": 2,
+          "MeanStackSize": 1.3333333333333333,
+          "%D": 0.3125,
+          "%F": 0.1875,
+          "%G": 0.0625,
+          "%M": 0.4375
+        },
+        {
+          "Fantasy Team": "HospitalFC",
+          "Picks": 16,
+          "VOE_Total": -296.1,
+          "VOE_Avg": -19.74,
+          "Proj_FPts_Team": 3264.75,
+          "FPts_2425_Team": 2377.5,
+          "MaxStackSize": 3,
+          "MeanStackSize": 1.2307692307692308,
+          "%D": 0.375,
+          "%F": 0.1875,
+          "%G": 0.0625,
+          "%M": 0.375
+        },
+        {
+          "Fantasy Team": "JellyfishDoctor",
+          "Picks": 16,
+          "VOE_Total": -270.79999999999995,
+          "VOE_Avg": -16.924999999999997,
+          "Proj_FPts_Team": 3045.5,
+          "FPts_2425_Team": 2794.5,
+          "MaxStackSize": 3,
+          "MeanStackSize": 1.6,
+          "%D": 0.3125,
+          "%F": 0.1875,
+          "%G": 0.0625,
+          "%M": 0.4375
+        }
+      ]
+    }
+  },
+  "draft_analysis": {
+    "draft_loaded": true,
+    "total_picks": 224,
+    "draft_data": [
+      {
+        "Round": 1,
+        "Pick": 1,
+        "Ov Pick": 1,
+        "Pos": "F",
+        "Player": "Mohamed Salah Ghaly",
+        "Team": "LIV",
+        "Fantasy Team": "Vibezz Football"
+      },
+      {
+        "Round": 1,
+        "Pick": 2,
+        "Ov Pick": 2,
+        "Pos": "M",
+        "Player": "Cole Palmer",
+        "Team": "CHE",
+        "Fantasy Team": "Kiseki No Sedai"
+      },
+      {
+        "Round": 1,
+        "Pick": 3,
+        "Ov Pick": 3,
+        "Pos": "F",
+        "Player": "Erling Haaland",
+        "Team": "MCI",
+        "Fantasy Team": "mBapa FC"
+      },
+      {
+        "Round": 1,
+        "Pick": 4,
+        "Ov Pick": 4,
+        "Pos": "M",
+        "Player": "Bukayo Saka",
+        "Team": "ARS",
+        "Fantasy Team": "Hopeless FC"
+      },
+      {
+        "Round": 1,
+        "Pick": 5,
+        "Ov Pick": 5,
+        "Pos": "M",
+        "Player": "Florian Wirtz",
+        "Team": "LIV",
+        "Fantasy Team": "Team Rishwanth"
+      },
+      {
+        "Round": 1,
+        "Pick": 6,
+        "Ov Pick": 6,
+        "Pos": "F",
+        "Player": "Alexander Isak",
+        "Team": "NEW",
+        "Fantasy Team": "JellyfishDoctor"
+      },
+      {
+        "Round": 1,
+        "Pick": 7,
+        "Ov Pick": 7,
+        "Pos": "F",
+        "Player": "Viktor Gyokeres",
+        "Team": "ARS",
+        "Fantasy Team": "HospitalFC"
+      },
+      {
+        "Round": 1,
+        "Pick": 8,
+        "Ov Pick": 8,
+        "Pos": "M",
+        "Player": "Bruno Miguel Borges Fernandes",
+        "Team": "MUN",
+        "Fantasy Team": "Sheikhbabu FC"
+      },
+      {
+        "Round": 1,
+        "Pick": 9,
+        "Ov Pick": 9,
+        "Pos": "F",
+        "Player": "Joao Pedro Junqueira de Jesus",
+        "Team": "CHE",
+        "Fantasy Team": "Rice Rice Baby"
+      },
+      {
+        "Round": 1,
+        "Pick": 10,
+        "Ov Pick": 10,
+        "Pos": "F",
+        "Player": "Matheus Santos Carneiro Da Cunha",
+        "Team": "MUN",
+        "Fantasy Team": "Victor-y Road"
+      },
+      {
+        "Round": 1,
+        "Pick": 11,
+        "Ov Pick": 11,
+        "Pos": "F",
+        "Player": "Jarrod Bowen",
+        "Team": "WHU",
+        "Fantasy Team": "Team m00d3y3"
+      },
+      {
+        "Round": 1,
+        "Pick": 12,
+        "Ov Pick": 12,
+        "Pos": "F",
+        "Player": "Omar Khaled Mohamed Abd Elsala Marmoush",
+        "Team": "MCI",
+        "Fantasy Team": "therealthayirsadam"
+      },
+      {
+        "Round": 1,
+        "Pick": 13,
+        "Ov Pick": 13,
+        "Pos": "F",
+        "Player": "Antoine Semenyo",
+        "Team": "BOU",
+        "Fantasy Team": "Mabi02"
+      },
+      {
+        "Round": 1,
+        "Pick": 14,
+        "Ov Pick": 14,
+        "Pos": "M",
+        "Player": "Martin Odegaard",
+        "Team": "ARS",
+        "Fantasy Team": "trueblueshash"
+      },
+      {
+        "Round": 2,
+        "Pick": 1,
+        "Ov Pick": 15,
+        "Pos": "M",
+        "Player": "Jeremy Doku",
+        "Team": "MCI",
+        "Fantasy Team": "trueblueshash"
+      },
+      {
+        "Round": 2,
+        "Pick": 2,
+        "Ov Pick": 16,
+        "Pos": "M",
+        "Player": "Amad Diallo",
+        "Team": "MUN",
+        "Fantasy Team": "Mabi02"
+      },
+      {
+        "Round": 2,
+        "Pick": 3,
+        "Ov Pick": 17,
+        "Pos": "F",
+        "Player": "Bryan Mbeumo",
+        "Team": "MUN",
+        "Fantasy Team": "therealthayirsadam"
+      },
+      {
+        "Round": 2,
+        "Pick": 4,
+        "Ov Pick": 18,
+        "Pos": "M",
+        "Player": "Eberechi Eze",
+        "Team": "CRY",
+        "Fantasy Team": "Team m00d3y3"
+      },
+      {
+        "Round": 2,
+        "Pick": 5,
+        "Ov Pick": 19,
+        "Pos": "M",
+        "Player": "Morgan Rogers",
+        "Team": "AVL",
+        "Fantasy Team": "JellyfishDoctor"
+      },
+      {
+        "Round": 2,
+        "Pick": 6,
+        "Ov Pick": 20,
+        "Pos": "M",
+        "Player": "Mohammed Kudus",
+        "Team": "TOT",
+        "Fantasy Team": "Rice Rice Baby"
+      },
+      {
+        "Round": 2,
+        "Pick": 7,
+        "Ov Pick": 21,
+        "Pos": "F",
+        "Player": "Ollie Watkins",
+        "Team": "AVL",
+        "Fantasy Team": "Sheikhbabu FC"
+      },
+      {
+        "Round": 2,
+        "Pick": 8,
+        "Ov Pick": 22,
+        "Pos": "F",
+        "Player": "Benjamin Sesko",
+        "Team": "MUN",
+        "Fantasy Team": "HospitalFC"
+      },
+      {
+        "Round": 2,
+        "Pick": 9,
+        "Ov Pick": 23,
+        "Pos": "M",
+        "Player": "Kaoru Mitoma",
+        "Team": "BHA",
+        "Fantasy Team": "Victor-y Road"
+      },
+      {
+        "Round": 2,
+        "Pick": 10,
+        "Ov Pick": 24,
+        "Pos": "M",
+        "Player": "Anthony Gordon",
+        "Team": "NEW",
+        "Fantasy Team": "Team Rishwanth"
+      },
+      {
+        "Round": 2,
+        "Pick": 11,
+        "Ov Pick": 25,
+        "Pos": "D",
+        "Player": "Pedro Porro",
+        "Team": "TOT",
+        "Fantasy Team": "Hopeless FC"
+      },
+      {
+        "Round": 2,
+        "Pick": 12,
+        "Ov Pick": 26,
+        "Pos": "F",
+        "Player": "Hugo Ekitik\u00e9",
+        "Team": "LIV",
+        "Fantasy Team": "mBapa FC"
+      },
+      {
+        "Round": 2,
+        "Pick": 13,
+        "Ov Pick": 27,
+        "Pos": "D",
+        "Player": "Milos Kerkez",
+        "Team": "LIV",
+        "Fantasy Team": "Kiseki No Sedai"
+      },
+      {
+        "Round": 2,
+        "Pick": 14,
+        "Ov Pick": 28,
+        "Pos": "M",
+        "Player": "Morgan Gibbs-White",
+        "Team": "NOT",
+        "Fantasy Team": "Vibezz Football"
+      },
+      {
+        "Round": 3,
+        "Pick": 1,
+        "Ov Pick": 29,
+        "Pos": "M",
+        "Player": "Enzo Fernandez",
+        "Team": "CHE",
+        "Fantasy Team": "Vibezz Football"
+      },
+      {
+        "Round": 3,
+        "Pick": 2,
+        "Ov Pick": 30,
+        "Pos": "F",
+        "Player": "Chris Wood",
+        "Team": "NOT",
+        "Fantasy Team": "Kiseki No Sedai"
+      },
+      {
+        "Round": 3,
+        "Pick": 3,
+        "Ov Pick": 31,
+        "Pos": "D",
+        "Player": "Jeremie Frimpong",
+        "Team": "LIV",
+        "Fantasy Team": "mBapa FC"
+      },
+      {
+        "Round": 3,
+        "Pick": 4,
+        "Ov Pick": 32,
+        "Pos": "F",
+        "Player": "Jean-Philippe Mateta",
+        "Team": "CRY",
+        "Fantasy Team": "Hopeless FC"
+      },
+      {
+        "Round": 3,
+        "Pick": 5,
+        "Ov Pick": 33,
+        "Pos": "F",
+        "Player": "Pedro Lomba Neto",
+        "Team": "CHE",
+        "Fantasy Team": "Team Rishwanth"
+      },
+      {
+        "Round": 3,
+        "Pick": 6,
+        "Ov Pick": 34,
+        "Pos": "M",
+        "Player": "Tijjani Reijnders",
+        "Team": "MCI",
+        "Fantasy Team": "Victor-y Road"
+      },
+      {
+        "Round": 3,
+        "Pick": 7,
+        "Ov Pick": 35,
+        "Pos": "D",
+        "Player": "Rayan Ait-Nouri",
+        "Team": "MCI",
+        "Fantasy Team": "HospitalFC"
+      },
+      {
+        "Round": 3,
+        "Pick": 8,
+        "Ov Pick": 36,
+        "Pos": "D",
+        "Player": "Daniel Munoz",
+        "Team": "CRY",
+        "Fantasy Team": "Sheikhbabu FC"
+      },
+      {
+        "Round": 3,
+        "Pick": 9,
+        "Ov Pick": 37,
+        "Pos": "F",
+        "Player": "Anthony Elanga",
+        "Team": "NEW",
+        "Fantasy Team": "Rice Rice Baby"
+      },
+      {
+        "Round": 3,
+        "Pick": 10,
+        "Ov Pick": 38,
+        "Pos": "D",
+        "Player": "Marc Cucurella",
+        "Team": "CHE",
+        "Fantasy Team": "JellyfishDoctor"
+      },
+      {
+        "Round": 3,
+        "Pick": 11,
+        "Ov Pick": 39,
+        "Pos": "F",
+        "Player": "Yoane Wissa",
+        "Team": "BRF",
+        "Fantasy Team": "Team m00d3y3"
+      },
+      {
+        "Round": 3,
+        "Pick": 12,
+        "Ov Pick": 40,
+        "Pos": "M",
+        "Player": "Yankuba Minteh",
+        "Team": "BHA",
+        "Fantasy Team": "therealthayirsadam"
+      },
+      {
+        "Round": 3,
+        "Pick": 13,
+        "Ov Pick": 41,
+        "Pos": "M",
+        "Player": "Phil Foden",
+        "Team": "MCI",
+        "Fantasy Team": "Mabi02"
+      },
+      {
+        "Round": 3,
+        "Pick": 14,
+        "Ov Pick": 42,
+        "Pos": "M",
+        "Player": "Martin Zubimendi",
+        "Team": "ARS",
+        "Fantasy Team": "trueblueshash"
+      },
+      {
+        "Round": 4,
+        "Pick": 1,
+        "Ov Pick": 43,
+        "Pos": "D",
+        "Player": "Maxim De Cuyper",
+        "Team": "BHA",
+        "Fantasy Team": "trueblueshash"
+      },
+      {
+        "Round": 4,
+        "Pick": 2,
+        "Ov Pick": 44,
+        "Pos": "D",
+        "Player": "Antonee Robinson",
+        "Team": "FUL",
+        "Fantasy Team": "Mabi02"
+      },
+      {
+        "Round": 4,
+        "Pick": 3,
+        "Ov Pick": 45,
+        "Pos": "F",
+        "Player": "Cody Gakpo",
+        "Team": "LIV",
+        "Fantasy Team": "therealthayirsadam"
+      },
+      {
+        "Round": 4,
+        "Pick": 4,
+        "Ov Pick": 46,
+        "Pos": "D",
+        "Player": "Josko Gvardiol",
+        "Team": "MCI",
+        "Fantasy Team": "Team m00d3y3"
+      },
+      {
+        "Round": 4,
+        "Pick": 5,
+        "Ov Pick": 47,
+        "Pos": "F",
+        "Player": "Dominic Solanke",
+        "Team": "TOT",
+        "Fantasy Team": "JellyfishDoctor"
+      },
+      {
+        "Round": 4,
+        "Pick": 6,
+        "Ov Pick": 48,
+        "Pos": "F",
+        "Player": "Callum Hudson-Odoi",
+        "Team": "NOT",
+        "Fantasy Team": "Rice Rice Baby"
+      },
+      {
+        "Round": 4,
+        "Pick": 7,
+        "Ov Pick": 49,
+        "Pos": "M",
+        "Player": "Declan Rice",
+        "Team": "ARS",
+        "Fantasy Team": "Sheikhbabu FC"
+      },
+      {
+        "Round": 4,
+        "Pick": 8,
+        "Ov Pick": 50,
+        "Pos": "M",
+        "Player": "Alex Iwobi",
+        "Team": "FUL",
+        "Fantasy Team": "HospitalFC"
+      },
+      {
+        "Round": 4,
+        "Pick": 9,
+        "Ov Pick": 51,
+        "Pos": "F",
+        "Player": "Brennan Johnson",
+        "Team": "TOT",
+        "Fantasy Team": "Victor-y Road"
+      },
+      {
+        "Round": 4,
+        "Pick": 10,
+        "Ov Pick": 52,
+        "Pos": "M",
+        "Player": "Savio Moreira de Oliveira",
+        "Team": "MCI",
+        "Fantasy Team": "Team Rishwanth"
+      },
+      {
+        "Round": 4,
+        "Pick": 11,
+        "Ov Pick": 53,
+        "Pos": "M",
+        "Player": "Justin Kluivert",
+        "Team": "BOU",
+        "Fantasy Team": "Hopeless FC"
+      },
+      {
+        "Round": 4,
+        "Pick": 12,
+        "Ov Pick": 54,
+        "Pos": "M",
+        "Player": "Ismaila Sarr",
+        "Team": "CRY",
+        "Fantasy Team": "mBapa FC"
+      },
+      {
+        "Round": 4,
+        "Pick": 13,
+        "Ov Pick": 55,
+        "Pos": "F",
+        "Player": "Francisco Evanilson de Lima Barbosa",
+        "Team": "BOU",
+        "Fantasy Team": "Kiseki No Sedai"
+      },
+      {
+        "Round": 4,
+        "Pick": 14,
+        "Ov Pick": 56,
+        "Pos": "F",
+        "Player": "Kevin Schade",
+        "Team": "BRF",
+        "Fantasy Team": "Vibezz Football"
+      },
+      {
+        "Round": 5,
+        "Pick": 1,
+        "Ov Pick": 57,
+        "Pos": "D",
+        "Player": "Virgil van Dijk",
+        "Team": "LIV",
+        "Fantasy Team": "Vibezz Football"
+      },
+      {
+        "Round": 5,
+        "Pick": 2,
+        "Ov Pick": 58,
+        "Pos": "M",
+        "Player": "Youri Tielemans",
+        "Team": "AVL",
+        "Fantasy Team": "Kiseki No Sedai"
+      },
+      {
+        "Round": 5,
+        "Pick": 3,
+        "Ov Pick": 59,
+        "Pos": "M",
+        "Player": "Dwight McNeil",
+        "Team": "EVE",
+        "Fantasy Team": "mBapa FC"
+      },
+      {
+        "Round": 5,
+        "Pick": 4,
+        "Ov Pick": 60,
+        "Pos": "F",
+        "Player": "Jorgen Strand Larsen",
+        "Team": "WOL",
+        "Fantasy Team": "Hopeless FC"
+      },
+      {
+        "Round": 5,
+        "Pick": 5,
+        "Ov Pick": 61,
+        "Pos": "M",
+        "Player": "Iliman Ndiaye",
+        "Team": "EVE",
+        "Fantasy Team": "Team Rishwanth"
+      },
+      {
+        "Round": 5,
+        "Pick": 6,
+        "Ov Pick": 62,
+        "Pos": "M",
+        "Player": "Bruno Guimaraes Rodriguez Moura",
+        "Team": "NEW",
+        "Fantasy Team": "Victor-y Road"
+      },
+      {
+        "Round": 5,
+        "Pick": 7,
+        "Ov Pick": 63,
+        "Pos": "M",
+        "Player": "Mikkel Damsgaard",
+        "Team": "BRF",
+        "Fantasy Team": "HospitalFC"
+      },
+      {
+        "Round": 5,
+        "Pick": 8,
+        "Ov Pick": 64,
+        "Pos": "D",
+        "Player": "James Tarkowski",
+        "Team": "EVE",
+        "Fantasy Team": "Sheikhbabu FC"
+      },
+      {
+        "Round": 5,
+        "Pick": 9,
+        "Ov Pick": 65,
+        "Pos": "M",
+        "Player": "Rayan Cherki",
+        "Team": "MCI",
+        "Fantasy Team": "Rice Rice Baby"
+      },
+      {
+        "Round": 5,
+        "Pick": 10,
+        "Ov Pick": 66,
+        "Pos": "F",
+        "Player": "Jamie Gittens",
+        "Team": "CHE",
+        "Fantasy Team": "JellyfishDoctor"
+      },
+      {
+        "Round": 5,
+        "Pick": 11,
+        "Ov Pick": 67,
+        "Pos": "M",
+        "Player": "Alexis Mac Allister",
+        "Team": "LIV",
+        "Fantasy Team": "Team m00d3y3"
+      },
+      {
+        "Round": 5,
+        "Pick": 12,
+        "Ov Pick": 68,
+        "Pos": "M",
+        "Player": "Joelinton Cassio Apolinario de Lira",
+        "Team": "NEW",
+        "Fantasy Team": "therealthayirsadam"
+      },
+      {
+        "Round": 5,
+        "Pick": 13,
+        "Ov Pick": 69,
+        "Pos": "M",
+        "Player": "Dominik Szoboszlai",
+        "Team": "LIV",
+        "Fantasy Team": "Mabi02"
+      },
+      {
+        "Round": 5,
+        "Pick": 14,
+        "Ov Pick": 70,
+        "Pos": "F",
+        "Player": "Georginio Rutter",
+        "Team": "BHA",
+        "Fantasy Team": "trueblueshash"
+      },
+      {
+        "Round": 6,
+        "Pick": 1,
+        "Ov Pick": 71,
+        "Pos": "D",
+        "Player": "Reece James",
+        "Team": "CHE",
+        "Fantasy Team": "trueblueshash"
+      },
+      {
+        "Round": 6,
+        "Pick": 2,
+        "Ov Pick": 72,
+        "Pos": "F",
+        "Player": "Kai Havertz",
+        "Team": "ARS",
+        "Fantasy Team": "Mabi02"
+      },
+      {
+        "Round": 6,
+        "Pick": 3,
+        "Ov Pick": 73,
+        "Pos": "M",
+        "Player": "Sandro Tonali",
+        "Team": "NEW",
+        "Fantasy Team": "therealthayirsadam"
+      },
+      {
+        "Round": 6,
+        "Pick": 4,
+        "Ov Pick": 74,
+        "Pos": "F",
+        "Player": "Raul Jimenez",
+        "Team": "FUL",
+        "Fantasy Team": "Team m00d3y3"
+      },
+      {
+        "Round": 6,
+        "Pick": 5,
+        "Ov Pick": 75,
+        "Pos": "D",
+        "Player": "Matheus Luiz Nunes",
+        "Team": "MCI",
+        "Fantasy Team": "JellyfishDoctor"
+      },
+      {
+        "Round": 6,
+        "Pick": 6,
+        "Ov Pick": 76,
+        "Pos": "D",
+        "Player": "Aaron Wan-Bissaka",
+        "Team": "WHU",
+        "Fantasy Team": "Rice Rice Baby"
+      },
+      {
+        "Round": 6,
+        "Pick": 7,
+        "Ov Pick": 77,
+        "Pos": "M",
+        "Player": "Marcus Tavernier",
+        "Team": "BOU",
+        "Fantasy Team": "Sheikhbabu FC"
+      },
+      {
+        "Round": 6,
+        "Pick": 8,
+        "Ov Pick": 78,
+        "Pos": "D",
+        "Player": "Nikola Milenkovic",
+        "Team": "NOT",
+        "Fantasy Team": "HospitalFC"
+      },
+      {
+        "Round": 6,
+        "Pick": 9,
+        "Ov Pick": 79,
+        "Pos": "M",
+        "Player": "Lucas Tolentino Coelho de Lima",
+        "Team": "WHU",
+        "Fantasy Team": "Victor-y Road"
+      },
+      {
+        "Round": 6,
+        "Pick": 10,
+        "Ov Pick": 80,
+        "Pos": "D",
+        "Player": "Lewis Hall",
+        "Team": "NEW",
+        "Fantasy Team": "Team Rishwanth"
+      },
+      {
+        "Round": 6,
+        "Pick": 11,
+        "Ov Pick": 81,
+        "Pos": "D",
+        "Player": "Gabriel dos Santos Magalhaes",
+        "Team": "ARS",
+        "Fantasy Team": "Hopeless FC"
+      },
+      {
+        "Round": 6,
+        "Pick": 12,
+        "Ov Pick": 82,
+        "Pos": "D",
+        "Player": "Patrick Dorgu",
+        "Team": "MUN",
+        "Fantasy Team": "mBapa FC"
+      },
+      {
+        "Round": 6,
+        "Pick": 13,
+        "Ov Pick": 83,
+        "Pos": "M",
+        "Player": "Gabriel Teodoro Martinelli Silva",
+        "Team": "ARS",
+        "Fantasy Team": "Kiseki No Sedai"
+      },
+      {
+        "Round": 6,
+        "Pick": 14,
+        "Ov Pick": 84,
+        "Pos": "D",
+        "Player": "William Saliba",
+        "Team": "ARS",
+        "Fantasy Team": "Vibezz Football"
+      },
+      {
+        "Round": 7,
+        "Pick": 1,
+        "Ov Pick": 85,
+        "Pos": "M",
+        "Player": "Jacob Murphy",
+        "Team": "NEW",
+        "Fantasy Team": "Vibezz Football"
+      },
+      {
+        "Round": 7,
+        "Pick": 2,
+        "Ov Pick": 86,
+        "Pos": "D",
+        "Player": "Valentino Livramento",
+        "Team": "NEW",
+        "Fantasy Team": "Kiseki No Sedai"
+      },
+      {
+        "Round": 7,
+        "Pick": 3,
+        "Ov Pick": 87,
+        "Pos": "M",
+        "Player": "Moises Caicedo",
+        "Team": "CHE",
+        "Fantasy Team": "mBapa FC"
+      },
+      {
+        "Round": 7,
+        "Pick": 4,
+        "Ov Pick": 88,
+        "Pos": "M",
+        "Player": "Matt O'Riley",
+        "Team": "BHA",
+        "Fantasy Team": "Hopeless FC"
+      },
+      {
+        "Round": 7,
+        "Pick": 5,
+        "Ov Pick": 89,
+        "Pos": "M",
+        "Player": "Harry Wilson",
+        "Team": "FUL",
+        "Fantasy Team": "Team Rishwanth"
+      },
+      {
+        "Round": 7,
+        "Pick": 6,
+        "Ov Pick": 90,
+        "Pos": "D",
+        "Player": "Ben White",
+        "Team": "ARS",
+        "Fantasy Team": "Victor-y Road"
+      },
+      {
+        "Round": 7,
+        "Pick": 7,
+        "Ov Pick": 91,
+        "Pos": "M",
+        "Player": "Carlos Alcaraz",
+        "Team": "EVE",
+        "Fantasy Team": "HospitalFC"
+      },
+      {
+        "Round": 7,
+        "Pick": 8,
+        "Ov Pick": 92,
+        "Pos": "M",
+        "Player": "James Ward-Prowse",
+        "Team": "WHU",
+        "Fantasy Team": "Sheikhbabu FC"
+      },
+      {
+        "Round": 7,
+        "Pick": 9,
+        "Ov Pick": 93,
+        "Pos": "D",
+        "Player": "Iyenoma Destiny Udogie",
+        "Team": "TOT",
+        "Fantasy Team": "Rice Rice Baby"
+      },
+      {
+        "Round": 7,
+        "Pick": 10,
+        "Ov Pick": 94,
+        "Pos": "M",
+        "Player": "Jack Grealish",
+        "Team": "MCI",
+        "Fantasy Team": "JellyfishDoctor"
+      },
+      {
+        "Round": 7,
+        "Pick": 11,
+        "Ov Pick": 95,
+        "Pos": "D",
+        "Player": "Myles Lewis-Skelly",
+        "Team": "ARS",
+        "Fantasy Team": "Team m00d3y3"
+      },
+      {
+        "Round": 7,
+        "Pick": 12,
+        "Ov Pick": 96,
+        "Pos": "D",
+        "Player": "Adrien Truffert",
+        "Team": "BOU",
+        "Fantasy Team": "therealthayirsadam"
+      },
+      {
+        "Round": 7,
+        "Pick": 13,
+        "Ov Pick": 97,
+        "Pos": "D",
+        "Player": "Nathan Collins",
+        "Team": "BRF",
+        "Fantasy Team": "Mabi02"
+      },
+      {
+        "Round": 7,
+        "Pick": 14,
+        "Ov Pick": 98,
+        "Pos": "D",
+        "Player": "Jurrien Timber",
+        "Team": "ARS",
+        "Fantasy Team": "trueblueshash"
+      },
+      {
+        "Round": 8,
+        "Pick": 1,
+        "Ov Pick": 99,
+        "Pos": "F",
+        "Player": "Mathys Tel",
+        "Team": "TOT",
+        "Fantasy Team": "trueblueshash"
+      },
+      {
+        "Round": 8,
+        "Pick": 2,
+        "Ov Pick": 100,
+        "Pos": "M",
+        "Player": "Dango Ouattara",
+        "Team": "BOU",
+        "Fantasy Team": "Mabi02"
+      },
+      {
+        "Round": 8,
+        "Pick": 3,
+        "Ov Pick": 101,
+        "Pos": "D",
+        "Player": "Jarrad Branthwaite",
+        "Team": "EVE",
+        "Fantasy Team": "therealthayirsadam"
+      },
+      {
+        "Round": 8,
+        "Pick": 4,
+        "Ov Pick": 102,
+        "Pos": "F",
+        "Player": "Danny Welbeck",
+        "Team": "BHA",
+        "Fantasy Team": "Team m00d3y3"
+      },
+      {
+        "Round": 8,
+        "Pick": 5,
+        "Ov Pick": 103,
+        "Pos": "M",
+        "Player": "Alejandro Garnacho Ferreyra",
+        "Team": "MUN",
+        "Fantasy Team": "JellyfishDoctor"
+      },
+      {
+        "Round": 8,
+        "Pick": 6,
+        "Ov Pick": 104,
+        "Pos": "M",
+        "Player": "Amadou Onana",
+        "Team": "AVL",
+        "Fantasy Team": "Rice Rice Baby"
+      },
+      {
+        "Round": 8,
+        "Pick": 7,
+        "Ov Pick": 105,
+        "Pos": "M",
+        "Player": "Elliot Anderson",
+        "Team": "NOT",
+        "Fantasy Team": "Sheikhbabu FC"
+      },
+      {
+        "Round": 8,
+        "Pick": 8,
+        "Ov Pick": 106,
+        "Pos": "D",
+        "Player": "Micky van de Ven",
+        "Team": "TOT",
+        "Fantasy Team": "HospitalFC"
+      },
+      {
+        "Round": 8,
+        "Pick": 9,
+        "Ov Pick": 107,
+        "Pos": "D",
+        "Player": "Tyrick Mitchell",
+        "Team": "CRY",
+        "Fantasy Team": "Victor-y Road"
+      },
+      {
+        "Round": 8,
+        "Pick": 10,
+        "Ov Pick": 108,
+        "Pos": "D",
+        "Player": "Ian Maatsen",
+        "Team": "AVL",
+        "Fantasy Team": "Team Rishwanth"
+      },
+      {
+        "Round": 8,
+        "Pick": 11,
+        "Ov Pick": 109,
+        "Pos": "D",
+        "Player": "Ola Aina",
+        "Team": "NOT",
+        "Fantasy Team": "Hopeless FC"
+      },
+      {
+        "Round": 8,
+        "Pick": 12,
+        "Ov Pick": 110,
+        "Pos": "M",
+        "Player": "Simon Adingra",
+        "Team": "SUN",
+        "Fantasy Team": "mBapa FC"
+      },
+      {
+        "Round": 8,
+        "Pick": 13,
+        "Ov Pick": 111,
+        "Pos": "F",
+        "Player": "Donyell Malen",
+        "Team": "AVL",
+        "Fantasy Team": "Kiseki No Sedai"
+      },
+      {
+        "Round": 8,
+        "Pick": 14,
+        "Ov Pick": 112,
+        "Pos": "M",
+        "Player": "Brenden Aaronson",
+        "Team": "LEE",
+        "Fantasy Team": "Vibezz Football"
+      },
+      {
+        "Round": 9,
+        "Pick": 1,
+        "Ov Pick": 113,
+        "Pos": "D",
+        "Player": "Vitalii Mykolenko",
+        "Team": "EVE",
+        "Fantasy Team": "Vibezz Football"
+      },
+      {
+        "Round": 9,
+        "Pick": 2,
+        "Ov Pick": 114,
+        "Pos": "F",
+        "Player": "Estevao Willian Almeida de Oliveira Gon\u00e7alves",
+        "Team": "CHE",
+        "Fantasy Team": "Kiseki No Sedai"
+      },
+      {
+        "Round": 9,
+        "Pick": 3,
+        "Ov Pick": 115,
+        "Pos": "D",
+        "Player": "Dan Burn",
+        "Team": "NEW",
+        "Fantasy Team": "mBapa FC"
+      },
+      {
+        "Round": 9,
+        "Pick": 4,
+        "Ov Pick": 116,
+        "Pos": "F",
+        "Player": "Joel Piroe",
+        "Team": "LEE",
+        "Fantasy Team": "Hopeless FC"
+      },
+      {
+        "Round": 9,
+        "Pick": 5,
+        "Ov Pick": 117,
+        "Pos": "F",
+        "Player": "Dan Ndoye",
+        "Team": "NOT",
+        "Fantasy Team": "Team Rishwanth"
+      },
+      {
+        "Round": 9,
+        "Pick": 6,
+        "Ov Pick": 118,
+        "Pos": "F",
+        "Player": "Rodrigo Muniz Carvalho",
+        "Team": "FUL",
+        "Fantasy Team": "Victor-y Road"
+      },
+      {
+        "Round": 9,
+        "Pick": 7,
+        "Ov Pick": 119,
+        "Pos": "D",
+        "Player": "Kieran Trippier",
+        "Team": "NEW",
+        "Fantasy Team": "HospitalFC"
+      },
+      {
+        "Round": 9,
+        "Pick": 8,
+        "Ov Pick": 120,
+        "Pos": "D",
+        "Player": "Michael Kayode",
+        "Team": "BRF",
+        "Fantasy Team": "Sheikhbabu FC"
+      },
+      {
+        "Round": 9,
+        "Pick": 9,
+        "Ov Pick": 121,
+        "Pos": "F",
+        "Player": "Callum Wilson",
+        "Team": "WHU",
+        "Fantasy Team": "Rice Rice Baby"
+      },
+      {
+        "Round": 9,
+        "Pick": 10,
+        "Ov Pick": 122,
+        "Pos": "M",
+        "Player": "Andreas Hugo Hoelgebaum Pereira",
+        "Team": "FUL",
+        "Fantasy Team": "JellyfishDoctor"
+      },
+      {
+        "Round": 9,
+        "Pick": 11,
+        "Ov Pick": 123,
+        "Pos": "M",
+        "Player": "Noni Madueke",
+        "Team": "ARS",
+        "Fantasy Team": "Team m00d3y3"
+      },
+      {
+        "Round": 9,
+        "Pick": 12,
+        "Ov Pick": 124,
+        "Pos": "M",
+        "Player": "Emile Smith Rowe",
+        "Team": "FUL",
+        "Fantasy Team": "therealthayirsadam"
+      },
+      {
+        "Round": 9,
+        "Pick": 13,
+        "Ov Pick": 125,
+        "Pos": "F",
+        "Player": "Norberto Bercique Gomes Betuncal",
+        "Team": "EVE",
+        "Fantasy Team": "Mabi02"
+      },
+      {
+        "Round": 9,
+        "Pick": 14,
+        "Ov Pick": 126,
+        "Pos": "F",
+        "Player": "Thierno Barry",
+        "Team": "EVE",
+        "Fantasy Team": "trueblueshash"
+      },
+      {
+        "Round": 10,
+        "Pick": 1,
+        "Ov Pick": 127,
+        "Pos": "M",
+        "Player": "El Hadji Malick Diouf",
+        "Team": "WHU",
+        "Fantasy Team": "trueblueshash"
+      },
+      {
+        "Round": 10,
+        "Pick": 2,
+        "Ov Pick": 128,
+        "Pos": "D",
+        "Player": "Cristian Romero",
+        "Team": "TOT",
+        "Fantasy Team": "Mabi02"
+      },
+      {
+        "Round": 10,
+        "Pick": 3,
+        "Ov Pick": 129,
+        "Pos": "D",
+        "Player": "Lucas Digne",
+        "Team": "AVL",
+        "Fantasy Team": "therealthayirsadam"
+      },
+      {
+        "Round": 10,
+        "Pick": 4,
+        "Ov Pick": 130,
+        "Pos": "F",
+        "Player": "Liam Delap",
+        "Team": "CHE",
+        "Fantasy Team": "Team m00d3y3"
+      },
+      {
+        "Round": 10,
+        "Pick": 5,
+        "Ov Pick": 131,
+        "Pos": "D",
+        "Player": "Kyle Walker",
+        "Team": "BUR",
+        "Fantasy Team": "JellyfishDoctor"
+      },
+      {
+        "Round": 10,
+        "Pick": 6,
+        "Ov Pick": 132,
+        "Pos": "D",
+        "Player": "Rico Lewis",
+        "Team": "MCI",
+        "Fantasy Team": "Rice Rice Baby"
+      },
+      {
+        "Round": 10,
+        "Pick": 7,
+        "Ov Pick": 133,
+        "Pos": "F",
+        "Player": "Jaidon Anthony",
+        "Team": "BUR",
+        "Fantasy Team": "Sheikhbabu FC"
+      },
+      {
+        "Round": 10,
+        "Pick": 8,
+        "Ov Pick": 134,
+        "Pos": "M",
+        "Player": "Marshall Munetsi",
+        "Team": "WOL",
+        "Fantasy Team": "HospitalFC"
+      },
+      {
+        "Round": 10,
+        "Pick": 9,
+        "Ov Pick": 135,
+        "Pos": "D",
+        "Player": "Ferdi Kadioglu",
+        "Team": "BHA",
+        "Fantasy Team": "Victor-y Road"
+      },
+      {
+        "Round": 10,
+        "Pick": 10,
+        "Ov Pick": 136,
+        "Pos": "F",
+        "Player": "Niclas F\u00fcllkrug",
+        "Team": "WHU",
+        "Fantasy Team": "Team Rishwanth"
+      },
+      {
+        "Round": 10,
+        "Pick": 11,
+        "Ov Pick": 137,
+        "Pos": "D",
+        "Player": "Fabian Schar",
+        "Team": "NEW",
+        "Fantasy Team": "Hopeless FC"
+      },
+      {
+        "Round": 10,
+        "Pick": 12,
+        "Ov Pick": 138,
+        "Pos": "D",
+        "Player": "Kenny Tete",
+        "Team": "FUL",
+        "Fantasy Team": "mBapa FC"
+      },
+      {
+        "Round": 10,
+        "Pick": 13,
+        "Ov Pick": 139,
+        "Pos": "D",
+        "Player": "Malo Gusto",
+        "Team": "CHE",
+        "Fantasy Team": "Kiseki No Sedai"
+      },
+      {
+        "Round": 10,
+        "Pick": 14,
+        "Ov Pick": 140,
+        "Pos": "D",
+        "Player": "Marc Guehi",
+        "Team": "CRY",
+        "Fantasy Team": "Vibezz Football"
+      },
+      {
+        "Round": 11,
+        "Pick": 1,
+        "Ov Pick": 141,
+        "Pos": "F",
+        "Player": "Wilfried Gnonto",
+        "Team": "LEE",
+        "Fantasy Team": "Vibezz Football"
+      },
+      {
+        "Round": 11,
+        "Pick": 2,
+        "Ov Pick": 142,
+        "Pos": "D",
+        "Player": "Neco Williams",
+        "Team": "NOT",
+        "Fantasy Team": "Kiseki No Sedai"
+      },
+      {
+        "Round": 11,
+        "Pick": 3,
+        "Ov Pick": 143,
+        "Pos": "M",
+        "Player": "Oscar Bobb",
+        "Team": "MCI",
+        "Fantasy Team": "mBapa FC"
+      },
+      {
+        "Round": 11,
+        "Pick": 4,
+        "Ov Pick": 144,
+        "Pos": "G",
+        "Player": "Jordan Pickford",
+        "Team": "EVE",
+        "Fantasy Team": "Hopeless FC"
+      },
+      {
+        "Round": 11,
+        "Pick": 5,
+        "Ov Pick": 145,
+        "Pos": "D",
+        "Player": "Ibrahima Konate",
+        "Team": "LIV",
+        "Fantasy Team": "Team Rishwanth"
+      },
+      {
+        "Round": 11,
+        "Pick": 6,
+        "Ov Pick": 146,
+        "Pos": "D",
+        "Player": "Matty Cash",
+        "Team": "AVL",
+        "Fantasy Team": "Victor-y Road"
+      },
+      {
+        "Round": 11,
+        "Pick": 7,
+        "Ov Pick": 147,
+        "Pos": "D",
+        "Player": "Noussair Mazraoui",
+        "Team": "MUN",
+        "Fantasy Team": "HospitalFC"
+      },
+      {
+        "Round": 11,
+        "Pick": 8,
+        "Ov Pick": 148,
+        "Pos": "G",
+        "Player": "David Raya",
+        "Team": "ARS",
+        "Fantasy Team": "Sheikhbabu FC"
+      },
+      {
+        "Round": 11,
+        "Pick": 9,
+        "Ov Pick": 149,
+        "Pos": "M",
+        "Player": "Granit Xhaka",
+        "Team": "SUN",
+        "Fantasy Team": "Rice Rice Baby"
+      },
+      {
+        "Round": 11,
+        "Pick": 10,
+        "Ov Pick": 150,
+        "Pos": "M",
+        "Player": "Mats Wieffer",
+        "Team": "BHA",
+        "Fantasy Team": "JellyfishDoctor"
+      },
+      {
+        "Round": 11,
+        "Pick": 11,
+        "Ov Pick": 151,
+        "Pos": "D",
+        "Player": "Murillo Santiago Costa dos Santos",
+        "Team": "NOT",
+        "Fantasy Team": "Team m00d3y3"
+      },
+      {
+        "Round": 11,
+        "Pick": 12,
+        "Ov Pick": 152,
+        "Pos": "D",
+        "Player": "Maxence Lacroix",
+        "Team": "CRY",
+        "Fantasy Team": "therealthayirsadam"
+      },
+      {
+        "Round": 11,
+        "Pick": 13,
+        "Ov Pick": 153,
+        "Pos": "G",
+        "Player": "Alisson Ramses Becker",
+        "Team": "LIV",
+        "Fantasy Team": "Mabi02"
+      },
+      {
+        "Round": 11,
+        "Pick": 14,
+        "Ov Pick": 154,
+        "Pos": "M",
+        "Player": "Enzo Le F\u00e9e",
+        "Team": "SUN",
+        "Fantasy Team": "trueblueshash"
+      },
+      {
+        "Round": 12,
+        "Pick": 1,
+        "Ov Pick": 155,
+        "Pos": "D",
+        "Player": "Jayden Bogle",
+        "Team": "LEE",
+        "Fantasy Team": "trueblueshash"
+      },
+      {
+        "Round": 12,
+        "Pick": 2,
+        "Ov Pick": 156,
+        "Pos": "M",
+        "Player": "Kiernan Dewsbury-Hall",
+        "Team": "EVE",
+        "Fantasy Team": "Mabi02"
+      },
+      {
+        "Round": 12,
+        "Pick": 3,
+        "Ov Pick": 157,
+        "Pos": "G",
+        "Player": "Matz Sels",
+        "Team": "NOT",
+        "Fantasy Team": "therealthayirsadam"
+      },
+      {
+        "Round": 12,
+        "Pick": 4,
+        "Ov Pick": 158,
+        "Pos": "D",
+        "Player": "Jose Diogo Dalot Teixeira",
+        "Team": "MUN",
+        "Fantasy Team": "Team m00d3y3"
+      },
+      {
+        "Round": 12,
+        "Pick": 5,
+        "Ov Pick": 159,
+        "Pos": "D",
+        "Player": "Matthijs de Ligt",
+        "Team": "MUN",
+        "Fantasy Team": "JellyfishDoctor"
+      },
+      {
+        "Round": 12,
+        "Pick": 6,
+        "Ov Pick": 160,
+        "Pos": "M",
+        "Player": "Jacob Ramsey",
+        "Team": "AVL",
+        "Fantasy Team": "Rice Rice Baby"
+      },
+      {
+        "Round": 12,
+        "Pick": 7,
+        "Ov Pick": 161,
+        "Pos": "M",
+        "Player": "Jhon Arias",
+        "Team": "WOL",
+        "Fantasy Team": "Sheikhbabu FC"
+      },
+      {
+        "Round": 12,
+        "Pick": 8,
+        "Ov Pick": 162,
+        "Pos": "M",
+        "Player": "Daniel James",
+        "Team": "LEE",
+        "Fantasy Team": "HospitalFC"
+      },
+      {
+        "Round": 12,
+        "Pick": 9,
+        "Ov Pick": 163,
+        "Pos": "M",
+        "Player": "Adam Wharton",
+        "Team": "CRY",
+        "Fantasy Team": "Victor-y Road"
+      },
+      {
+        "Round": 12,
+        "Pick": 10,
+        "Ov Pick": 164,
+        "Pos": "D",
+        "Player": "Trai Hume",
+        "Team": "SUN",
+        "Fantasy Team": "Team Rishwanth"
+      },
+      {
+        "Round": 12,
+        "Pick": 11,
+        "Ov Pick": 165,
+        "Pos": "M",
+        "Player": "Ryan Gravenberch",
+        "Team": "LIV",
+        "Fantasy Team": "Hopeless FC"
+      },
+      {
+        "Round": 12,
+        "Pick": 12,
+        "Ov Pick": 166,
+        "Pos": "M",
+        "Player": "Mathias Jensen",
+        "Team": "BRF",
+        "Fantasy Team": "mBapa FC"
+      },
+      {
+        "Round": 12,
+        "Pick": 13,
+        "Ov Pick": 167,
+        "Pos": "M",
+        "Player": "Joao Victor Gomes da Silva",
+        "Team": "WOL",
+        "Fantasy Team": "Kiseki No Sedai"
+      },
+      {
+        "Round": 12,
+        "Pick": 14,
+        "Ov Pick": 168,
+        "Pos": "M",
+        "Player": "Rodrigo Hernandez Cascante",
+        "Team": "MCI",
+        "Fantasy Team": "Vibezz Football"
+      },
+      {
+        "Round": 13,
+        "Pick": 1,
+        "Ov Pick": 169,
+        "Pos": "G",
+        "Player": "Dean Henderson",
+        "Team": "CRY",
+        "Fantasy Team": "Vibezz Football"
+      },
+      {
+        "Round": 13,
+        "Pick": 2,
+        "Ov Pick": 170,
+        "Pos": "M",
+        "Player": "Jack Hinshelwood",
+        "Team": "BHA",
+        "Fantasy Team": "Kiseki No Sedai"
+      },
+      {
+        "Round": 13,
+        "Pick": 3,
+        "Ov Pick": 171,
+        "Pos": "M",
+        "Player": "Carlos Baleba",
+        "Team": "BHA",
+        "Fantasy Team": "mBapa FC"
+      },
+      {
+        "Round": 13,
+        "Pick": 4,
+        "Ov Pick": 172,
+        "Pos": "M",
+        "Player": "Joao Maria Lobo Alves Palhinha Goncalves",
+        "Team": "TOT",
+        "Fantasy Team": "Hopeless FC"
+      },
+      {
+        "Round": 13,
+        "Pick": 5,
+        "Ov Pick": 173,
+        "Pos": "M",
+        "Player": "Fabio Carvalho",
+        "Team": "BRF",
+        "Fantasy Team": "Team Rishwanth"
+      },
+      {
+        "Round": 13,
+        "Pick": 6,
+        "Ov Pick": 174,
+        "Pos": "M",
+        "Player": "John McGinn",
+        "Team": "AVL",
+        "Fantasy Team": "Victor-y Road"
+      },
+      {
+        "Round": 13,
+        "Pick": 7,
+        "Ov Pick": 175,
+        "Pos": "F",
+        "Player": "Nicolas Jackson",
+        "Team": "CHE",
+        "Fantasy Team": "HospitalFC"
+      },
+      {
+        "Round": 13,
+        "Pick": 8,
+        "Ov Pick": 176,
+        "Pos": "F",
+        "Player": "Evann Guessand",
+        "Team": "AVL",
+        "Fantasy Team": "Sheikhbabu FC"
+      },
+      {
+        "Round": 13,
+        "Pick": 9,
+        "Ov Pick": 177,
+        "Pos": "G",
+        "Player": "James Trafford",
+        "Team": "MCI",
+        "Fantasy Team": "Rice Rice Baby"
+      },
+      {
+        "Round": 13,
+        "Pick": 10,
+        "Ov Pick": 178,
+        "Pos": "M",
+        "Player": "Harvey Barnes",
+        "Team": "NEW",
+        "Fantasy Team": "JellyfishDoctor"
+      },
+      {
+        "Round": 13,
+        "Pick": 11,
+        "Ov Pick": 179,
+        "Pos": "G",
+        "Player": "Caoimhin Kelleher",
+        "Team": "BRF",
+        "Fantasy Team": "Team m00d3y3"
+      },
+      {
+        "Round": 13,
+        "Pick": 12,
+        "Ov Pick": 180,
+        "Pos": "M",
+        "Player": "Dejan Kulusevski",
+        "Team": "TOT",
+        "Fantasy Team": "therealthayirsadam"
+      },
+      {
+        "Round": 13,
+        "Pick": 13,
+        "Ov Pick": 181,
+        "Pos": "D",
+        "Player": "Chris Richards",
+        "Team": "CRY",
+        "Fantasy Team": "Mabi02"
+      },
+      {
+        "Round": 13,
+        "Pick": 14,
+        "Ov Pick": 182,
+        "Pos": "G",
+        "Player": "Robert Sanchez",
+        "Team": "CHE",
+        "Fantasy Team": "trueblueshash"
+      },
+      {
+        "Round": 14,
+        "Pick": 1,
+        "Ov Pick": 183,
+        "Pos": "M",
+        "Player": "Bernardo Mota Veiga de Carvalho e Silva",
+        "Team": "MCI",
+        "Fantasy Team": "trueblueshash"
+      },
+      {
+        "Round": 14,
+        "Pick": 2,
+        "Ov Pick": 184,
+        "Pos": "D",
+        "Player": "Max Kilman",
+        "Team": "WHU",
+        "Fantasy Team": "Mabi02"
+      },
+      {
+        "Round": 14,
+        "Pick": 3,
+        "Ov Pick": 185,
+        "Pos": "D",
+        "Player": "Konstantinos Tsimikas",
+        "Team": "LIV",
+        "Fantasy Team": "therealthayirsadam"
+      },
+      {
+        "Round": 14,
+        "Pick": 4,
+        "Ov Pick": 186,
+        "Pos": "D",
+        "Player": "Ruben Santos Gato Alves Dias",
+        "Team": "MCI",
+        "Fantasy Team": "Team m00d3y3"
+      },
+      {
+        "Round": 14,
+        "Pick": 5,
+        "Ov Pick": 187,
+        "Pos": "D",
+        "Player": "Pau Torres",
+        "Team": "AVL",
+        "Fantasy Team": "JellyfishDoctor"
+      },
+      {
+        "Round": 14,
+        "Pick": 6,
+        "Ov Pick": 188,
+        "Pos": "D",
+        "Player": "Andrew Robertson",
+        "Team": "LIV",
+        "Fantasy Team": "Rice Rice Baby"
+      },
+      {
+        "Round": 14,
+        "Pick": 7,
+        "Ov Pick": 189,
+        "Pos": "F",
+        "Player": "Igor Thiago Nascimento Rodrigues",
+        "Team": "BRF",
+        "Fantasy Team": "Sheikhbabu FC"
+      },
+      {
+        "Round": 14,
+        "Pick": 8,
+        "Ov Pick": 190,
+        "Pos": "M",
+        "Player": "Anton Stach",
+        "Team": "LEE",
+        "Fantasy Team": "HospitalFC"
+      },
+      {
+        "Round": 14,
+        "Pick": 9,
+        "Ov Pick": 191,
+        "Pos": "G",
+        "Player": "Nick Pope",
+        "Team": "NEW",
+        "Fantasy Team": "Victor-y Road"
+      },
+      {
+        "Round": 14,
+        "Pick": 10,
+        "Ov Pick": 192,
+        "Pos": "F",
+        "Player": "Fernando L\u00f3pez",
+        "Team": "WOL",
+        "Fantasy Team": "Team Rishwanth"
+      },
+      {
+        "Round": 14,
+        "Pick": 11,
+        "Ov Pick": 193,
+        "Pos": "D",
+        "Player": "Ezri Konsa",
+        "Team": "AVL",
+        "Fantasy Team": "Hopeless FC"
+      },
+      {
+        "Round": 14,
+        "Pick": 12,
+        "Ov Pick": 194,
+        "Pos": "F",
+        "Player": "Marcus Edwards",
+        "Team": "BUR",
+        "Fantasy Team": "mBapa FC"
+      },
+      {
+        "Round": 14,
+        "Pick": 13,
+        "Ov Pick": 195,
+        "Pos": "D",
+        "Player": "Joachim Andersen",
+        "Team": "FUL",
+        "Fantasy Team": "Kiseki No Sedai"
+      },
+      {
+        "Round": 14,
+        "Pick": 14,
+        "Ov Pick": 196,
+        "Pos": "D",
+        "Player": "Marcos Senesi",
+        "Team": "BOU",
+        "Fantasy Team": "Vibezz Football"
+      },
+      {
+        "Round": 15,
+        "Pick": 1,
+        "Ov Pick": 197,
+        "Pos": "F",
+        "Player": "Adama Traore",
+        "Team": "FUL",
+        "Fantasy Team": "Vibezz Football"
+      },
+      {
+        "Round": 15,
+        "Pick": 2,
+        "Ov Pick": 198,
+        "Pos": "D",
+        "Player": "Wesley Fofana",
+        "Team": "CHE",
+        "Fantasy Team": "Kiseki No Sedai"
+      },
+      {
+        "Round": 15,
+        "Pick": 3,
+        "Ov Pick": 199,
+        "Pos": "F",
+        "Player": "Lukas Nmecha",
+        "Team": "LEE",
+        "Fantasy Team": "mBapa FC"
+      },
+      {
+        "Round": 15,
+        "Pick": 4,
+        "Ov Pick": 200,
+        "Pos": "M",
+        "Player": "James Garner",
+        "Team": "EVE",
+        "Fantasy Team": "Hopeless FC"
+      },
+      {
+        "Round": 15,
+        "Pick": 5,
+        "Ov Pick": 201,
+        "Pos": "G",
+        "Player": "Guglielmo Vicario",
+        "Team": "TOT",
+        "Fantasy Team": "Team Rishwanth"
+      },
+      {
+        "Round": 15,
+        "Pick": 6,
+        "Ov Pick": 202,
+        "Pos": "G",
+        "Player": "Bernd Leno",
+        "Team": "FUL",
+        "Fantasy Team": "Victor-y Road"
+      },
+      {
+        "Round": 15,
+        "Pick": 7,
+        "Ov Pick": 203,
+        "Pos": "G",
+        "Player": "Martin Dubravka",
+        "Team": "BUR",
+        "Fantasy Team": "HospitalFC"
+      },
+      {
+        "Round": 15,
+        "Pick": 8,
+        "Ov Pick": 204,
+        "Pos": "D",
+        "Player": "Djed Spence",
+        "Team": "TOT",
+        "Fantasy Team": "Sheikhbabu FC"
+      },
+      {
+        "Round": 15,
+        "Pick": 9,
+        "Ov Pick": 205,
+        "Pos": "F",
+        "Player": "Rasmus Hojlund",
+        "Team": "MUN",
+        "Fantasy Team": "Rice Rice Baby"
+      },
+      {
+        "Round": 15,
+        "Pick": 10,
+        "Ov Pick": 206,
+        "Pos": "G",
+        "Player": "Djordje Petrovic",
+        "Team": "BOU",
+        "Fantasy Team": "JellyfishDoctor"
+      },
+      {
+        "Round": 15,
+        "Pick": 11,
+        "Ov Pick": 207,
+        "Pos": "M",
+        "Player": "Mikel Merino",
+        "Team": "ARS",
+        "Fantasy Team": "Team m00d3y3"
+      },
+      {
+        "Round": 15,
+        "Pick": 12,
+        "Ov Pick": 208,
+        "Pos": "D",
+        "Player": "Jan-Paul van Hecke",
+        "Team": "BHA",
+        "Fantasy Team": "therealthayirsadam"
+      },
+      {
+        "Round": 15,
+        "Pick": 13,
+        "Ov Pick": 209,
+        "Pos": "M",
+        "Player": "Crysencio Summerville",
+        "Team": "WHU",
+        "Fantasy Team": "Mabi02"
+      },
+      {
+        "Round": 15,
+        "Pick": 14,
+        "Ov Pick": 210,
+        "Pos": "D",
+        "Player": "Nathan Patterson",
+        "Team": "EVE",
+        "Fantasy Team": "trueblueshash"
+      },
+      {
+        "Round": 16,
+        "Pick": 1,
+        "Ov Pick": 211,
+        "Pos": "F",
+        "Player": "Wilson Odobert",
+        "Team": "TOT",
+        "Fantasy Team": "trueblueshash"
+      },
+      {
+        "Round": 16,
+        "Pick": 2,
+        "Ov Pick": 212,
+        "Pos": "M",
+        "Player": "Ryan Sessegnon",
+        "Team": "FUL",
+        "Fantasy Team": "Mabi02"
+      },
+      {
+        "Round": 16,
+        "Pick": 3,
+        "Ov Pick": 213,
+        "Pos": "M",
+        "Player": "Leon Bailey",
+        "Team": "AVL",
+        "Fantasy Team": "therealthayirsadam"
+      },
+      {
+        "Round": 16,
+        "Pick": 4,
+        "Ov Pick": 214,
+        "Pos": "M",
+        "Player": "Jack Harrison",
+        "Team": "LEE",
+        "Fantasy Team": "Team m00d3y3"
+      },
+      {
+        "Round": 16,
+        "Pick": 5,
+        "Ov Pick": 215,
+        "Pos": "M",
+        "Player": "Mason Mount",
+        "Team": "MUN",
+        "Fantasy Team": "JellyfishDoctor"
+      },
+      {
+        "Round": 16,
+        "Pick": 6,
+        "Ov Pick": 216,
+        "Pos": "G",
+        "Player": "Ederson Santana de Moraes",
+        "Team": "MCI",
+        "Fantasy Team": "Rice Rice Baby"
+      },
+      {
+        "Round": 16,
+        "Pick": 7,
+        "Ov Pick": 217,
+        "Pos": "F",
+        "Player": "Igor Jesus Maciel da Cruz",
+        "Team": "NOT",
+        "Fantasy Team": "Sheikhbabu FC"
+      },
+      {
+        "Round": 16,
+        "Pick": 8,
+        "Ov Pick": 218,
+        "Pos": "D",
+        "Player": "Leny Yoro",
+        "Team": "MUN",
+        "Fantasy Team": "HospitalFC"
+      },
+      {
+        "Round": 16,
+        "Pick": 9,
+        "Ov Pick": 219,
+        "Pos": "D",
+        "Player": "Riccardo Calafiori",
+        "Team": "ARS",
+        "Fantasy Team": "Victor-y Road"
+      },
+      {
+        "Round": 16,
+        "Pick": 10,
+        "Ov Pick": 220,
+        "Pos": "M",
+        "Player": "Pape Sarr",
+        "Team": "TOT",
+        "Fantasy Team": "Team Rishwanth"
+      },
+      {
+        "Round": 16,
+        "Pick": 11,
+        "Ov Pick": 221,
+        "Pos": "M",
+        "Player": "Ilia Gruev",
+        "Team": "LEE",
+        "Fantasy Team": "Hopeless FC"
+      },
+      {
+        "Round": 16,
+        "Pick": 12,
+        "Ov Pick": 222,
+        "Pos": "G",
+        "Player": "Alphonse Areola",
+        "Team": "WHU",
+        "Fantasy Team": "mBapa FC"
+      },
+      {
+        "Round": 16,
+        "Pick": 13,
+        "Ov Pick": 223,
+        "Pos": "G",
+        "Player": "Jose Pedro Malheiro de Sa",
+        "Team": "WOL",
+        "Fantasy Team": "Kiseki No Sedai"
+      },
+      {
+        "Round": 16,
+        "Pick": 14,
+        "Ov Pick": 224,
+        "Pos": "M",
+        "Player": "Kobbie Mainoo",
+        "Team": "MUN",
+        "Fantasy Team": "Vibezz Football"
+      }
+    ],
+    "fpl_prices_available": true
+  },
+  "fixture_analysis": {
+    "early_season_fixtures": [
+      {
+        "week": 1,
+        "fixture_count": 10
+      },
+      {
+        "week": 2,
+        "fixture_count": 10
+      },
+      {
+        "week": 3,
+        "fixture_count": 10
+      },
+      {
+        "week": 4,
+        "fixture_count": 10
+      },
+      {
+        "week": 5,
+        "fixture_count": 10
+      }
+    ],
+    "sample_fixtures": [
+      {
+        "home_team": "11",
+        "away_team": "9",
+        "gameweek": 1,
+        "difficulty_home": null,
+        "difficulty_away": null
+      },
+      {
+        "home_team": "12",
+        "away_team": "4",
+        "gameweek": 1,
+        "difficulty_home": null,
+        "difficulty_away": null
+      },
+      {
+        "home_team": "14",
+        "away_team": "1",
+        "gameweek": 1,
+        "difficulty_home": null,
+        "difficulty_away": null
+      },
+      {
+        "home_team": "16",
+        "away_team": "5",
+        "gameweek": 1,
+        "difficulty_home": null,
+        "difficulty_away": null
+      },
+      {
+        "home_team": "17",
+        "away_team": "19",
+        "gameweek": 1,
+        "difficulty_home": null,
+        "difficulty_away": null
+      },
+      {
+        "home_team": "18",
+        "away_team": "3",
+        "gameweek": 1,
+        "difficulty_home": null,
+        "difficulty_away": null
+      },
+      {
+        "home_team": "2",
+        "away_team": "15",
+        "gameweek": 1,
+        "difficulty_home": null,
+        "difficulty_away": null
+      },
+      {
+        "home_team": "20",
+        "away_team": "13",
+        "gameweek": 1,
+        "difficulty_home": null,
+        "difficulty_away": null
+      },
+      {
+        "home_team": "6",
+        "away_team": "10",
+        "gameweek": 1,
+        "difficulty_home": null,
+        "difficulty_away": null
+      },
+      {
+        "home_team": "7",
+        "away_team": "8",
+        "gameweek": 1,
+        "difficulty_home": null,
+        "difficulty_away": null
+      }
+    ]
+  },
+  "team_profiles": [
+    {
+      "team_id": "fantrax_n8e42echme3q53a6",
+      "team_name": "mBapa FC",
+      "manager": "",
+      "transaction_activity": 4,
+      "roster_size": 16,
+      "is_cross_platform": true,
+      "activity_rank": 1
+    },
+    {
+      "team_id": "fantrax_1wvfocjwme5i5c8d",
+      "team_name": "JellyfishDoctor",
+      "manager": "",
+      "transaction_activity": 2,
+      "roster_size": 16,
+      "is_cross_platform": true,
+      "activity_rank": 2
+    },
+    {
+      "team_id": "fantrax_espjbqdame3q53a7",
+      "team_name": "Hopeless FC",
+      "manager": "",
+      "transaction_activity": 1,
+      "roster_size": 16,
+      "is_cross_platform": true,
+      "activity_rank": 3
+    },
+    {
+      "team_id": "fantrax_7kbgdj5gme3q53a6",
+      "team_name": "HospitalFC",
+      "manager": "",
+      "transaction_activity": 1,
+      "roster_size": 16,
+      "is_cross_platform": true,
+      "activity_rank": 4
+    },
+    {
+      "team_id": "fantrax_p1l3e5qhme3q53a7",
+      "team_name": "Kiseki No Sedai",
+      "manager": "",
+      "transaction_activity": 1,
+      "roster_size": 16,
+      "is_cross_platform": true,
+      "activity_rank": 5
+    },
+    {
+      "team_id": "fantrax_im53tmcdme3q53a6",
+      "team_name": "Team m00d3y3",
+      "manager": "",
+      "transaction_activity": 1,
+      "roster_size": 16,
+      "is_cross_platform": false,
+      "activity_rank": 6
+    },
+    {
+      "team_id": "fantrax_wsojuy8zme3q53a7",
+      "team_name": "Vibezz Football",
+      "manager": "",
+      "transaction_activity": 1,
+      "roster_size": 16,
+      "is_cross_platform": true,
+      "activity_rank": 7
+    },
+    {
+      "team_id": "fantrax_07hzge2ame3x5zg1",
+      "team_name": "Mabi02",
+      "manager": "",
+      "transaction_activity": 0,
+      "roster_size": 16,
+      "is_cross_platform": false,
+      "activity_rank": 8
+    },
+    {
+      "team_id": "fantrax_iw7hcbixme3q53a6",
+      "team_name": "Rice Rice Baby",
+      "manager": "",
+      "transaction_activity": 0,
+      "roster_size": 16,
+      "is_cross_platform": false,
+      "activity_rank": 9
+    },
+    {
+      "team_id": "fantrax_8er1hm7dme3q53a7",
+      "team_name": "Sheikhbabu FC",
+      "manager": "",
+      "transaction_activity": 0,
+      "roster_size": 16,
+      "is_cross_platform": false,
+      "activity_rank": 10
+    },
+    {
+      "team_id": "fantrax_p5mbfalzme3q53a6",
+      "team_name": "Team Rishwanth",
+      "manager": "",
+      "transaction_activity": 0,
+      "roster_size": 16,
+      "is_cross_platform": false,
+      "activity_rank": 11
+    },
+    {
+      "team_id": "fantrax_2cprsbg4me3qrxny",
+      "team_name": "therealthayirsadam",
+      "manager": "",
+      "transaction_activity": 0,
+      "roster_size": 16,
+      "is_cross_platform": false,
+      "activity_rank": 12
+    },
+    {
+      "team_id": "fantrax_p52s59w6me3q53a6",
+      "team_name": "trueblueshash",
+      "manager": "",
+      "transaction_activity": 0,
+      "roster_size": 16,
+      "is_cross_platform": false,
+      "activity_rank": 13
+    },
+    {
+      "team_id": "fantrax_5ymhim47me3q53a6",
+      "team_name": "Victor-y Road",
+      "manager": "",
+      "transaction_activity": 0,
+      "roster_size": 16,
+      "is_cross_platform": true,
+      "activity_rank": 14
+    }
+  ],
+  "key_insights": {
+    "league_overview": {
+      "total_teams": 14,
+      "total_transactions": 11,
+      "cross_platform_managers": 7,
+      "most_active_trader": "mBapa FC",
+      "most_active_trades": 4
+    },
+    "draft_insights": {
+      "draft_data_available": true,
+      "fpl_comparison_ready": true
+    },
+    "fixture_insights": {
+      "fixtures_loaded": true,
+      "early_season_weeks": 5
+    }
+  }
+}

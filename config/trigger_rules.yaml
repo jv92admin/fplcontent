@@ -1,0 +1,195 @@
+version: 1
+
+limits:
+  weekly_max_facts: 18
+  per_team_cap: 2
+  per_category_cap:
+    transfer: 4
+    captaincy: 3
+    lineup: 3
+    rivalry: 2
+    luck: 3
+    value: 2
+
+min_score: 25.0
+
+cooldowns:
+  rule:
+    roi3_banger: 2w       # don't re-feature same rule for same subject for 2 weeks
+    bench_pain: 1w
+    cap_punt_miss: 1w
+  subject: 1w             # soft throttle per team
+
+rules:
+  # FanTrax Rules
+  - id: roi3_banger
+    scope: fantrax
+    entity: transfer
+    condition:
+      all:
+        - metric: roi_3w
+          op: ">="
+          value: 12
+    severity:
+      formula: "min(1, (roi_3w-12)/10)"
+    merge_key: "{subject[team_id]}:{subject[week]}"
+    
+  - id: roi5_banger
+    scope: fantrax
+    entity: transfer
+    condition:
+      all:
+        - metric: roi_5w
+          op: ">="
+          value: 18
+    severity:
+      formula: "min(1, (roi_5w-18)/15)"
+    merge_key: "{subject[team_id]}:{subject[week]}"
+
+  - id: streamer_impact
+    scope: fantrax
+    entity: transfer
+    condition:
+      all:
+        - metric: streamer_points
+          op: ">="
+          value: 8
+        - metric: hold_days
+          op: "<="
+          value: 7
+    severity:
+      formula: "min(1, streamer_points/15)"
+    
+  - id: lineup_oops
+    scope: fantrax
+    entity: lineup
+    condition:
+      metric: efficiency
+      op: "<="
+      value: 0.75
+    severity:
+      formula: "min(1, (0.9-efficiency)/0.15)"
+    cooldown: 2w
+    
+  - id: nemesis_active
+    scope: fantrax
+    entity: rivalry
+    condition:
+      all:
+        - metric: nemesis_score
+          op: ">="
+          value: 0.7
+    severity:
+      formula: "nemesis_score"
+    
+  - id: bad_beat
+    scope: fantrax
+    entity: luck
+    condition:
+      all:
+        - metric: lost
+          op: "=="
+          value: true
+        - metric: team_points
+          op: ">="
+          value: 85  # Week P95 threshold
+    severity:
+      formula: "min(1, (team_points-80)/40)"
+
+  # FPL Rules
+  - id: cap_punt_miss
+    scope: fpl
+    entity: captaincy
+    condition:
+      metric: captaincy_delta
+      op: "<="
+      value: -12
+    severity:
+      formula: "min(1, abs(captaincy_delta)/20)"
+    cooldown: 1w
+
+  - id: maverick_hit
+    scope: fpl
+    entity: captaincy
+    condition:
+      metric: maverick_index
+      op: ">="
+      value: 15
+    severity:
+      formula: "min(1, maverick_index/25)"
+
+  - id: bench_pain
+    scope: fpl
+    entity: lineup
+    condition:
+      metric: bench_viable_points
+      op: ">="
+      value: 15
+    severity:
+      formula: "min(1, bench_viable_points/25)"
+    cooldown: 1w
+
+  - id: value_zoom
+    scope: fpl
+    entity: value
+    condition:
+      metric: value_velocity
+      op: ">="
+      value: 0.3
+    severity:
+      formula: "min(1, value_velocity/0.5)"
+
+  - id: hits_paid_off
+    scope: fpl
+    entity: transfer
+    condition:
+      all:
+        - metric: hits
+          op: ">="
+          value: 2
+        - metric: ntg_1
+          op: ">="
+          value: 8
+    severity:
+      formula: "min(1, ntg_1/15)"
+
+  - id: green_run_alert
+    scope: fpl
+    entity: fixtures
+    condition:
+      metric: fixture_run_next3
+      op: "<="
+      value: 2.0  # Easy fixture run
+    severity:
+      formula: "min(1, (3.0-fixture_run_next3)/2.0)"
+
+  # Cross-platform Rules
+  - id: variance_monster
+    scope: cross
+    entity: luck
+    condition:
+      metric: cv_points
+      op: ">="
+      value: 0.6  # High coefficient of variation over last 6 weeks
+    severity:
+      formula: "min(1, (cv_points-0.4)/0.4)"
+
+  - id: luck_taxed
+    scope: cross
+    entity: luck
+    condition:
+      metric: opp_points_above_avg
+      op: ">="
+      value: 20  # Opponent scored 20+ above league average
+    severity:
+      formula: "min(1, opp_points_above_avg/30)"
+
+  - id: streak_hot
+    scope: cross
+    entity: streak
+    condition:
+      metric: win_streak
+      op: ">="
+      value: 4
+    severity:
+      formula: "min(1, (win_streak-2)/4)"
