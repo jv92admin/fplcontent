@@ -1,0 +1,35 @@
+manager_section:
+  inlines:
+    big_win:
+      any:
+        - "fx.matchup.result == 'win'"
+        - "fx.luck_vs_median >= 8"
+    bad_beat:
+      all:
+        - "fx.matchup.result == 'loss'"
+        - "fx.points_gw >= fx.median_points_gw"  # optional if median supplied
+    bench_pain:
+      any:
+        - "fx.bench_points >= 8"
+    captain_swing:
+      any:
+        - "fpl.captain.delta_vs_optimal >= 8"
+  format:
+    big_win: "Beat {fx.matchup.opponent_manager_name} ({fx.matchup.margin} margin). Luck vs median: {fx.luck_vs_median}"
+    bad_beat: "Tough loss despite {fx.points_gw} — top-quartile score."
+    bench_pain: "Bench pain: {fx.bench_points} left versus optimal XI"
+    captain_swing: "Captain swing: {fpl.captain.delta_vs_optimal} versus best alternative ({fpl.captain.player_name})"
+
+captaincy:
+  inlines:
+    captain_delta:
+      any:
+        - "fpl.captain.delta_vs_optimal >= 8"
+    efficiency:
+      any:
+        - "fx.lineup_efficiency_pct <= 75"
+  format:
+    captain_delta: "Captain delta {fpl.captain.delta_vs_optimal} vs optimal"
+    efficiency: "Lineup efficiency {fx.lineup_efficiency_pct}%"
+
+

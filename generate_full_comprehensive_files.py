@@ -21,6 +21,13 @@ from fantrax_pipeline.utils.fpl_data_mapper import map_fpl_player_bootstrap_data
 
 load_dotenv()
 
+# Verbose logging toggle (set FANTRAX_VERBOSE=1 to enable detailed logs)
+VERBOSE = os.getenv('FANTRAX_VERBOSE', '').strip().lower() in ('1', 'true', 'yes')
+
+def vprint(*args, **kwargs):
+    if VERBOSE:
+        print(*args, **kwargs)
+
 # ====================================================================
 # 🔧 CLEAN PLAYER MATCHING SYSTEM
 # ====================================================================
@@ -294,7 +301,7 @@ def create_unified_player_mapping(raw_players):
                 'match_confidence': best_similarity
             })
             
-            print(f"   ✅ Matched: '{fx_player['name']}' ↔ '{fpl_full_name}' (confidence: {best_similarity:.2f})")
+            vprint(f"   ✅ Matched: '{fx_player['name']}' ↔ '{fpl_full_name}' (confidence: {best_similarity:.2f})")
         
         unified_players.append(unified_player)
     
@@ -551,10 +558,72 @@ def generate_full_master_files(gameweeks: list = [1, 2]):
     # Build ownership-based rows for all gameweeks  
     all_master_rows = []
     columns = get_player_manager_gameweek_columns()
+    # Normalized cross-platform transactions (to be saved as a flat file)
+    transactions_flat_records = []
+    # Carry previous GW state to detect FPL OUTs and to flag prior rows
+    prev_rows_index = None  # type: ignore
+    prev_fpl_manager_roster = None  # type: ignore
     
     for gw in gameweeks:
         print(f"\n📅 Processing GW{gw} ownership-based data...")
         gw_data = all_gameweek_data[gw]
+        
+        # Build FPL entry -> master manager and FPL element -> master player maps
+        fpl_entry_to_master = {}
+        if gw_data.get('fpl_league_standings') and 'standings' in gw_data['fpl_league_standings']:
+            for manager in gw_data['fpl_league_standings']['standings'].get('results', []):
+                entry_id = manager.get('entry')
+                if entry_id is None:
+                    continue
+                if 'player_first_name' in manager and 'player_last_name' in manager:
+                    fpl_manager_name = f"{manager['player_first_name']} {manager['player_last_name']}"
+                elif 'entry_name' in manager:
+                    fpl_manager_name = manager['entry_name']
+                else:
+                    fpl_manager_name = f"FPL Manager {entry_id}"
+                res = extractors.id_resolver.resolve_manager(fpl_manager_name)
+                master_manager_id = res.get('master_manager_id') or f"fpl_manager_{entry_id}"
+                fpl_entry_to_master[entry_id] = master_manager_id
+        
+        fpl_id_to_master = {}
+        if gw_data.get('fpl_players'):
+            for fpl_p in gw_data['fpl_players']:
+                if hasattr(fpl_p, 'fpl_id') and getattr(fpl_p, 'master_player_id', None):
+                    fpl_id_to_master[fpl_p.fpl_id] = fpl_p.master_player_id
+        
+        # Build current FPL roster per manager (set of master player ids)
+        fpl_curr_manager_roster = {}
+        if gw_data.get('fpl_manager_teams'):
+            for entry_id, team_data in gw_data['fpl_manager_teams'].items():
+                mmid = fpl_entry_to_master.get(entry_id, f"fpl_manager_{entry_id}")
+                picks = team_data.get('picks') if isinstance(team_data, dict) else None
+                if not picks:
+                    continue
+                for pick in picks:
+                    el = pick.get('element')
+                    mpid = fpl_id_to_master.get(el)
+                    if not mpid:
+                        continue
+                    fpl_curr_manager_roster.setdefault(mmid, set()).add(mpid)
+        
+        # Compute FPL ins/outs based on previous GW roster snapshot
+        fpl_ins_set = set()
+        fpl_outs_set = set()
+        if prev_fpl_manager_roster is not None:
+            for mmid, curr_set in fpl_curr_manager_roster.items():
+                prev_set = prev_fpl_manager_roster.get(mmid, set())
+                for mpid in (curr_set - prev_set):
+                    fpl_ins_set.add((mpid, mmid))
+            for mmid, prev_set in prev_fpl_manager_roster.items():
+                curr_set = fpl_curr_manager_roster.get(mmid, set())
+                for mpid in (prev_set - curr_set):
+                    fpl_outs_set.add((mpid, mmid))
+            # Tag OUT on prior GW rows when available
+            if prev_rows_index:
+                for mpid, mmid in fpl_outs_set:
+                    key_prev = (mpid, mmid)
+                    if key_prev in prev_rows_index:
+                        prev_rows_index[key_prev]['fpl_transferred_out_flag'] = True
         
         # Build Fantrax ownership mapping for this gameweek
         fx_ownership_map = {}  # player_id -> manager_id
@@ -569,7 +638,8 @@ def generate_full_master_files(gameweeks: list = [1, 2]):
                     }
         
         # Build FPL ownership mapping for this gameweek (MINI LEAGUE ONLY)
-        fpl_ownership_map = {}  # player_id -> manager_id
+        # Keyed by (master_player_id, master_manager_id) to preserve multi-manager ownership per player
+        fpl_ownership_map = {}  # (player_id, manager_id) -> ownership dict
         if gw_data['fpl_manager_teams']:
             for entry_id, team_data in gw_data['fpl_manager_teams'].items():
                 # 🔥 FIX: Resolve FPL manager to master ID
@@ -593,9 +663,9 @@ def generate_full_master_files(gameweeks: list = [1, 2]):
                 # If no existing master ID found, create a new FPL-specific one
                 if not master_manager_id:
                     master_manager_id = f"fpl_manager_{entry_id}"
-                    print(f"      ⚠️  Creating new master ID for FPL manager '{fpl_manager_name}': {master_manager_id}")
+                    vprint(f"      ⚠️  Creating new master ID for FPL manager '{fpl_manager_name}': {master_manager_id}")
                 else:
-                    print(f"      ✅ Resolved FPL manager '{fpl_manager_name}' to existing master ID: {master_manager_id}")
+                    vprint(f"      ✅ Resolved FPL manager '{fpl_manager_name}' to existing master ID: {master_manager_id}")
                 
                 if 'picks' in team_data:
                     for pick in team_data['picks']:
@@ -606,17 +676,21 @@ def generate_full_master_files(gameweeks: list = [1, 2]):
                             for fpl_player in gw_data['fpl_players']:
                                 if fpl_player.fpl_id == fpl_player_id and fpl_player.master_player_id:
                                     player_id = fpl_player.master_player_id
-                                    fpl_ownership_map[player_id] = {
-                                        'manager_id': master_manager_id,  # 🔥 Use master ID
+                                    key_pm = (player_id, master_manager_id)
+                                    fpl_ownership_map[key_pm] = {
+                                        'manager_id': master_manager_id,
                                         'pick_data': pick,
                                         'fpl_player_data': fpl_player,
-                                        'entry_id': entry_id  # Keep for reference
+                                        'entry_id': entry_id
                                     }
+                                    # Mark FPL transfer-in flag if diff detected
+                                    if (player_id, master_manager_id) in fpl_ins_set:
+                                        fpl_ownership_map[key_pm]['fpl_transferred_in_flag'] = True
                                     break
          
         # 🔥 COMBINE OWNERSHIP MAPS (Fantrax + FPL) - MERGE BY PLAYER+MANAGER
         print(f"   📊 Fantrax ownership: {len(fx_ownership_map)} players")
-        print(f"   📊 FPL ownership: {len(fpl_ownership_map)} players")
+        print(f"   📊 FPL ownership combos: {len(fpl_ownership_map)} player-manager pairs")
         
         # 🔥 BUILD TRANSACTION LOOKUP for this gameweek (master ID based)
         transaction_map = {}  # (master_player_id, master_manager_id) -> transaction_data
@@ -662,12 +736,47 @@ def generate_full_master_files(gameweeks: list = [1, 2]):
                         if master_player_id and trade_to_manager_id:
                             key = (master_player_id, trade_to_manager_id)
                             transaction_map[key] = transaction
+                            # Record FX trade IN for receiver
+                            transactions_flat_records.append({
+                                'platform': 'FX',
+                                'gameweek': gw,
+                                'master_manager_id': trade_to_manager_id,
+                                'master_player_id': master_player_id,
+                                'action': 'IN',
+                                'subtype': 'TRADE',
+                                'amount': None
+                            })
+                        # Also record FX trade OUT for sender
+                        if master_player_id and trade_from_manager_id:
+                            transactions_flat_records.append({
+                                'platform': 'FX',
+                                'gameweek': gw,
+                                'master_manager_id': trade_from_manager_id,
+                                'master_player_id': master_player_id,
+                                'action': 'OUT',
+                                'subtype': 'TRADE',
+                                'amount': None
+                            })
                     else:  # This is a claim/drop
                         # For claims/drops: master_manager_id = team that made the transaction
                         master_manager_id = transaction.get('master_manager_id', '')
                         if master_player_id and master_manager_id:
                             key = (master_player_id, master_manager_id)
                             transaction_map[key] = transaction
+                            # Record FX claim/drop in normalized transactions
+                            tx_type = str(transaction.get('transactionType', '')).upper()
+                            claim_type = transaction.get('claimType')
+                            amount = transaction.get('bid') or transaction.get('bid_amount')
+                            if tx_type in ('CLAIM', 'DROP'):
+                                transactions_flat_records.append({
+                                    'platform': 'FX',
+                                    'gameweek': gw,
+                                    'master_manager_id': master_manager_id,
+                                    'master_player_id': master_player_id,
+                                    'action': 'IN' if tx_type == 'CLAIM' else 'OUT',
+                                    'subtype': str(claim_type) if claim_type else tx_type,
+                                    'amount': amount
+                                })
         
         # 🔥 BUILD DRAFT LOOKUP (static, only for GW1)
         draft_map = {}  # player_name -> draft_data
@@ -734,8 +843,7 @@ def generate_full_master_files(gameweeks: list = [1, 2]):
             else:
                 row['canonical_manager_name'] = fantrax_team_name
 
-            # Core FX performance 
-            row['fx_points_ytd'] = roster_data.get('fpts', 0)
+            # Core FX performance
             row['fx_fpts_ytd'] = roster_data.get('fpts', 0)
             row['fx_fpts_per_game_ytd'] = roster_data.get('fptsPerGame', 0)
 
@@ -838,8 +946,7 @@ def generate_full_master_files(gameweeks: list = [1, 2]):
             owned_count += 1
         
         # STEP 2: Process FPL ownership - update existing rows or create new ones
-        for player_id, fpl_ownership in fpl_ownership_map.items():
-            manager_id = fpl_ownership.get('manager_id')
+        for (player_id, manager_id), fpl_ownership in fpl_ownership_map.items():
             key = (player_id, manager_id)
             
             if key in gw_rows_dict:
@@ -854,6 +961,8 @@ def generate_full_master_files(gameweeks: list = [1, 2]):
                 # Captain/VC flags
                 row['fpl_captain_flag'] = pick_data.get('is_captain', False)
                 row['fpl_vice_captain_flag'] = pick_data.get('is_vice_captain', False)
+                if fpl_ownership.get('fpl_transferred_in_flag'):
+                    row['fpl_transferred_in_flag'] = True
                 
                 # FPL player stats
                 if hasattr(fpl_player_data, 'raw_fpl_data') and fpl_player_data.raw_fpl_data:
@@ -883,6 +992,8 @@ def generate_full_master_files(gameweeks: list = [1, 2]):
                 # Captain/VC flags
                 row['fpl_captain_flag'] = pick_data.get('is_captain', False)
                 row['fpl_vice_captain_flag'] = pick_data.get('is_vice_captain', False)
+                if fpl_ownership.get('fpl_transferred_in_flag'):
+                    row['fpl_transferred_in_flag'] = True
                 
                 # Basic player details from FPL
                 row['real_team_code'] = fpl_player_data.team_name
@@ -949,17 +1060,42 @@ def generate_full_master_files(gameweeks: list = [1, 2]):
         # Convert to list and populate ALL stats for ALL rows (independent of ownership)
         gw_rows_list = list(gw_rows_dict.values())
         
+        # After computing diffs, record FPL transactions for normalized file (once per GW)
+        if prev_fpl_manager_roster is not None:
+            for mpid, mmid in fpl_ins_set:
+                transactions_flat_records.append({
+                    'platform': 'FPL',
+                    'gameweek': gw,
+                    'master_manager_id': mmid,
+                    'master_player_id': mpid,
+                    'action': 'IN',
+                    'subtype': 'TRANSFER',
+                    'amount': None
+                })
+            for mpid, mmid in fpl_outs_set:
+                transactions_flat_records.append({
+                    'platform': 'FPL',
+                    'gameweek': gw,
+                    'master_manager_id': mmid,
+                    'master_player_id': mpid,
+                    'action': 'OUT',
+                    'subtype': 'TRANSFER',
+                    'amount': None
+                })
+        # Index current GW rows for next-GW OUT tagging
+        cur_rows_index = {}
+        for r in gw_rows_list:
+            cur_rows_index[(r.get('master_player_id'), r.get('master_manager_id'))] = r
+        
         # STEP 4: Populate player names and stats for ALL rows regardless of ownership
         for row in gw_rows_list:
             player_id = row['master_player_id']
             
-            # Ensure all rows have player names
+            # Ensure all rows have player names (do not overwrite if already set)
             if not row.get('canonical_player_name'):
                 if player_id in master_id_to_record:
                     player_record = master_id_to_record[player_id]
                     row['canonical_player_name'] = player_record.get('canonical_name', f'Unknown_Player_{player_id}')
-            else:
-                row['canonical_player_name'] = f'Unknown_Player_{player_id}'
             
             # Populate FX stats for ALL players (from player stats endpoint)
             if gw_data['players_ytd'] is not None and not gw_data['players_ytd'].empty:
@@ -1005,7 +1141,6 @@ def generate_full_master_files(gameweeks: list = [1, 2]):
                     
                     # Basic GW fields for all players
                     row['fx_fpts_gw'] = safe_numeric_gw(gw_roster_data.get('fpts', 0))
-                    row['fx_points_gw'] = safe_numeric_gw(gw_roster_data.get('fpts', 0))
                     row['fx_fpts_per_game_gw'] = safe_numeric_gw(gw_roster_data.get('fptsPerGame', 0))
                     
                     if table_group == 0:  # Goalkeeper GW stats
@@ -1165,6 +1300,9 @@ def generate_full_master_files(gameweeks: list = [1, 2]):
         
         # Add the rows for this gameweek to the master collection
         all_master_rows.extend(gw_rows_list)
+        # Carry forward state
+        prev_rows_index = cur_rows_index
+        prev_fpl_manager_roster = fpl_curr_manager_roster
     
     # === STEP 4: CREATE DATAFRAME AND SAVE ===
     print(f"\n💾 Step 4: Creating temporal DataFrame and saving files...")
@@ -1505,19 +1643,33 @@ def generate_full_master_files(gameweeks: list = [1, 2]):
     print(f"   New managers auto-generated: {total_new_managers}")
     
     if total_new_players > 0:
-        print(f"   Sample new players:")
+        vprint(f"   Sample new players:")
         for i, (name, data) in enumerate(list(id_resolver.new_player_mappings.items())[:5]):
-            print(f"     '{name}' → {data['master_player_id']}")
+            vprint(f"     '{name}' → {data['master_player_id']}")
     
     if total_new_managers > 0:
-        print(f"   Sample new managers:")
+        vprint(f"   Sample new managers:")
         for i, (name, data) in enumerate(list(id_resolver.new_manager_mappings.items())[:3]):
-            print(f"     '{name}' → {data['master_manager_id']}")
+            vprint(f"     '{name}' → {data['master_manager_id']}")
     
     # Save new mappings to CSV files
     id_resolver.save_new_mappings()
     
-    # === STEP 7: TEMPORAL SUMMARY ===
+    # === STEP 7: WRITE NORMALIZED TRANSACTIONS FLAT FILE ===
+    if transactions_flat_records:
+        tx_df = pd.DataFrame(transactions_flat_records)
+        # Attach canonical player name if available
+        def _lookup_name(pid: str):
+            rec = master_id_to_record.get(pid)
+            return rec.get('canonical_name') if rec else None
+        if 'master_player_id' in tx_df.columns:
+            tx_df['canonical_player_name'] = tx_df['master_player_id'].apply(_lookup_name)
+        tx_file = os.path.join(output_dir, f"fantasy_transactions_{gw_range}.csv")
+        tx_df.to_csv(tx_file, index=False)
+        print(f"✅ Transactions flat file saved: {tx_file}")
+        print(f"   {len(tx_df)} records")
+
+    # === STEP 8: TEMPORAL SUMMARY ===
     print(f"\n🎉 TEMPORAL COMPREHENSIVE FILE GENERATION COMPLETE!")
     print(f"📄 Generated Files:")
     print(f"   1. {master_file}")
@@ -1573,7 +1725,7 @@ def generate_full_master_files(gameweeks: list = [1, 2]):
     }
 
 if __name__ == "__main__":
-    result = generate_full_master_files(gameweeks=[1, 2])
+    result = generate_full_master_files(gameweeks=[1, 2, 3])
     
     print(f"\n✅ SUCCESS: Temporal comprehensive files generated!")
     print(f"🎯 Ready for analytics and FPL integration!")

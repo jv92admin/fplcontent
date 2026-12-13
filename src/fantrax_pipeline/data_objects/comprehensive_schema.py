@@ -67,8 +67,6 @@ class PlayerManagerGameweekSchema:
             # FPL Ownership
             SchemaField("fpl_owned_status", DataType.STRING, "FPL ownership: owned, bench, not_owned, unavailable"),
             SchemaField("fpl_roster_position", DataType.STRING, "FPL position: starter, bench, null"),
-            SchemaField("fpl_is_captain", DataType.BOOLEAN, "FPL captain flag for this manager"),
-            SchemaField("fpl_is_vice_captain", DataType.BOOLEAN, "FPL vice-captain flag for this manager"),
             
             # Fantrax Ownership  
             SchemaField("fx_owned_status", DataType.STRING, "FX ownership: owned, bench, not_owned, free_agent, waiver"),
@@ -240,8 +238,8 @@ class PlayerManagerGameweekSchema:
         # Core performance stats (ONLY fields that exist in Fantrax API)
         # Based on actual stat codes from getTeamRosterInfo endpoint
         core_stats = [
-            ("points", "Fantasy points"),
-            ("fpts", "Fantasy points per game"),
+            ("fpts", "Fantasy points (total)"),
+            ("fpts_per_game", "Fantasy points per game"),
             ("games_played", "Games played"),
             ("goals", "Goals scored"),
             ("assists", "Assists"),

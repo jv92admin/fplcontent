@@ -364,3 +364,117 @@ data_quality:
     - "Injury returns may skew recent performance metrics"
     - "Late transfers may not have full ROI window"
     - "Season start/end affects rolling window calculations"
+
+metric_registry:
+  # Summary KPIs
+  league_total_transfers_global_in:
+    module: summary_kpis
+    platform: FPL
+    description: Total FPL transfers in globally (per GW)
+  league_total_transfers_global_out:
+    module: summary_kpis
+    platform: FPL
+    description: Total FPL transfers out globally (per GW)
+  league_total_transfers_mini_in:
+    module: summary_kpis
+    platform: FPL
+    description: Mini-league transfer IN count (per GW)
+  league_total_transfers_mini_out:
+    module: summary_kpis
+    platform: FPL
+    description: Mini-league transfer OUT count (per GW)
+  fx_waiver_claims_count:
+    module: summary_kpis
+    platform: FX
+    description: Count of FX waiver/WW claims (per GW)
+  fx_trades_count:
+    module: summary_kpis
+    platform: FX
+    description: Count of FX trades (per GW)
+  league_median_points_gw_fx:
+    module: summary_kpis
+    platform: FX
+    description: League median FX points (per GW)
+  gw_top_scorer_with_owner:
+    module: summary_kpis
+    platform: Both
+    description: Top player score with owning manager (per GW)
+
+  # Modules
+  player_points_gw_top_n:
+    module: player_performance
+    entity: player
+    fields: [player_id, manager_id, platform, value, position, team]
+  manager_points_gw_all:
+    module: manager_performance
+    entity: manager
+    fields: [manager_id, value, rank, matchup]
+  transfer_roi_rolling:
+    module: transfer_activity
+    entity: player_manager
+    fields: [manager_id, player_id, transfer_gw, window, points_post_transfer]
+  league_most_transferred_in:
+    module: transfer_activity
+    platform: FPL
+    entity: player
+    fields: [player_id, count]
+  league_most_transferred_out:
+    module: transfer_activity
+    platform: FPL
+    entity: player
+    fields: [player_id, count]
+  mini_league_most_transferred_in:
+    module: transfer_activity
+    platform: FPL
+    entity: player
+    fields: [player_id, count]
+  mini_league_most_transferred_out:
+    module: transfer_activity
+    platform: FPL
+    entity: player
+    fields: [player_id, count]
+  fpl_captaincy_all:
+    module: captaincy_lineup
+    platform: FPL
+    entity: manager
+    fields: [manager_id, captain_id, captain_points, delta_vs_optimal]
+  fx_bench_pain_all:
+    module: captaincy_lineup
+    platform: FX
+    entity: manager
+    fields: [manager_id, bench_points]
+  fx_lineup_efficiency_all:
+    module: captaincy_lineup
+    platform: FX
+    entity: manager
+    fields: [manager_id, efficiency_pct]
+  fx_luck_index_all:
+    module: anomaly_report
+    platform: FX
+    entity: manager
+    fields: [manager_id, value, baseline]
+  fx_bad_beat:
+    module: anomaly_report
+    platform: FX
+    entity: manager
+    fields: [manager_id, points, lost_to, lost_by]
+  fpl_xgi_outlier:
+    module: anomaly_report
+    platform: FPL
+    entity: player
+    fields: [player_id, xgi, points, category]
+  fpl_value_gem:
+    module: value_and_bargains
+    platform: FPL
+    entity: player
+    fields: [player_id, now_cost, selected_by_percent, points_gw]
+  fx_value_gem:
+    module: value_and_bargains
+    platform: FX
+    entity: player
+    fields: [player_id, draft_round, points_gw]
+  manager_team_difficulty:
+    module: fixtures_outlook
+    platform: combined
+    entity: manager
+    fields: [manager_id, difficulty_score, method]
